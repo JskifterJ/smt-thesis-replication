@@ -1,0 +1,7 @@
+archetype,Regulated_Enterprise,Frontier_AI_Lab,AI-Native_Startup,Knowledge_Firm,Consumer_Media,Agentic_Dev
+Hyperscaler,H,H,M,L,L,M
+Neocloud,M,H,M,M,M,M
+Orchestrator,M,M,H,H,L,H
+Aggregator,L,L,H,M,H,M
+Inference-first Specialist,M,L,H,H,H,H
+Sovereign / Regulated Cloud,H,L,L,H,L,M

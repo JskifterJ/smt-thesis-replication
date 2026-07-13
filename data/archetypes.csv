@@ -1,0 +1,7 @@
+archetype,L-2,L-1a,L-1b,L1,L2,L3,L4,L5,L6,L7,capital_posture,revenue_model,exemplars,defensibility_summary
+Hyperscaler,S,P,—,P,P,P,P,P,P,P,asset-heavy corporate cash flow,consumption-based + enterprise commitments,"AWS, Google Cloud, Azure, OCI",data gravity + cost-of-capital + global compliance + custom silicon
+Neocloud,—,—,—,P,P,P,S,—,—,—,asset-heavy debt+equity (70/15/15 typical),utilisation-based capacity contracts,"CoreWeave, Nebius, FluidStack, Voltage Park","operational density, tuning depth, uptime SLAs"
+Orchestrator,—,—,—,—,S,P,P,S,S,—,asset-light,per-workload margin over routed capacity,"CoreWeave SUNK, Nebius Soperator, Run:ai, SkyPilot, Anyscale Ray",scheduler efficiency + integration depth + hypervisor-tax elimination
+Aggregator,—,—,—,—,—,S,P,—,S,—,asset-light,marketplace take-rate,"Vast.ai, Shadeform, SF Compute, Foundry, Mithril",supply breadth + matching + price transparency
+Inference-first Specialist,—,—,—,—,S,S,S,P,S,—,asset-light or asset-medium,per-token consumption,"Baseten, Fireworks, Together, Modal, Fal, Groq, Cerebras",serving efficiency (tokens/watt) + fine-tune-and-serve flywheel + latency SLA
+Sovereign / Regulated Cloud,P,S,—,P,P,P,P,S,—,—,national/regulated-industry capital,long-term regulated contracts + national programmes,"national French/Nordic/UAE programmes; regulated-industry clouds",jurisdictional independence + regulatory alignment + national-security anchoring
