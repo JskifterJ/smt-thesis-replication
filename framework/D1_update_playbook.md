@@ -96,10 +96,10 @@ Every change lives in `05_framework/CHANGELOG.md` (top-of-file wins; newest entr
 ```markdown
 ## 2026-07-03 — Session initial framework build
 - **NEW** T-hw-energy-wall — created from `gpu_industry/manual_notes/trends*.md` Force 1 + Chang LinkedIn June 2026
-- **NEW** T-hw-financialisation — created from Solanki 2026 + Friedman C3 + Margulies C1-C2
+- **NEW** T-hw-financialisation — created from Solanki 2026 + Market-analyst C3 + Financing-exec C1-C2
 - [... other trends listed ...]
 - **NEW** archetype catalog A2 — 6 archetypes locked (DePIN + storage-adjacent excluded)
-- **PIVOT** thesis reframed from ICN case study to framework-first (see `README.md` decisions log 2026-07-03)
+- **PIVOT** thesis reframed from the sponsoring firm case study to framework-first (see `README.md` decisions log 2026-07-03)
 
 ## 2026-07-15 (hypothetical) — GLM-5.2 verification pass
 - **UPDATE** T-am-glm-52-self-hosted:

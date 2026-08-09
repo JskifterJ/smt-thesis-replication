@@ -27,7 +27,7 @@ primary_sources:
   - bibkey: epochai2024scaling2030
   - bibkey: patel2026datacenter
   - bibkey: semianalysis2026stophalfcanceled
-  - internal: FIRM-INT-2026-06-02-margulies
+  - internal: FIRM-INT-2026-06-02-financing-exec
   - internal: chang2026ustour
 contested_by: []
 last_updated: 2026-07-06
@@ -61,7 +61,7 @@ Already materialised in the US (Chang, June 2026: grid connection queues into 20
 - Chang (LinkedIn, June 2026): "AI DC demand at all-time high, grid queues into 2030s. Power prices 3×." — `_context/quotes.md` §12
 - Stojkovic et al. 2025 §5: 10 MW DC at 75% utilisation ≈ 70 GWh/year, $300M annual TCO
 - Solanki 2026 §7: energy cost drives $10-12M/MW AI-DC construction, ~2× conventional
-- Margulies interview C7: "Data center capacity — physical space with adequate power and cooling — represents the primary bottleneck"
+- Financing-exec interview C7: "Data center capacity — physical space with adequate power and cooling — represents the primary bottleneck"
 - IEA Electricity Report 2025: DC electricity consumption projected to more than double by 2030
 - SemiAnalysis "Stop Saying Half of 2026 US Datacenter Capacity Is Canceled" (2026-06-18): documents 7-10 year grid connection lead times in multiple metro areas; ERCOT queue at 410 GW of large-load interconnection requests (nearly 5× Texas's all-time peak of 85 GW), 87 % from datacenters; corroborates the framing that grid interconnect is the binding physical constraint, and that the "half cancelled" narrative reflects speculative-tier attrition rather than a demand pullback (hyperscaler 2026 self-build forecast moved only ~1 % over six months).
 

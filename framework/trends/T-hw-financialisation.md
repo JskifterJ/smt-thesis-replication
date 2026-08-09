@@ -25,8 +25,8 @@ primary_sources:
   - bibkey: othman_gold_2023
   - bibkey: coreweave2024s1
   - bibkey: patel2026datacenter
-  - internal: FIRM-INT-2026-06-02-margulies
-  - internal: FIRM-INT-2026-06-05-friedman
+  - internal: FIRM-INT-2026-06-02-financing-exec
+  - internal: FIRM-INT-2026-06-05-market-analyst
   - bibkey: mirpuri_nvidia_2026            # NVIDIA GPU debt backstop, Jul 2026
   - bibkey: coreweave2025nvidiaorderform   # $6.3B take-or-pay, SEC exhibit
   - bibkey: semianalysis2026nvidiabackstop # sector-wide terms, ~40% rev-share
@@ -40,20 +40,20 @@ tags: [financing, debt, systemic-risk, keystone, coreweave]
 The GPU compute buildout is financed through circular investment-and-procurement chains totalling >$1.4T in committed spending across seven mapped loops (Solanki 2026). NVIDIA funds neoclouds; neoclouds procure NVIDIA hardware; hyperscalers commit forward capacity; the capital rotates. CoreWeave's fiscal profile (5-year implied default probability ~42%) illustrates the fragility. Any material demand contraction or refinancing failure at OpenAI (the "keystone") propagates rapidly through the chain.
 
 ## 2. Timeline reasoning
-`<1yr` because the first refinancing windows on 3-year debt against 3-year economic-life hardware are opening now (2026-27). Margulies C1: look-through credit means the whole stack rides on offtaker creditworthiness.
+`<1yr` because the first refinancing windows on 3-year debt against 3-year economic-life hardware are opening now (2026-27). Financing-exec C1: look-through credit means the whole stack rides on offtaker creditworthiness.
 
 ## 3. Probability reasoning
 `H` for continued fragility; probability that a specific cascade event occurs within 1-3 years is closer to `M`. The trend is the fragility structure; specific triggering events are lower probability but high-consequence.
 
 ## 4. Stack effect reasoning
 - **L2 --**: asset-heavy neoclouds carry the balance-sheet exposure; refinancing risk erodes defensibility
-- **L4 +**: asset-light aggregators "escape is real but partial" (Friedman C6) — no balance-sheet exposure, but inherit spot-price volatility from dumped inventory
+- **L4 +**: asset-light aggregators "escape is real but partial" (Market-analyst C6) — no balance-sheet exposure, but inherit spot-price volatility from dumped inventory
 
 ## 5. Effect on archetypes
 - Hyperscaler ↑ — internalise financing; hedge financing regime (Othman)
 - Neocloud ↓↓ — speculative or Ponzi regime (Othman); depreciation time bomb (Solanki §7)
 - Orchestrator 0 — software layer decoupled from hardware financing
-- Aggregator ↑ — orphaned inventory clears through them (Friedman C7); risk transmits through price channel but not balance sheet
+- Aggregator ↑ — orphaned inventory clears through them (Market-analyst C7); risk transmits through price channel but not balance sheet
 - Inference-first ↑ — cheaper capacity inputs from distressed cohort
 - Sovereign ↑ — government-backed capital immune to circular-loop dynamics
 
@@ -63,8 +63,8 @@ The GPU compute buildout is financed through circular investment-and-procurement
 - Solanki 2026 §7: GPU 3-year economic life vs. CoreWeave 6-year depreciation → "depreciation time bomb"
 - Solanki 2026 §7: NVIDIA vendor-financing ratio 67% of TTM revenue (2.8× Cisco pre-2001 peak)
 - Othman ~2025: Minsky regimes — hyperscalers hedge, neoclouds speculative, model developers Ponzi
-- Friedman C3: "collateral bifurcation problem" — contract and hardware are two collateral packages, most financings pretend they're one
-- Margulies C1-C2: look-through credit, 70/15/15 capital stack
+- Market-analyst C3: "collateral bifurcation problem" — contract and hardware are two collateral packages, most financings pretend they're one
+- Financing-exec C1-C2: look-through credit, 70/15/15 capital stack
 
 ## 8. Update triggers
 - OpenAI funding round terms materially worse than prior round

@@ -21,8 +21,8 @@ icp_relevance:
   Consumer / Media: M
   Agentic App Developer: L
 primary_sources:
-  - internal: FIRM-INT-2026-06-05-friedman
-  - internal: FIRM-INT-2026-06-02-margulies
+  - internal: FIRM-INT-2026-06-05-market-analyst
+  - internal: FIRM-INT-2026-06-02-financing-exec
   - bibkey: solanki_ai_2026
   - bibkey: golden_gpu_2026
   - bibkey: coreweave2025nvidiaorderform   # take-or-pay floor through April 2032
@@ -35,7 +35,7 @@ tags: [residual-value, secondary-market, insurance, futures, forward-curve]
 ---
 
 ## 1. Summary
-Friedman C1-C2: two curves are conflated. A forward curve on compute *rental* rates is emerging via the nascent futures complex. A residual value curve on physical *hardware* is a distinct object arriving 2026-27 through realised clearing prices on off-lease and distressed H100s. "Price discovery via default." Simultaneously, residual value insurance products (Margulies C3) transfer risk from lenders to reinsurers — creating the first liquid mechanism to price the risk without waiting for default.
+Market-analyst C1-C2: two curves are conflated. A forward curve on compute *rental* rates is emerging via the nascent futures complex. A residual value curve on physical *hardware* is a distinct object arriving 2026-27 through realised clearing prices on off-lease and distressed H100s. "Price discovery via default." Simultaneously, residual value insurance products (Financing-exec C3) transfer risk from lenders to reinsurers — creating the first liquid mechanism to price the risk without waiting for default.
 
 ## 2. Timeline reasoning
 `<1yr` because the first cohort of 3-year H100 paper (2023-24 vintage) reaches term now. The wave has begun; the framework treats it as materialising over the next 6-18 months.
@@ -50,7 +50,7 @@ Friedman C1-C2: two curves are conflated. A forward curve on compute *rental* ra
 - **L5 +**: inference platforms benefit from cheaper amortised hardware feeding compute rentals
 
 ## 5. Effect on archetypes
-- Hyperscaler ↑ — self-insured against residual risk via corporate cash flow (Friedman C4)
+- Hyperscaler ↑ — self-insured against residual risk via corporate cash flow (Market-analyst C4)
 - Neocloud ↓↓ — collateral bifurcation exposure; refinancing at newly discovered residuals
 - Orchestrator 0 — software layer decoupled
 - Aggregator ↑↑ — orphaned capacity is the aggregator's primary inventory
@@ -58,9 +58,9 @@ Friedman C1-C2: two curves are conflated. A forward curve on compute *rental* ra
 - Sovereign 0 — government cost of capital insulates from market-based discovery
 
 ## 6. Evidence base
-- Friedman Q1: "Two curves people conflate... rental curve doesn't rescue the lender who underwrote a 2023-24 H100 deal, because the mechanism prices the wrong variable"
-- Friedman Q1: "Price discovery via default, essentially"
-- Margulies C3: residual value insurance products guarantee resale value after ~3 years, backed by reinsurance
+- Market-analyst Q1: "Two curves people conflate... rental curve doesn't rescue the lender who underwrote a 2023-24 H100 deal, because the mechanism prices the wrong variable"
+- Market-analyst Q1: "Price discovery via default, essentially"
+- Financing-exec C3: residual value insurance products guarantee resale value after ~3 years, backed by reinsurance
 - Solanki 2026 §7: depreciation time bomb — GPU 3-year economic life vs. 6-year accounting
 - Golden 2026: "higher for longer" regime driven by persistent demand exceeding supply — contingent, could flip
 

@@ -2,7 +2,7 @@
 
 **Status:** Updated 2026-07-05 (extended to 10-layer stack per A1 refactor). Source: `gpu_industry/strategy/icn_positioning_baseline.md` §2, extended with §4 emerging models plus upstream L-2 / L-1a / L-1b coverage per J. review.
 
-**Excluded from scoring:** DePIN networks (enterprise-incompatible; retained as market context in Ch 3), storage-adjacent overlay (was ICN-specific), orbital compute (delimited to terrestrial per 2026-07-05).
+**Excluded from scoring:** DePIN networks (enterprise-incompatible; retained as market context in Ch 3), storage-adjacent overlay (was sponsor-specific), orbital compute (delimited to terrestrial per 2026-07-05).
 
 Six archetypes. Each defined by: stack coverage vector, capital posture, revenue model, supply commitment structure, defensibility mechanisms. Exemplars are illustrative — a firm may drift between archetypes or occupy transitional positions.
 
@@ -177,7 +177,7 @@ The three sub-positions are **not** scored as separate archetypes — they are v
 | Variant | Sits within | Notes |
 |---|---|---|
 | Take-or-pay platform | Aggregator | industry analyst written exchange C9 spectrum end; maturity transformation risk. Some Aggregators evolve into this. |
-| Storage-adjacent compute | (dropped) | ICN-specific; not generalisable |
+| Storage-adjacent compute | (dropped) | sponsor-specific; not generalisable |
 | DePIN | (excluded) | Enterprise-incompatible; retained as market context |
 | Physical AI / robotics cloud | Neocloud (Sovereign in EU) | Nebius 2028 Missouri facility; medium-term emerging |
 | Hyperscaler custom-silicon programme | Hyperscaler | TPU / Trainium / MTIA — variant on Hyperscaler, not separate archetype |
@@ -231,7 +231,7 @@ Included here since the user retained these as relevant data even after the pivo
 
 - `gpu_industry/strategy/icn_positioning_baseline.md` §2 (core archetypes + tier tables), §4 (emerging models)
 - `04_empirical/gpu platform competitor mapping.csv` (20+ platform rows with feature-level detail)
-- `04_empirical/interviews/2026-06-05_friedman_written-exchange.md` C9 (asset-light spectrum → Aggregator sub-positions)
-- `04_empirical/interviews/2026-06-02_margulies_american-compute.md` C2, C5 (Neocloud capital structure, consolidation thesis)
+- `04_empirical/interviews/2026-06-05_market-analyst.md` C9 (asset-light spectrum → Aggregator sub-positions)
+- `04_empirical/interviews/2026-06-02_financing-exec.md` C2, C5 (Neocloud capital structure, consolidation thesis)
 - `_context/analytical_framing.md` (three analogies, aggregator role, two-tier market — all consistent with this catalog)
 - `sources/reports/clustermax-2-0.md` (SemiAnalysis tier definitions)

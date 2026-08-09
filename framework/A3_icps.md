@@ -1,6 +1,6 @@
 # A3 — Ideal Customer Profile (ICP) Catalog
 
-**Status:** Locked 2026-07-03. Adapted from `gpu_industry/strategy/icn_positioning_baseline.md` §5 and refactored to be archetype-agnostic (dropped ICN-specific fit ratings).
+**Status:** Locked 2026-07-03. Adapted from `gpu_industry/strategy/icn_positioning_baseline.md` §5 and refactored to be archetype-agnostic (dropped sponsor-specific fit ratings).
 
 Different archetypes serve different customer segments. Scoring an archetype without conditioning on target ICP produces artefacts (e.g., a Hyperscaler that "wins" every trend simply because it covers every stack layer — see `C3_scoring.md` §Known limitation). ICP conditioning fixes this by weighting trends according to which segments care about them.
 

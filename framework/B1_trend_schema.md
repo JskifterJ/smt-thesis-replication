@@ -54,7 +54,7 @@ icp_relevance:            # OPTIONAL: which ICPs care about this trend.
                           # Omit icp_relevance to default all ICPs to M (neutral).
 primary_sources:
   - bibkey:  patel2026energywall              # from references.bib
-  - internal: FIRM-INT-2026-06-02-margulies    # from 02_lit_review/internal_sources.md
+  - internal: FIRM-INT-2026-06-02-financing-exec    # from 02_lit_review/internal_sources.md
 contested_by: []          # bibkeys or internal IDs of opposing sources; empty if uncontested
 last_updated: 2026-07-03
 next_review: 2026-08-15
@@ -145,7 +145,7 @@ confidence: H
 stack_effect: {L-1: 0, L1: ++, L2: +, L3: +, L4: 0, L5: 0, L6: 0, L7: 0}
 primary_sources:
   - bibkey: patel2026energywall
-  - internal: FIRM-INT-2026-06-02-margulies
+  - internal: FIRM-INT-2026-06-02-financing-exec
 contested_by: []
 last_updated: 2026-07-03
 next_review: 2026-08-15
