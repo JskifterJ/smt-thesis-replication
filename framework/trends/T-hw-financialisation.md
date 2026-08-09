@@ -46,6 +46,7 @@ The GPU compute buildout is financed through circular investment-and-procurement
 `H` for continued fragility; probability that a specific cascade event occurs within 1-3 years is closer to `M`. The trend is the fragility structure; specific triggering events are lower probability but high-consequence.
 
 ## 4. Stack effect reasoning
+- **L1 -**: data-centre owners carry the depreciating asset against the debt. When the circular financing chain tightens, the write-down lands here first
 - **L2 --**: asset-heavy neoclouds carry the balance-sheet exposure; refinancing risk erodes defensibility
 - **L4 +**: asset-light aggregators "escape is real but partial" (Market-analyst C6) — no balance-sheet exposure, but inherit spot-price volatility from dumped inventory
 

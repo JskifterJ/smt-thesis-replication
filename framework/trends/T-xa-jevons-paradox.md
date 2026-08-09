@@ -41,7 +41,9 @@ Meta-trend affecting every axis: efficiency gains in hardware, software, and mod
 `H` — historically consistent across every technology efficiency cycle (Jevons's original coal argument through PC / smartphone / cloud). No credible mechanism for reversal at current market maturity.
 
 ## 4. Stack effect reasoning
-- Every layer `+`: efficiency at any layer expands total addressable market at every layer above it.
+- Every layer `+` **except silicon design, fabrication and end applications**: efficiency at any layer expands the total addressable market at every layer above it.
+- **L-1a 0** and **L-1b 0**: demand growth is absorbed by fab capacity already committed years ahead; the elasticity does not reach design or fabrication inside the horizon.
+- **L7 0**: applications capture the volume gain as lower input cost rather than as additional defensibility.
 - The specific magnitude of `+` depends on which layer's efficiency drove the gain, but the direction is uniformly positive across the stack.
 
 ## 5. Effect on archetypes

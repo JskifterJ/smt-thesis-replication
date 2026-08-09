@@ -48,7 +48,8 @@ Deschapell (CTO, HydraHost): the GPU compute industry is splitting into "AI fact
 `M` not `H` because the contested view (anonymised European technical executive) is that at *current* industry maturity, vertical integration captures higher margins precisely because stack value has not yet commoditised. Long-run divergence is not disputed; the *timing* of when specialisation becomes durable is. Framework holds `M` until second-order evidence (specialised-only firm cost-of-capital falls below vertically-integrated firm's) materialises.
 
 ## 4. Stack effect reasoning
-- **L1-L2 +**: operators specialise, benefit from focus but lose above-the-stack margin
+- **L1 +**: operators specialise and benefit from focus at the physical layer
+- **L2 -**: the compute layer loses the above-the-stack margin that integration used to carry, and is left competing on price
 - **L3-L5 ++**: software / orchestration / inference layers become independently financeable businesses
 - **L6 +**: middleware / cross-cloud routing captures value across the specialisation gap
 

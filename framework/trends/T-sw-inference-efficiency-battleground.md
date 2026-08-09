@@ -43,6 +43,8 @@ As inference exceeds training in total compute consumption (~2:1 by 2028 Gartner
 
 ## 4. Stack effect reasoning
 - **L3 +**: inference-aware scheduling (prefill/decode split, KV cache tiering) becomes orchestration-layer differentiator
+- **L2 -**: raw capacity commoditises as the margin migrates to the serving layer above it
+- **L7 -**: applications capture less of the token economics once serving efficiency, not application logic, sets the price
 - **L5 ++**: model-serving is where the margin lives; proprietary kernels + quantisation stacks capture value
 - **L6 +**: cross-provider inference routing valuable when providers compete on tokens/watt
 

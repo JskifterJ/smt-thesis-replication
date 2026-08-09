@@ -43,6 +43,8 @@ EU Data Act (effective September 2025), GAIA-X, AI Act enforcement, and CSRD rep
 `H` — the regulatory framework is codified. Only reversal path: a major EU-US trade deal that reciprocally deregulates cloud dependency, which is not on the political horizon in either direction.
 
 ## 4. Stack effect reasoning
+- **L-2 +**: sovereignty procurement increasingly specifies the power source as well as the jurisdiction, which advantages operators holding European generation or long-term contracts against it
+- **L-1a +**: European chip-design initiatives gain policy support under the same programmes, though the effect is weaker and slower than at the infrastructure layers
 - **L1 ++**: DC operators in EU jurisdictions capture procurement mandated by sovereignty; Nordic hydro + French nuclear compound the effect
 - **L2 +**: bare-metal operators with EU footprint benefit from procurement preference
 - **L3 +**: orchestration + compliance-by-design becomes a defensibility mechanism

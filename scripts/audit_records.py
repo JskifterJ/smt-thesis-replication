@@ -73,10 +73,33 @@ def prose_archetypes(text):
     return out
 
 
+ORDER = ["L-2", "L-1a", "L-1b", "L1", "L2", "L3", "L4", "L5", "L6", "L7"]
+
+
 def prose_layers(text):
-    """-> {layer: ordinal} from section 4 bullets like '**L1 ++**: ...'."""
+    """-> {layer: ordinal} from section 4.
+
+    Three notations are in use across the records and all three are honoured:
+      **L1 ++**       a single layer
+      **L1-L2 +**     an inclusive range over the positive-numbered layers.
+                      Note L-2 / L-1a / L-1b are single layers whose names
+                      contain a hyphen, so a range is only ever L<d>-L<d>.
+      Every layer `+` a blanket statement covering the whole stack
+    """
+    sec = section(text, 4)
     out = {}
-    for m in re.finditer(r"\*\*(L-?[0-9ab]+)\s*(\+\+|--|\+|-|0)\*\*", section(text, 4)):
+
+    m = re.search(r"Every layer\s*[`\*]*(\+\+|--|\+|-|0)[`\*]*", sec)
+    if m:
+        for L in ORDER:
+            out[L] = ARROW[m.group(1)]
+
+    for m in re.finditer(r"\*\*L(\d)\s*-\s*L(\d)\s*(\+\+|--|\+|-|0)\*\*", sec):
+        a, b = int(m.group(1)), int(m.group(2))
+        for n in range(min(a, b), max(a, b) + 1):
+            out["L%d" % n] = ARROW[m.group(3)]
+
+    for m in re.finditer(r"\*\*(L-2|L-1a|L-1b|L\d)\s*(\+\+|--|\+|-|0)\*\*", sec):
         out[m.group(1)] = ARROW[m.group(2)]
     return out
 

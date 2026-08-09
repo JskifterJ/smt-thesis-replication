@@ -42,6 +42,7 @@ The March 2026 LiteLLM supply-chain compromise (TeamPCP threat actor; stolen mai
 ## 4. Stack effect reasoning
 - **L2 +**: single-tenant isolation and secure enclaves gain premium
 - **L3 ++**: hardened orchestration (K8s policy enforcement, secrets management, workload identity) becomes a technical requirement, not a nice-to-have
+- **L4 -**: aggregating across heterogeneous providers multiplies the attestation surface; a single perimeter cannot be asserted over supply the aggregator does not control
 - **L5 +**: model-serving APIs need supply-chain-verified inference containers (e.g., Red Hat quantised model cards approach)
 - **L6 +**: middleware layer that abstracts security posture across providers accrues value
 

@@ -43,6 +43,7 @@ Google (TPU v7p), AWS (Trainium 2, Inferentia 3), Microsoft (Maia), Meta (MTIA),
 
 ## 4. Stack effect reasoning
 - **L-1a -**: NVIDIA's monopoly pricing power erodes
+- **L7 +**: applications built against a hyperscaler's proprietary stack inherit its switching costs, which is the commercial purpose of the silicon programme
 - **L5 -**: model-serving inside hyperscaler ecosystems locks to hyperscaler silicon, harder for third-party inference platforms to compete on hyperscaler-hosted workloads
 
 ## 5. Effect on archetypes

@@ -45,6 +45,7 @@ Already materialised in the US (Chang, June 2026: grid connection queues into 20
 `H` because the trend rests on physical infrastructure lead times (grid buildout: 5-10 years) that do not shrink with capital injection. Falsification would require a step-change in nuclear SMR deployment or a demand collapse. Neither is likely within the framework's 7-year horizon.
 
 ## 4. Stack effect reasoning
+- **L-2 ++**: generation is the binding constraint itself. Owning or contracting firm capacity ahead of the interconnect queue is what the whole trend is about, and it is the layer where the scarcity originates rather than propagates
 - **L1 ++**: physical datacenter operators with existing PPAs and interconnect queue positions capture rents; new entrants blocked
 - **L2 +**: bare-metal operators with locked-in DC leases inherit the moat
 - **L4 +**: existing GPU capacity becomes more valuable to route, since new supply is bottlenecked
