@@ -45,7 +45,7 @@ Legal, biotech, financial services, and other knowledge-intensive firms are hiri
 - **L5 ++**: fine-tuning-plus-serving flywheel captures enterprise workload; Together AI + Baseten model
 
 ## 5. Effect on archetypes
-- Hyperscaler ↑ — Bedrock Custom Models, Vertex AI Model Garden, Azure OpenAI Service; but enterprise-data concerns push some workload out
+- Hyperscaler 0 — Bedrock Custom Models, Vertex AI Model Garden, Azure OpenAI Service; but enterprise-data concerns push some workload out
 - Neocloud ↑ — mid-tier cluster demand (16-64 GPUs) fits neocloud sweet spot
 - Orchestrator ↑ — managed fine-tuning pipelines are software-layer value
 - Aggregator ↑ — QLoRA on-demand across supply is exactly what marketplaces enable

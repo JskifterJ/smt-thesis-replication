@@ -44,7 +44,7 @@ Market-analyst C1-C2: two curves are conflated. A forward curve on compute *rent
 `H` on price discovery happening. `M` on the mechanism (default vs. futures markets vs. insurance clearing) being predominantly default-driven; the contested view (Harrison ETF filings) suggests futures may lead. Framework preserves the tension.
 
 ## 4. Stack effect reasoning
-- **L-1 -**: NVIDIA loses pricing opacity on prior-generation hardware
+- **L-1a -**: NVIDIA loses pricing opacity on prior-generation hardware
 - **L2 --**: asset-heavy operators exposed to collateral write-downs
 - **L4 ++**: aggregators access newly priced supply at cleared rates; forward markets create hedging instruments
 - **L5 +**: inference platforms benefit from cheaper amortised hardware feeding compute rentals
@@ -52,7 +52,7 @@ Market-analyst C1-C2: two curves are conflated. A forward curve on compute *rent
 ## 5. Effect on archetypes
 - Hyperscaler ↑ — self-insured against residual risk via corporate cash flow (Market-analyst C4)
 - Neocloud ↓↓ — collateral bifurcation exposure; refinancing at newly discovered residuals
-- Orchestrator 0 — software layer decoupled
+- Orchestrator ↑ — software layer decoupled
 - Aggregator ↑↑ — orphaned capacity is the aggregator's primary inventory
 - Inference-first ↑ — cheaper amortised compute
 - Sovereign 0 — government cost of capital insulates from market-based discovery

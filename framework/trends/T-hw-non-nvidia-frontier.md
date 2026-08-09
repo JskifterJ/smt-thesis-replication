@@ -41,14 +41,14 @@ Z.ai's GLM-5.1 (April 2026) is a 754B MoE frontier model trained entirely on Hua
 `M` because CUDA lock-in remains real (Korinek 2025: 92% NVIDIA data-centre GPU share end-2023 sustained partly through software ecosystem). The trend materialises unevenly: fast in China (geopolitical necessity), slow in Western hyperscalers (custom silicon programmes proceed but NVIDIA still primary), slow in enterprise. A `H` rating would require CUDA displacement, which is not credible in 3-year window.
 
 ## 4. Stack effect reasoning
-- **L-1 --**: NVIDIA pricing power erodes at the margin as alternatives prove viable
+- **L-1a --**: NVIDIA pricing power erodes at the margin as alternatives prove viable
 - **L2 -**: neoclouds built on NVIDIA-only fabric face substitution pressure
 - **L3 -**: orchestration must support heterogeneous silicon (ROCm, XLA, Ascend runtimes)
 - **L5 +**: inference-serving stacks that abstract across silicon (vLLM, SGLang) become more valuable
 
 ## 5. Effect on archetypes
 - Hyperscaler ↑ — custom silicon programmes finally have a market foil (China proof point)
-- Neocloud ↓ — NVIDIA-only fabric is a lock-in that becomes a vulnerability
+- Neocloud ↓↓ — NVIDIA-only fabric is a lock-in that becomes a vulnerability
 - Orchestrator ↑ — cross-silicon abstraction becomes primary technical challenge and moat
 - Aggregator 0 — supply diversifies but user demand remains NVIDIA-heavy in West
 - Inference-first ↑ — silicon-agnostic serving stacks widen addressable supply

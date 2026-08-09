@@ -42,12 +42,12 @@ Google (TPU v7p), AWS (Trainium 2, Inferentia 3), Microsoft (Maia), Meta (MTIA),
 `H` — custom silicon programmes are well-funded, publicly disclosed, and part of stated strategy. Failure mode is not "programmes don't ship" but "programmes ship but don't materially displace NVIDIA at scale," which is a lesser concern.
 
 ## 4. Stack effect reasoning
-- **L-1 -**: NVIDIA's monopoly pricing power erodes
+- **L-1a -**: NVIDIA's monopoly pricing power erodes
 - **L5 -**: model-serving inside hyperscaler ecosystems locks to hyperscaler silicon, harder for third-party inference platforms to compete on hyperscaler-hosted workloads
 
 ## 5. Effect on archetypes
 - Hyperscaler ↑↑ — deepens ecosystem lock-in; reduces silicon cost as a bottleneck
-- Neocloud ↓ — customers using hyperscaler custom silicon leave neoclouds' addressable market
+- Neocloud ↓↓ — customers using hyperscaler custom silicon leave neoclouds' addressable market
 - Orchestrator ↓ — cross-silicon complexity increases (must support TPU + Trainium + NVIDIA at minimum)
 - Aggregator 0 — hyperscaler custom silicon doesn't reach aggregator supply
 - Inference-first ↓ — TPU / Trainium-hosted inference eats into third-party inference-platform market

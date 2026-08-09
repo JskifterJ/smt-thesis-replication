@@ -49,7 +49,7 @@ Frontier training labs will not accept the 15-20% MFU (Model FLOP Utilisation) t
 ## 5. Effect on archetypes
 - Hyperscaler ↓ — loses frontier training workloads to bare-metal neoclouds
 - Neocloud ↑↑ — the trend's primary beneficiary; orchestration + bare-metal is the winning combination
-- Orchestrator ↑↑ — SUNK-style hybrid orchestration is a durable software moat above commoditising bare-metal
+- Orchestrator ↑ — SUNK-style hybrid orchestration is a durable software moat above commoditising bare-metal
 - Aggregator 0 — training workloads don't route across aggregators (frontier labs procure direct)
 - Inference-first 0 — orthogonal (inference not affected by training-orientation)
 - Sovereign ↑ — sovereign clouds that bake in bare-metal + orchestration compete for regulated-industry training workloads

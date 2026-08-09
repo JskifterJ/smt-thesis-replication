@@ -49,7 +49,7 @@ The March 2026 LiteLLM supply-chain compromise (TeamPCP threat actor; stolen mai
 - Hyperscaler ↑ — mature security stacks + compliance certifications; supply-chain hygiene is a strength
 - Neocloud ↑ — investment in bare-metal + single-tenant already reduces attack surface; can lean into this
 - Orchestrator ↑ — Northflank SOC 2 Type II model shows this can be a moat for orchestration players
-- Aggregator ↓ — heterogeneous provider supply creates a compliance-perimeter problem
+- Aggregator ↓↓ — heterogeneous provider supply creates a compliance-perimeter problem
 - Inference-first ↓ — API surface = attack surface; needs supply-chain verification
 - Sovereign ↑↑ — sovereign clouds bake security compliance in from day zero; the trend reinforces the positioning
 

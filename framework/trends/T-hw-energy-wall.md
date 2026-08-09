@@ -51,7 +51,7 @@ Already materialised in the US (Chang, June 2026: grid connection queues into 20
 
 ## 5. Effect on archetypes
 - Hyperscaler ↑ — capital + long PPA horizons + acquisition of DC land (Google Intersect Power $4.75B) compound
-- Neocloud ↑ — those with locked capacity retain value; those trying to expand face capex escalation
+- Neocloud ↓ — those with locked capacity retain value; those trying to expand face capex escalation
 - Orchestrator 0 — layer above the physical constraint
 - Aggregator ↑ — existing supply gets scarcer, routing across it more valuable
 - Inference-first ↓ — higher variable cost passes through to per-token pricing

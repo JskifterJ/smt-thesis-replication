@@ -53,12 +53,12 @@ Deschapell (CTO, HydraHost): the GPU compute industry is splitting into "AI fact
 - **L6 +**: middleware / cross-cloud routing captures value across the specialisation gap
 
 ## 5. Effect on archetypes
-- Hyperscaler ↓ — full-stack integration becomes a competitive disadvantage on cost of capital at each layer
+- Hyperscaler ↓↓ — full-stack integration becomes a competitive disadvantage on cost of capital at each layer
 - Neocloud ↓ (in split scenario) — pure operators may be forced to graduate (FluidStack pattern) or shrink to L1-L2 role
 - Orchestrator ↑↑ — the divergence's natural beneficiary
 - Aggregator ↑↑ — brokering across the operator/software divide is exactly the aggregator's function
 - Inference-first ↑↑ — the "fabless winners" per Deschapell's April 2026 cohort
-- Sovereign 0 — sovereign clouds may resist divergence (bundled compliance) — mixed effect
+- Sovereign ↓ — sovereign clouds may resist divergence (bundled compliance) — mixed effect
 
 ## 6. Evidence base
 - Deschapell HydraHost blog (Mar 2025): TSMC-moment analogy; named cohort Vast/RunPod/Salad/SF Compute

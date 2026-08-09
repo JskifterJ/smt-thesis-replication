@@ -52,8 +52,8 @@ EU Data Act (effective September 2025), GAIA-X, AI Act enforcement, and CSRD rep
 ## 5. Effect on archetypes
 - Hyperscaler ↓ — US hyperscalers face growing compliance complexity; European partnerships (Microsoft-DE1, Google Sovereign Cloud) offset partially
 - Neocloud 0 → ↑ — EU-focused neoclouds (Nebius, Northern Data, Fluidos) benefit; US neoclouds face EU export
-- Orchestrator ↑ — compliance-by-design orchestration platforms gain
-- Aggregator 0 — jurisdictional constraints complicate cross-provider routing; may need EU-only supply
+- Orchestrator 0 — compliance-by-design orchestration platforms gain
+- Aggregator ↓ — jurisdictional constraints complicate cross-provider routing; may need EU-only supply
 - Inference-first ↑ — model-serving with EU data residency is a distinct product
 - Sovereign ↑↑ — the trend's primary and direct beneficiary
 

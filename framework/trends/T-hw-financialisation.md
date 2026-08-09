@@ -52,10 +52,10 @@ The GPU compute buildout is financed through circular investment-and-procurement
 ## 5. Effect on archetypes
 - Hyperscaler ↑ — internalise financing; hedge financing regime (Othman)
 - Neocloud ↓↓ — speculative or Ponzi regime (Othman); depreciation time bomb (Solanki §7)
-- Orchestrator 0 — software layer decoupled from hardware financing
+- Orchestrator ↑ — software layer decoupled from hardware financing
 - Aggregator ↑ — orphaned inventory clears through them (Market-analyst C7); risk transmits through price channel but not balance sheet
 - Inference-first ↑ — cheaper capacity inputs from distressed cohort
-- Sovereign ↑ — government-backed capital immune to circular-loop dynamics
+- Sovereign 0 — government-backed capital immune to circular-loop dynamics
 
 ## 6. Evidence base
 - Solanki 2026 §Table 1: seven circular loops, $1.4T committed

@@ -52,7 +52,7 @@ As inference exceeds training in total compute consumption (~2:1 by 2028 Gartner
 - Orchestrator ↑ — inference-aware scheduling as new dimension of orchestration value
 - Aggregator 0 — inference-serving typically happens on dedicated infrastructure, not spot routing
 - Inference-first ↑↑ — the trend's primary beneficiary
-- Sovereign ↑ — inference-serving compliance requirements (data residency for token generation) favour sovereign clouds
+- Sovereign 0 — inference-serving compliance requirements (data residency for token generation) favour sovereign clouds
 
 ## 6. Evidence base
 - Niu et al. 2026 §Table 3: inference >90% of total LLM energy per AWS operational data
