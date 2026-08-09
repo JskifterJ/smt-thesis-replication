@@ -70,8 +70,8 @@ hydrahost2025nvidialepton,bibkey_zotero,industry_blog,hardware,HydraHost,Hydra H
 hydrahost2025seedplus,bibkey_zotero,industry_blog,meta,HydraHost,HydraHost raises seed-plus led by Flume Ventures,2025,https://hydrahost.com/post/hydra-host-raises-seed-plus-led-by-flume-ventures,,,in_bib_unused,FALSE,02_lit_review/references.bib,
 hydrahost2026sovereignai,bibkey_zotero,industry_blog,meta,HydraHost,Sovereign AI,2026,https://hydrahost.com/sovereign-ai,,,in_bib_unused,FALSE,02_lit_review/references.bib,
 hydrahost2026web,bibkey_zotero,industry_blog,meta,HydraHost,HydraHost corporate website,2026,https://hydrahost.com/,,,in_bib_unused,FALSE,02_lit_review/references.bib,
-icn2026edgecompute,bibkey_zotero,misc,cross-axis,"Research, ICN GPU Industry",Edge Compute Distribution — Benchmarks and Forecasts,2026,,T-xa-jevons-paradox,,verified,FALSE,02_lit_review/references.bib,
-icn2026energywalldata,bibkey_zotero,misc,hardware,"Research, ICN GPU Industry",Energy Wall — Comparable Numbers Research,2026,,T-hw-energy-wall,,verified,FALSE,02_lit_review/references.bib,
+icn2026edgecompute,bibkey_zotero,misc,cross-axis,Internal GPU industry research,Edge Compute Distribution — Benchmarks and Forecasts,2026,,T-xa-jevons-paradox,,verified,FALSE,02_lit_review/references.bib,
+icn2026energywalldata,bibkey_zotero,misc,hardware,Internal GPU industry research,Energy Wall — Comparable Numbers Research,2026,,T-hw-energy-wall,,verified,FALSE,02_lit_review/references.bib,
 iea2025energyai,bibkey_zotero,analyst_report,hardware,"Agency, International Energy",Energy and AI,2025,https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai,,,in_bib_unused,FALSE,02_lit_review/references.bib,
 jacobides2005industrychange,bibkey_zotero,academic,meta,"Jacobides, Michael G.",Industry change through vertical disintegration: How and why markets emerged in mortgage banking,2005,,,,in_bib_unused,FALSE,02_lit_review/references.bib,
 jacobides2006benefitingfrominnovation,bibkey_zotero,academic,meta,,"Benefiting from innovation: Value creation, value appropriation and the role of industry architectures",2006,,,,in_bib_unused,FALSE,02_lit_review/references.bib,
@@ -182,31 +182,31 @@ sources/articles/ariel-deschapell-compute-grading.md,gpu_industry_curated,report
 sources/interviews/demis-hassabis-agi-bottlenecks.txt,gpu_industry_curated,interview,ai-models,Demis Hassabis (DeepMind CEO),"Demis Hassabis on AGI, Bottlenecks, and the Future of AI",2026,,,,curated_external,FALSE,sources/interviews/demis-hassabis-agi-bottlenecks.txt,"Tags: [agi, bottlenecks, scaling-laws, compute-requirements, timeline]. Relevance: high. Deck slide: S18"
 sources/interviews/dylan-patel-datacenter-2026.txt,gpu_industry_curated,interview,hardware,Dylan Patel (SemiAnalysis),"Dylan Patel (SemiAnalysis) - The Datacenter in 2026, CPUs, RL Environments, and Agent-Driven Workloads",2026,,,,curated_external,FALSE,sources/interviews/dylan-patel-datacenter-2026.txt,"Tags: [datacenter-2026, cpu-gpu-allocation, reinforcement-learning, agent-workloads, capacity-planning]. Relevance: high. Deck slide: S6, S15b"
 sources/podcasts/ai-engineering-podcast-gpu-clouds.json,gpu_industry_curated,podcast,hardware,"AI Engineering Podcast (featuring Hugo Shi, Saturn Cloud)","AI Engineering Podcast - GPU Clouds, Aggregators, and the Economics of AI Compute",2025,https://open.spotify.com/episode/2aNuZT3E6f3tAFUeB7KWhd,,,curated_external,FALSE,sources/podcasts/ai-engineering-podcast-gpu-clouds.json,"Tags: [gpu-clouds, aggregators, provider-landscape, cost, orchestration, bare-metal]. Relevance: high. Deck slide: S6, S9"
-sources/reports/clustermax-2-0.md,gpu_industry_curated,report,cross-sphere,GPU Industry Research (ICN),"ClusterMAX 2.0 - Strategic Analysis of GPU Cloud Economics, Competitive Landscape, and Market Positioning",2026,,,,curated_external,FALSE,sources/reports/clustermax-2-0.md,"Tags: [market-analysis, competitive-landscape, gpu-economics, cloud-positioning, business-models]. Relevance: high. Deck slide: S22, S23, S24"
+sources/reports/clustermax-2-0.md,gpu_industry_curated,report,cross-sphere,GPU industry research (internal),"ClusterMAX 2.0 - Strategic Analysis of GPU Cloud Economics, Competitive Landscape, and Market Positioning",2026,,,,curated_external,FALSE,sources/reports/clustermax-2-0.md,"Tags: [market-analysis, competitive-landscape, gpu-economics, cloud-positioning, business-models]. Relevance: high. Deck slide: S22, S23, S24"
 sources/reports/edge-compute-distribution-data.md,gpu_industry_curated,report,ai-models,"Compiled from IDC, Apple, Qualcomm, MediaTek, Google (research compiled by Claude)",Edge Compute Distribution — Benchmarks & Forecasts,2026,,,,curated_external,FALSE,sources/reports/edge-compute-distribution-data.md,"Tags: [edge-compute, on-device, inference, npu, iphone, mediatek, idc, agentic-storage, jevons-edge]. Relevance: high. Deck slide: S15b (Edge Distribution), S12 (Context is Gold)"
 sources/reports/energy-wall-data.md,gpu_industry_curated,report,hardware,"Compiled from IEA, Goldman Sachs, EIA, NVIDIA specs",Energy Wall — Comparable Numbers Research,2026,,,,curated_external,FALSE,sources/reports/energy-wall-data.md,"Tags: [energy-wall, datacenter-power, household-comparison, nuclear, ppa, eia, iea, goldman-sachs]. Relevance: high. Deck slide: S6 (Energy Wall)"
 sources/reports/epoch-ai-capacity-doubling.md,gpu_industry_curated,report,hardware,Epoch AI,Global AI Computing Capacity is Doubling Every 7 Months,2025,https://www.epochai.org/,,,curated_external,FALSE,sources/reports/epoch-ai-capacity-doubling.md,"Tags: [capacity-growth, scaling, training-compute, compute-doubling, exponential-growth]. Relevance: high. Deck slide: S4, S6"
 sources/reports/epoch-ai-scaling-2030.md,gpu_industry_curated,report,hardware,Epoch AI,Can Scaling Continue Through 2030? Deep Analysis of Scaling Laws and Physical Constraints,2024,https://www.epochai.org/,,,curated_external,FALSE,sources/reports/epoch-ai-scaling-2030.md,"Tags: [scaling-laws, physical-constraints, energy-wall, compute-growth, 2030-projections]. Relevance: high. Deck slide: S4, S6"
 sources/reports/gtc-2026-jensen-data.md,gpu_industry_curated,report,hardware,"Jensen Huang, NVIDIA (research compiled by Claude)",NVIDIA GTC 2026 Keynote — Key Data Points,2026,https://www.tomshardware.com/news/live/nvidia-gtc-2026-keynote-live-blog-jensen-huang,,,curated_external,FALSE,sources/reports/gtc-2026-jensen-data.md,"Tags: [gtc-2026, jensen-huang, blackwell, vera-rubin, inference, tokens-per-watt, energy, performance]. Relevance: high. Deck slide: S5 (GPU Generation Lifecycle), S6 (Energy Wall), S7 (Silicon Diversification), S8 (Memory & Bandwidth)"
 sources/x-posts/venn-slide-snippets-curated.md,gpu_industry_curated,curated-mix,cross-sphere,Various,12 Curated Industry Snippets — Venn Slide (pres3 S-new),2026,,,,curated_external,FALSE,sources/x-posts/venn-slide-snippets-curated.md,"Tags: [venn-slide, hardware, software, ai-models, inference, energy, orchestration, open-weight, agentic]. Relevance: high. Deck slide: S-venn (new slide between Jevons and Three Spheres)"
-ICN-MTG-2026-02-05-seb-jojo,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
-ICN-MTG-2026-02-17-seb-jj,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
-ICN-MTG-2026-03-04-seb-stack,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
-ICN-MTG-2026-03-13-darran-jj,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
-ICN-MTG-2026-03-19-janhavi-jj,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
-ICN-MTG-2026-03-25-pres1-dryrun,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
-ICN-MTG-2026-03-27-leo-jj,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
-ICN-MTG-2026-03-31-andrei-jj,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
-ICN-MTG-2026-03-31-leo-weekly,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
-ICN-MTG-2026-04-02-marketing-js,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
-ICN-MTG-2026-04-21-gpu-strategy-cw,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
-ICN-MTG-2026-05-05-gpu-strat,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
-ICN-MTG-2026-05-15-seb-checkin,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
-ICN-STRAT-2026-04-30-session-decision,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
-ICN-STRAT-2026-04-ecosystem-map,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
-ICN-STRAT-2026-04-hydrahost-sf-deep,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
-ICN-STRAT-2026-05-01-competitive-landscape,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
-ICN-STRAT-2026-05-01-offering-matrix,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
-ICN-STRAT-2026-05-01-platform-design,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
-ICN-STRAT-2026-05-01-scope,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
+INT-MTG-2026-02-05-a,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
+INT-MTG-2026-02-17-a,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
+INT-MTG-2026-03-04-a,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
+INT-MTG-2026-03-13-a,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
+INT-MTG-2026-03-19-a,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
+INT-MTG-2026-03-25-a,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
+INT-MTG-2026-03-27-a,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
+INT-MTG-2026-03-31-a,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
+INT-MTG-2026-03-31-b,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
+INT-MTG-2026-04-02-a,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
+INT-MTG-2026-04-21-a,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
+INT-MTG-2026-05-05-a,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
+INT-MTG-2026-05-15-a,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
+INT-STRAT-2026-04-30-a,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
+INT-STRAT-2026-04-a,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
+INT-STRAT-2026-04-b,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
+INT-STRAT-2026-05-01-a,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
+INT-STRAT-2026-05-01-b,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
+INT-STRAT-2026-05-01-c,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
+INT-STRAT-2026-05-01-d,internal,internal,,,,,,,,internal,FALSE,02_lit_review/internal_sources.md,
 gpu_industry_trends_notes,internal,internal_research,ai-models,,,,,T-am-agentic-workload-shift;T-am-fine-tuning-proliferation;T-am-open-weight-frontier;T-hw-hyperscaler-custom-silicon;T-hw-non-nvidia-frontier;T-sw-hypervisor-tax-elimination;T-sw-inference-efficiency-battleground;T-sw-supply-chain-security;T-xa-eu-sovereignty-demand;T-xa-jevons-paradox,,internal,FALSE,02_lit_review/internal_sources.md,
