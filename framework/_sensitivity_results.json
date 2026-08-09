@@ -1,0 +1,2229 @@
+{
+  "generated_by": "05_framework/tools/sensitivity.py",
+  "trend_count": 21,
+  "sensitivity_top_trends": {
+    "Hyperscaler": {
+      "now": {
+        "baseline": 53.498,
+        "min": 50.498,
+        "max": 53.498,
+        "flex_span": 3.0,
+        "flex_details": [
+          {
+            "trend": "T-am-agentic-workload-shift",
+            "flex": "prob-1",
+            "delta_score": -3.0
+          },
+          {
+            "trend": "T-xa-jevons-paradox",
+            "flex": "prob-1",
+            "delta_score": -2.375
+          },
+          {
+            "trend": "T-hw-energy-wall",
+            "flex": "prob-1",
+            "delta_score": -2.0
+          },
+          {
+            "trend": "T-hw-deployment-heterogeneity-persists",
+            "flex": "prob-1",
+            "delta_score": -1.5
+          },
+          {
+            "trend": "T-sw-inference-efficiency-battleground",
+            "flex": "prob-1",
+            "delta_score": -1.25
+          }
+        ]
+      },
+      "1yr": {
+        "baseline": 65.389,
+        "min": 62.389,
+        "max": 65.389,
+        "flex_span": 3.0,
+        "flex_details": [
+          {
+            "trend": "T-am-agentic-workload-shift",
+            "flex": "prob-1",
+            "delta_score": -3.0
+          },
+          {
+            "trend": "T-xa-jevons-paradox",
+            "flex": "prob-1",
+            "delta_score": -2.375
+          },
+          {
+            "trend": "T-hw-energy-wall",
+            "flex": "prob-1",
+            "delta_score": -2.0
+          },
+          {
+            "trend": "T-hw-deployment-heterogeneity-persists",
+            "flex": "prob-1",
+            "delta_score": -1.5
+          },
+          {
+            "trend": "T-hw-behind-the-meter-generation",
+            "flex": "prob-1",
+            "delta_score": -1.4
+          }
+        ]
+      },
+      "3yr": {
+        "baseline": 74.98,
+        "min": 71.98,
+        "max": 74.98,
+        "flex_span": 3.0,
+        "flex_details": [
+          {
+            "trend": "T-am-agentic-workload-shift",
+            "flex": "prob-1",
+            "delta_score": -3.0
+          },
+          {
+            "trend": "T-xa-jevons-paradox",
+            "flex": "prob-1",
+            "delta_score": -2.375
+          },
+          {
+            "trend": "T-hw-behind-the-meter-generation",
+            "flex": "prob-1",
+            "delta_score": -2.0
+          },
+          {
+            "trend": "T-hw-energy-wall",
+            "flex": "prob-1",
+            "delta_score": -2.0
+          },
+          {
+            "trend": "T-am-generative-media",
+            "flex": "prob-1",
+            "delta_score": -1.575
+          }
+        ]
+      },
+      "5yr": {
+        "baseline": 75.789,
+        "min": 72.789,
+        "max": 75.789,
+        "flex_span": 3.0,
+        "flex_details": [
+          {
+            "trend": "T-am-agentic-workload-shift",
+            "flex": "prob-1",
+            "delta_score": -3.0
+          },
+          {
+            "trend": "T-xa-jevons-paradox",
+            "flex": "prob-1",
+            "delta_score": -2.375
+          },
+          {
+            "trend": "T-hw-behind-the-meter-generation",
+            "flex": "prob-1",
+            "delta_score": -2.0
+          },
+          {
+            "trend": "T-hw-energy-wall",
+            "flex": "prob-1",
+            "delta_score": -2.0
+          },
+          {
+            "trend": "T-am-generative-media",
+            "flex": "prob-1",
+            "delta_score": -1.575
+          }
+        ]
+      }
+    },
+    "Neocloud": {
+      "now": {
+        "baseline": 17.802,
+        "min": 15.177,
+        "max": 19.927,
+        "flex_span": 4.75,
+        "flex_details": [
+          {
+            "trend": "T-sw-hypervisor-tax-elimination",
+            "flex": "prob-1",
+            "delta_score": -2.625
+          },
+          {
+            "trend": "T-hw-financialisation",
+            "flex": "prob-1",
+            "delta_score": 2.125
+          },
+          {
+            "trend": "T-am-open-weight-frontier",
+            "flex": "prob-1",
+            "delta_score": -1.713
+          },
+          {
+            "trend": "T-hw-deployment-heterogeneity-persists",
+            "flex": "prob-1",
+            "delta_score": -1.625
+          },
+          {
+            "trend": "T-xa-eu-sovereignty-demand",
+            "flex": "prob-1",
+            "delta_score": -1.6
+          }
+        ]
+      },
+      "1yr": {
+        "baseline": 17.643,
+        "min": 15.018,
+        "max": 19.768,
+        "flex_span": 4.75,
+        "flex_details": [
+          {
+            "trend": "T-sw-hypervisor-tax-elimination",
+            "flex": "prob-1",
+            "delta_score": -2.625
+          },
+          {
+            "trend": "T-hw-financialisation",
+            "flex": "prob-1",
+            "delta_score": 2.125
+          },
+          {
+            "trend": "T-am-open-weight-frontier",
+            "flex": "prob-1",
+            "delta_score": -1.712
+          },
+          {
+            "trend": "T-hw-deployment-heterogeneity-persists",
+            "flex": "prob-1",
+            "delta_score": -1.625
+          },
+          {
+            "trend": "T-xa-eu-sovereignty-demand",
+            "flex": "prob-1",
+            "delta_score": -1.6
+          }
+        ]
+      },
+      "3yr": {
+        "baseline": 17.866,
+        "min": 15.241,
+        "max": 19.991,
+        "flex_span": 4.75,
+        "flex_details": [
+          {
+            "trend": "T-sw-hypervisor-tax-elimination",
+            "flex": "prob-1",
+            "delta_score": -2.625
+          },
+          {
+            "trend": "T-hw-financialisation",
+            "flex": "prob-1",
+            "delta_score": 2.125
+          },
+          {
+            "trend": "T-am-open-weight-frontier",
+            "flex": "prob-1",
+            "delta_score": -1.712
+          },
+          {
+            "trend": "T-hw-deployment-heterogeneity-persists",
+            "flex": "prob-1",
+            "delta_score": -1.625
+          },
+          {
+            "trend": "T-xa-eu-sovereignty-demand",
+            "flex": "prob-1",
+            "delta_score": -1.6
+          }
+        ]
+      },
+      "5yr": {
+        "baseline": 18.276,
+        "min": 15.651,
+        "max": 20.401,
+        "flex_span": 4.75,
+        "flex_details": [
+          {
+            "trend": "T-sw-hypervisor-tax-elimination",
+            "flex": "prob-1",
+            "delta_score": -2.625
+          },
+          {
+            "trend": "T-hw-financialisation",
+            "flex": "prob-1",
+            "delta_score": 2.125
+          },
+          {
+            "trend": "T-am-open-weight-frontier",
+            "flex": "prob-1",
+            "delta_score": -1.712
+          },
+          {
+            "trend": "T-hw-deployment-heterogeneity-persists",
+            "flex": "prob-1",
+            "delta_score": -1.625
+          },
+          {
+            "trend": "T-xa-eu-sovereignty-demand",
+            "flex": "prob-1",
+            "delta_score": -1.6
+          }
+        ]
+      }
+    },
+    "Orchestrator": {
+      "now": {
+        "baseline": 53.51,
+        "min": 50.835,
+        "max": 53.51,
+        "flex_span": 2.675,
+        "flex_details": [
+          {
+            "trend": "T-am-agentic-workload-shift",
+            "flex": "prob-1",
+            "delta_score": -2.675
+          },
+          {
+            "trend": "T-xa-jevons-paradox",
+            "flex": "prob-1",
+            "delta_score": -2.3
+          },
+          {
+            "trend": "T-am-open-weight-frontier",
+            "flex": "prob-1",
+            "delta_score": -2.037
+          },
+          {
+            "trend": "T-sw-hypervisor-tax-elimination",
+            "flex": "prob-1",
+            "delta_score": -1.75
+          },
+          {
+            "trend": "T-sw-ai-code-cost-tradeoff",
+            "flex": "prob-1",
+            "delta_score": -1.312
+          }
+        ]
+      },
+      "1yr": {
+        "baseline": 59.922,
+        "min": 57.247,
+        "max": 59.922,
+        "flex_span": 2.675,
+        "flex_details": [
+          {
+            "trend": "T-am-agentic-workload-shift",
+            "flex": "prob-1",
+            "delta_score": -2.675
+          },
+          {
+            "trend": "T-xa-jevons-paradox",
+            "flex": "prob-1",
+            "delta_score": -2.3
+          },
+          {
+            "trend": "T-am-open-weight-frontier",
+            "flex": "prob-1",
+            "delta_score": -2.038
+          },
+          {
+            "trend": "T-sw-hypervisor-tax-elimination",
+            "flex": "prob-1",
+            "delta_score": -1.75
+          },
+          {
+            "trend": "T-sw-ai-code-cost-tradeoff",
+            "flex": "prob-1",
+            "delta_score": -1.313
+          }
+        ]
+      },
+      "3yr": {
+        "baseline": 65.197,
+        "min": 62.522,
+        "max": 65.197,
+        "flex_span": 2.675,
+        "flex_details": [
+          {
+            "trend": "T-am-agentic-workload-shift",
+            "flex": "prob-1",
+            "delta_score": -2.675
+          },
+          {
+            "trend": "T-xa-jevons-paradox",
+            "flex": "prob-1",
+            "delta_score": -2.3
+          },
+          {
+            "trend": "T-am-open-weight-frontier",
+            "flex": "prob-1",
+            "delta_score": -2.037
+          },
+          {
+            "trend": "T-sw-hypervisor-tax-elimination",
+            "flex": "prob-1",
+            "delta_score": -1.75
+          },
+          {
+            "trend": "T-am-fine-tuning-proliferation",
+            "flex": "prob-1",
+            "delta_score": -1.625
+          }
+        ]
+      },
+      "5yr": {
+        "baseline": 65.757,
+        "min": 63.082,
+        "max": 65.757,
+        "flex_span": 2.675,
+        "flex_details": [
+          {
+            "trend": "T-am-agentic-workload-shift",
+            "flex": "prob-1",
+            "delta_score": -2.675
+          },
+          {
+            "trend": "T-xa-jevons-paradox",
+            "flex": "prob-1",
+            "delta_score": -2.3
+          },
+          {
+            "trend": "T-am-open-weight-frontier",
+            "flex": "prob-1",
+            "delta_score": -2.037
+          },
+          {
+            "trend": "T-sw-hypervisor-tax-elimination",
+            "flex": "prob-1",
+            "delta_score": -1.75
+          },
+          {
+            "trend": "T-am-fine-tuning-proliferation",
+            "flex": "prob-1",
+            "delta_score": -1.625
+          }
+        ]
+      }
+    },
+    "Aggregator": {
+      "now": {
+        "baseline": 31.619,
+        "min": 29.444,
+        "max": 31.619,
+        "flex_span": 2.175,
+        "flex_details": [
+          {
+            "trend": "T-am-open-weight-frontier",
+            "flex": "prob-1",
+            "delta_score": -2.175
+          },
+          {
+            "trend": "T-xa-jevons-paradox",
+            "flex": "prob-1",
+            "delta_score": -1.85
+          },
+          {
+            "trend": "T-hw-residual-value-discovery",
+            "flex": "prob-1",
+            "delta_score": -1.557
+          },
+          {
+            "trend": "T-am-agentic-workload-shift",
+            "flex": "prob-1",
+            "delta_score": -1.35
+          },
+          {
+            "trend": "T-hw-financialisation",
+            "flex": "prob-1",
+            "delta_score": -1.113
+          }
+        ]
+      },
+      "1yr": {
+        "baseline": 34.319,
+        "min": 32.144,
+        "max": 34.319,
+        "flex_span": 2.175,
+        "flex_details": [
+          {
+            "trend": "T-am-open-weight-frontier",
+            "flex": "prob-1",
+            "delta_score": -2.175
+          },
+          {
+            "trend": "T-xa-jevons-paradox",
+            "flex": "prob-1",
+            "delta_score": -1.85
+          },
+          {
+            "trend": "T-hw-residual-value-discovery",
+            "flex": "prob-1",
+            "delta_score": -1.556
+          },
+          {
+            "trend": "T-xa-two-tier-market-structure",
+            "flex": "prob-1",
+            "delta_score": -1.487
+          },
+          {
+            "trend": "T-am-agentic-workload-shift",
+            "flex": "prob-1",
+            "delta_score": -1.35
+          }
+        ]
+      },
+      "3yr": {
+        "baseline": 36.412,
+        "min": 34.237,
+        "max": 36.412,
+        "flex_span": 2.175,
+        "flex_details": [
+          {
+            "trend": "T-am-open-weight-frontier",
+            "flex": "prob-1",
+            "delta_score": -2.175
+          },
+          {
+            "trend": "T-xa-two-tier-market-structure",
+            "flex": "prob-1",
+            "delta_score": -2.125
+          },
+          {
+            "trend": "T-xa-jevons-paradox",
+            "flex": "prob-1",
+            "delta_score": -1.85
+          },
+          {
+            "trend": "T-hw-residual-value-discovery",
+            "flex": "prob-1",
+            "delta_score": -1.556
+          },
+          {
+            "trend": "T-am-agentic-workload-shift",
+            "flex": "prob-1",
+            "delta_score": -1.35
+          }
+        ]
+      },
+      "5yr": {
+        "baseline": 36.493,
+        "min": 34.318,
+        "max": 36.493,
+        "flex_span": 2.175,
+        "flex_details": [
+          {
+            "trend": "T-am-open-weight-frontier",
+            "flex": "prob-1",
+            "delta_score": -2.175
+          },
+          {
+            "trend": "T-xa-two-tier-market-structure",
+            "flex": "prob-1",
+            "delta_score": -2.125
+          },
+          {
+            "trend": "T-xa-jevons-paradox",
+            "flex": "prob-1",
+            "delta_score": -1.85
+          },
+          {
+            "trend": "T-hw-residual-value-discovery",
+            "flex": "prob-1",
+            "delta_score": -1.556
+          },
+          {
+            "trend": "T-am-agentic-workload-shift",
+            "flex": "prob-1",
+            "delta_score": -1.35
+          }
+        ]
+      }
+    },
+    "Inference-first Specialist": {
+      "now": {
+        "baseline": 49.995,
+        "min": 47.333,
+        "max": 49.995,
+        "flex_span": 2.662,
+        "flex_details": [
+          {
+            "trend": "T-am-open-weight-frontier",
+            "flex": "prob-1",
+            "delta_score": -2.662
+          },
+          {
+            "trend": "T-am-agentic-workload-shift",
+            "flex": "prob-1",
+            "delta_score": -2.55
+          },
+          {
+            "trend": "T-xa-jevons-paradox",
+            "flex": "prob-1",
+            "delta_score": -2.175
+          },
+          {
+            "trend": "T-sw-inference-efficiency-battleground",
+            "flex": "prob-1",
+            "delta_score": -2.162
+          },
+          {
+            "trend": "T-sw-ai-code-cost-tradeoff",
+            "flex": "prob-1",
+            "delta_score": -1.137
+          }
+        ]
+      },
+      "1yr": {
+        "baseline": 57.056,
+        "min": 54.394,
+        "max": 57.056,
+        "flex_span": 2.662,
+        "flex_details": [
+          {
+            "trend": "T-am-open-weight-frontier",
+            "flex": "prob-1",
+            "delta_score": -2.662
+          },
+          {
+            "trend": "T-am-agentic-workload-shift",
+            "flex": "prob-1",
+            "delta_score": -2.55
+          },
+          {
+            "trend": "T-xa-jevons-paradox",
+            "flex": "prob-1",
+            "delta_score": -2.175
+          },
+          {
+            "trend": "T-sw-inference-efficiency-battleground",
+            "flex": "prob-1",
+            "delta_score": -2.162
+          },
+          {
+            "trend": "T-am-fine-tuning-proliferation",
+            "flex": "prob-1",
+            "delta_score": -1.662
+          }
+        ]
+      },
+      "3yr": {
+        "baseline": 62.53,
+        "min": 59.867,
+        "max": 62.53,
+        "flex_span": 2.663,
+        "flex_details": [
+          {
+            "trend": "T-am-open-weight-frontier",
+            "flex": "prob-1",
+            "delta_score": -2.663
+          },
+          {
+            "trend": "T-am-agentic-workload-shift",
+            "flex": "prob-1",
+            "delta_score": -2.55
+          },
+          {
+            "trend": "T-am-fine-tuning-proliferation",
+            "flex": "prob-1",
+            "delta_score": -2.375
+          },
+          {
+            "trend": "T-xa-jevons-paradox",
+            "flex": "prob-1",
+            "delta_score": -2.175
+          },
+          {
+            "trend": "T-sw-inference-efficiency-battleground",
+            "flex": "prob-1",
+            "delta_score": -2.163
+          }
+        ]
+      },
+      "5yr": {
+        "baseline": 62.743,
+        "min": 60.081,
+        "max": 62.743,
+        "flex_span": 2.662,
+        "flex_details": [
+          {
+            "trend": "T-am-open-weight-frontier",
+            "flex": "prob-1",
+            "delta_score": -2.662
+          },
+          {
+            "trend": "T-am-agentic-workload-shift",
+            "flex": "prob-1",
+            "delta_score": -2.55
+          },
+          {
+            "trend": "T-am-fine-tuning-proliferation",
+            "flex": "prob-1",
+            "delta_score": -2.375
+          },
+          {
+            "trend": "T-xa-jevons-paradox",
+            "flex": "prob-1",
+            "delta_score": -2.175
+          },
+          {
+            "trend": "T-sw-inference-efficiency-battleground",
+            "flex": "prob-1",
+            "delta_score": -2.162
+          }
+        ]
+      }
+    },
+    "Sovereign / Regulated Cloud": {
+      "now": {
+        "baseline": 58.852,
+        "min": 55.977,
+        "max": 58.852,
+        "flex_span": 2.875,
+        "flex_details": [
+          {
+            "trend": "T-hw-energy-wall",
+            "flex": "prob-1",
+            "delta_score": -2.875
+          },
+          {
+            "trend": "T-xa-eu-sovereignty-demand",
+            "flex": "prob-1",
+            "delta_score": -2.8
+          },
+          {
+            "trend": "T-am-open-weight-frontier",
+            "flex": "prob-1",
+            "delta_score": -2.788
+          },
+          {
+            "trend": "T-xa-jevons-paradox",
+            "flex": "prob-1",
+            "delta_score": -1.963
+          },
+          {
+            "trend": "T-sw-hypervisor-tax-elimination",
+            "flex": "prob-1",
+            "delta_score": -1.875
+          }
+        ]
+      },
+      "1yr": {
+        "baseline": 68.051,
+        "min": 65.176,
+        "max": 68.051,
+        "flex_span": 2.875,
+        "flex_details": [
+          {
+            "trend": "T-hw-energy-wall",
+            "flex": "prob-1",
+            "delta_score": -2.875
+          },
+          {
+            "trend": "T-xa-eu-sovereignty-demand",
+            "flex": "prob-1",
+            "delta_score": -2.8
+          },
+          {
+            "trend": "T-am-open-weight-frontier",
+            "flex": "prob-1",
+            "delta_score": -2.788
+          },
+          {
+            "trend": "T-xa-jevons-paradox",
+            "flex": "prob-1",
+            "delta_score": -1.963
+          },
+          {
+            "trend": "T-sw-hypervisor-tax-elimination",
+            "flex": "prob-1",
+            "delta_score": -1.875
+          }
+        ]
+      },
+      "3yr": {
+        "baseline": 75.354,
+        "min": 72.479,
+        "max": 75.354,
+        "flex_span": 2.875,
+        "flex_details": [
+          {
+            "trend": "T-hw-energy-wall",
+            "flex": "prob-1",
+            "delta_score": -2.875
+          },
+          {
+            "trend": "T-xa-eu-sovereignty-demand",
+            "flex": "prob-1",
+            "delta_score": -2.8
+          },
+          {
+            "trend": "T-am-open-weight-frontier",
+            "flex": "prob-1",
+            "delta_score": -2.787
+          },
+          {
+            "trend": "T-am-fine-tuning-proliferation",
+            "flex": "prob-1",
+            "delta_score": -2.375
+          },
+          {
+            "trend": "T-xa-jevons-paradox",
+            "flex": "prob-1",
+            "delta_score": -1.962
+          }
+        ]
+      },
+      "5yr": {
+        "baseline": 75.839,
+        "min": 72.964,
+        "max": 75.839,
+        "flex_span": 2.875,
+        "flex_details": [
+          {
+            "trend": "T-hw-energy-wall",
+            "flex": "prob-1",
+            "delta_score": -2.875
+          },
+          {
+            "trend": "T-xa-eu-sovereignty-demand",
+            "flex": "prob-1",
+            "delta_score": -2.8
+          },
+          {
+            "trend": "T-am-open-weight-frontier",
+            "flex": "prob-1",
+            "delta_score": -2.787
+          },
+          {
+            "trend": "T-am-fine-tuning-proliferation",
+            "flex": "prob-1",
+            "delta_score": -2.375
+          },
+          {
+            "trend": "T-xa-jevons-paradox",
+            "flex": "prob-1",
+            "delta_score": -1.962
+          }
+        ]
+      }
+    }
+  },
+  "scenarios": {
+    "A_divergence_wins": {
+      "description": "Divergence wins by 2028 \u2014 operator/software split materialises; open-weight closes; multihoming entrenches.",
+      "trend_overrides_applied": [
+        {
+          "trend": "T-sw-operator-software-divergence",
+          "from": "M",
+          "to": "H"
+        },
+        {
+          "trend": "T-hw-non-nvidia-frontier",
+          "from": "M",
+          "to": "H"
+        }
+      ],
+      "trend_overrides_restated": [
+        "T-am-open-weight-frontier"
+      ],
+      "trend_overrides_absent": [],
+      "effective_override_count": 2,
+      "unconditioned_per_archetype": {
+        "Hyperscaler": {
+          "now": {
+            "baseline": 53.498,
+            "scenario": 53.538,
+            "delta": 0.04
+          },
+          "1yr": {
+            "baseline": 65.389,
+            "scenario": 65.481,
+            "delta": 0.092
+          },
+          "3yr": {
+            "baseline": 74.98,
+            "scenario": 75.112,
+            "delta": 0.132
+          },
+          "5yr": {
+            "baseline": 75.789,
+            "scenario": 75.92,
+            "delta": 0.131
+          }
+        },
+        "Neocloud": {
+          "now": {
+            "baseline": 17.802,
+            "scenario": 17.195,
+            "delta": -0.607
+          },
+          "1yr": {
+            "baseline": 17.643,
+            "scenario": 16.228,
+            "delta": -1.415
+          },
+          "3yr": {
+            "baseline": 17.866,
+            "scenario": 15.845,
+            "delta": -2.021
+          },
+          "5yr": {
+            "baseline": 18.276,
+            "scenario": 16.255,
+            "delta": -2.021
+          }
+        },
+        "Orchestrator": {
+          "now": {
+            "baseline": 53.51,
+            "scenario": 54.11,
+            "delta": 0.6
+          },
+          "1yr": {
+            "baseline": 59.922,
+            "scenario": 61.321,
+            "delta": 1.399
+          },
+          "3yr": {
+            "baseline": 65.197,
+            "scenario": 67.196,
+            "delta": 1.999
+          },
+          "5yr": {
+            "baseline": 65.757,
+            "scenario": 67.756,
+            "delta": 1.999
+          }
+        },
+        "Aggregator": {
+          "now": {
+            "baseline": 31.619,
+            "scenario": 31.966,
+            "delta": 0.347
+          },
+          "1yr": {
+            "baseline": 34.319,
+            "scenario": 35.129,
+            "delta": 0.81
+          },
+          "3yr": {
+            "baseline": 36.412,
+            "scenario": 37.569,
+            "delta": 1.157
+          },
+          "5yr": {
+            "baseline": 36.493,
+            "scenario": 37.65,
+            "delta": 1.157
+          }
+        },
+        "Inference-first Specialist": {
+          "now": {
+            "baseline": 49.995,
+            "scenario": 50.63,
+            "delta": 0.635
+          },
+          "1yr": {
+            "baseline": 57.056,
+            "scenario": 58.538,
+            "delta": 1.482
+          },
+          "3yr": {
+            "baseline": 62.53,
+            "scenario": 64.648,
+            "delta": 2.118
+          },
+          "5yr": {
+            "baseline": 62.743,
+            "scenario": 64.861,
+            "delta": 2.118
+          }
+        },
+        "Sovereign / Regulated Cloud": {
+          "now": {
+            "baseline": 58.852,
+            "scenario": 59.245,
+            "delta": 0.393
+          },
+          "1yr": {
+            "baseline": 68.051,
+            "scenario": 68.969,
+            "delta": 0.918
+          },
+          "3yr": {
+            "baseline": 75.354,
+            "scenario": 76.666,
+            "delta": 1.312
+          },
+          "5yr": {
+            "baseline": 75.839,
+            "scenario": 77.151,
+            "delta": 1.312
+          }
+        }
+      },
+      "icp_conditioned_3yr_per_archetype": {
+        "Hyperscaler": {
+          "Regulated Enterprise": {
+            "baseline": 48.024,
+            "scenario": 48.05,
+            "delta": 0.026
+          },
+          "Frontier AI Lab": {
+            "baseline": 54.782,
+            "scenario": 54.861,
+            "delta": 0.079
+          },
+          "AI-Native Startup": {
+            "baseline": 28.922,
+            "scenario": 29.001,
+            "delta": 0.079
+          },
+          "Knowledge-Intensive Firm": {
+            "baseline": 10.784,
+            "scenario": 10.81,
+            "delta": 0.026
+          },
+          "Consumer / Media": {
+            "baseline": 7.749,
+            "scenario": 7.764,
+            "delta": 0.015
+          },
+          "Agentic App Developer": {
+            "baseline": 27.464,
+            "scenario": 27.543,
+            "delta": 0.079
+          }
+        },
+        "Neocloud": {
+          "Regulated Enterprise": {
+            "baseline": 9.371,
+            "scenario": 8.186,
+            "delta": -1.185
+          },
+          "Frontier AI Lab": {
+            "baseline": 12.573,
+            "scenario": 10.575,
+            "delta": -1.998
+          },
+          "AI-Native Startup": {
+            "baseline": 7.456,
+            "scenario": 7.185,
+            "delta": -0.271
+          },
+          "Knowledge-Intensive Firm": {
+            "baseline": 15.066,
+            "scenario": 14.324,
+            "delta": -0.742
+          },
+          "Consumer / Media": {
+            "baseline": 3.221,
+            "scenario": 2.964,
+            "delta": -0.257
+          },
+          "Agentic App Developer": {
+            "baseline": 10.613,
+            "scenario": 10.342,
+            "delta": -0.271
+          }
+        },
+        "Orchestrator": {
+          "Regulated Enterprise": {
+            "baseline": 26.887,
+            "scenario": 27.403,
+            "delta": 0.516
+          },
+          "Frontier AI Lab": {
+            "baseline": 26.572,
+            "scenario": 27.43,
+            "delta": 0.858
+          },
+          "AI-Native Startup": {
+            "baseline": 50.54,
+            "scenario": 52.079,
+            "delta": 1.539
+          },
+          "Knowledge-Intensive Firm": {
+            "baseline": 56.652,
+            "scenario": 58.421,
+            "delta": 1.769
+          },
+          "Consumer / Media": {
+            "baseline": 7.359,
+            "scenario": 7.553,
+            "delta": 0.194
+          },
+          "Agentic App Developer": {
+            "baseline": 48.259,
+            "scenario": 49.798,
+            "delta": 1.539
+          }
+        },
+        "Aggregator": {
+          "Regulated Enterprise": {
+            "baseline": 3.49,
+            "scenario": 3.528,
+            "delta": 0.038
+          },
+          "Frontier AI Lab": {
+            "baseline": 5.699,
+            "scenario": 5.834,
+            "delta": 0.135
+          },
+          "AI-Native Startup": {
+            "baseline": 34.443,
+            "scenario": 35.64,
+            "delta": 1.197
+          },
+          "Knowledge-Intensive Firm": {
+            "baseline": 16.436,
+            "scenario": 17.142,
+            "delta": 0.706
+          },
+          "Consumer / Media": {
+            "baseline": 24.561,
+            "scenario": 25.275,
+            "delta": 0.714
+          },
+          "Agentic App Developer": {
+            "baseline": 16.379,
+            "scenario": 17.098,
+            "delta": 0.719
+          }
+        },
+        "Inference-first Specialist": {
+          "Regulated Enterprise": {
+            "baseline": 26.744,
+            "scenario": 27.395,
+            "delta": 0.651
+          },
+          "Frontier AI Lab": {
+            "baseline": 7.761,
+            "scenario": 8.081,
+            "delta": 0.32
+          },
+          "AI-Native Startup": {
+            "baseline": 54.516,
+            "scenario": 55.974,
+            "delta": 1.458
+          },
+          "Knowledge-Intensive Firm": {
+            "baseline": 55.099,
+            "scenario": 56.887,
+            "delta": 1.788
+          },
+          "Consumer / Media": {
+            "baseline": 41.177,
+            "scenario": 42.118,
+            "delta": 0.941
+          },
+          "Agentic App Developer": {
+            "baseline": 51.022,
+            "scenario": 52.48,
+            "delta": 1.458
+          }
+        },
+        "Sovereign / Regulated Cloud": {
+          "Regulated Enterprise": {
+            "baseline": 56.105,
+            "scenario": 57.327,
+            "delta": 1.222
+          },
+          "Frontier AI Lab": {
+            "baseline": 11.396,
+            "scenario": 11.649,
+            "delta": 0.253
+          },
+          "AI-Native Startup": {
+            "baseline": 8.88,
+            "scenario": 8.95,
+            "delta": 0.07
+          },
+          "Knowledge-Intensive Firm": {
+            "baseline": 64.684,
+            "scenario": 65.515,
+            "delta": 0.831
+          },
+          "Consumer / Media": {
+            "baseline": 6.178,
+            "scenario": 6.239,
+            "delta": 0.061
+          },
+          "Agentic App Developer": {
+            "baseline": 28.577,
+            "scenario": 28.788,
+            "delta": 0.211
+          }
+        }
+      },
+      "winner_flips_at_3yr": []
+    },
+    "B_hyperscalers_re_consolidate": {
+      "description": "Hyperscalers re-consolidate \u2014 custom silicon dominates, sovereignty pressure eases, distressed tier consolidates rather than fragments.",
+      "trend_overrides_applied": [
+        {
+          "trend": "T-xa-eu-sovereignty-demand",
+          "from": "H",
+          "to": "M"
+        },
+        {
+          "trend": "T-xa-two-tier-market-structure",
+          "from": "H",
+          "to": "M"
+        },
+        {
+          "trend": "T-sw-operator-software-divergence",
+          "from": "M",
+          "to": "L"
+        }
+      ],
+      "trend_overrides_restated": [
+        "T-hw-hyperscaler-custom-silicon"
+      ],
+      "trend_overrides_absent": [],
+      "effective_override_count": 3,
+      "unconditioned_per_archetype": {
+        "Hyperscaler": {
+          "now": {
+            "baseline": 53.498,
+            "scenario": 51.876,
+            "delta": -1.622
+          },
+          "1yr": {
+            "baseline": 65.389,
+            "scenario": 63.103,
+            "delta": -2.286
+          },
+          "3yr": {
+            "baseline": 74.98,
+            "scenario": 72.198,
+            "delta": -2.782
+          },
+          "5yr": {
+            "baseline": 75.789,
+            "scenario": 73.006,
+            "delta": -2.783
+          }
+        },
+        "Neocloud": {
+          "now": {
+            "baseline": 17.802,
+            "scenario": 16.696,
+            "delta": -1.106
+          },
+          "1yr": {
+            "baseline": 17.643,
+            "scenario": 17.196,
+            "delta": -0.447
+          },
+          "3yr": {
+            "baseline": 17.866,
+            "scenario": 17.912,
+            "delta": 0.046
+          },
+          "5yr": {
+            "baseline": 18.276,
+            "scenario": 18.322,
+            "delta": 0.046
+          }
+        },
+        "Orchestrator": {
+          "now": {
+            "baseline": 53.51,
+            "scenario": 52.273,
+            "delta": -1.237
+          },
+          "1yr": {
+            "baseline": 59.922,
+            "scenario": 57.45,
+            "delta": -2.472
+          },
+          "3yr": {
+            "baseline": 65.197,
+            "scenario": 61.801,
+            "delta": -3.396
+          },
+          "5yr": {
+            "baseline": 65.757,
+            "scenario": 62.361,
+            "delta": -3.396
+          }
+        },
+        "Aggregator": {
+          "now": {
+            "baseline": 31.619,
+            "scenario": 31.434,
+            "delta": -0.185
+          },
+          "1yr": {
+            "baseline": 34.319,
+            "scenario": 32.705,
+            "delta": -1.614
+          },
+          "3yr": {
+            "baseline": 36.412,
+            "scenario": 33.725,
+            "delta": -2.687
+          },
+          "5yr": {
+            "baseline": 36.493,
+            "scenario": 33.806,
+            "delta": -2.687
+          }
+        },
+        "Inference-first Specialist": {
+          "now": {
+            "baseline": 49.995,
+            "scenario": 48.092,
+            "delta": -1.903
+          },
+          "1yr": {
+            "baseline": 57.056,
+            "scenario": 54.033,
+            "delta": -3.023
+          },
+          "3yr": {
+            "baseline": 62.53,
+            "scenario": 58.666,
+            "delta": -3.864
+          },
+          "5yr": {
+            "baseline": 62.743,
+            "scenario": 58.88,
+            "delta": -3.863
+          }
+        },
+        "Sovereign / Regulated Cloud": {
+          "now": {
+            "baseline": 58.852,
+            "scenario": 55.76,
+            "delta": -3.092
+          },
+          "1yr": {
+            "baseline": 68.051,
+            "scenario": 64.571,
+            "delta": -3.48
+          },
+          "3yr": {
+            "baseline": 75.354,
+            "scenario": 71.583,
+            "delta": -3.771
+          },
+          "5yr": {
+            "baseline": 75.839,
+            "scenario": 72.068,
+            "delta": -3.771
+          }
+        }
+      },
+      "icp_conditioned_3yr_per_archetype": {
+        "Hyperscaler": {
+          "Regulated Enterprise": {
+            "baseline": 48.024,
+            "scenario": 46.568,
+            "delta": -1.456
+          },
+          "Frontier AI Lab": {
+            "baseline": 54.782,
+            "scenario": 52.513,
+            "delta": -2.269
+          },
+          "AI-Native Startup": {
+            "baseline": 28.922,
+            "scenario": 27.793,
+            "delta": -1.129
+          },
+          "Knowledge-Intensive Firm": {
+            "baseline": 10.784,
+            "scenario": 10.347,
+            "delta": -0.437
+          },
+          "Consumer / Media": {
+            "baseline": 7.749,
+            "scenario": 7.505,
+            "delta": -0.244
+          },
+          "Agentic App Developer": {
+            "baseline": 27.464,
+            "scenario": 26.424,
+            "delta": -1.04
+          }
+        },
+        "Neocloud": {
+          "Regulated Enterprise": {
+            "baseline": 9.371,
+            "scenario": 8.608,
+            "delta": -0.763
+          },
+          "Frontier AI Lab": {
+            "baseline": 12.573,
+            "scenario": 13.231,
+            "delta": 0.658
+          },
+          "AI-Native Startup": {
+            "baseline": 7.456,
+            "scenario": 8.252,
+            "delta": 0.796
+          },
+          "Knowledge-Intensive Firm": {
+            "baseline": 15.066,
+            "scenario": 14.715,
+            "delta": -0.351
+          },
+          "Consumer / Media": {
+            "baseline": 3.221,
+            "scenario": 3.621,
+            "delta": 0.4
+          },
+          "Agentic App Developer": {
+            "baseline": 10.613,
+            "scenario": 10.647,
+            "delta": 0.034
+          }
+        },
+        "Orchestrator": {
+          "Regulated Enterprise": {
+            "baseline": 26.887,
+            "scenario": 26.329,
+            "delta": -0.558
+          },
+          "Frontier AI Lab": {
+            "baseline": 26.572,
+            "scenario": 25.02,
+            "delta": -1.552
+          },
+          "AI-Native Startup": {
+            "baseline": 50.54,
+            "scenario": 47.394,
+            "delta": -3.146
+          },
+          "Knowledge-Intensive Firm": {
+            "baseline": 56.652,
+            "scenario": 53.805,
+            "delta": -2.847
+          },
+          "Consumer / Media": {
+            "baseline": 7.359,
+            "scenario": 6.976,
+            "delta": -0.383
+          },
+          "Agentic App Developer": {
+            "baseline": 48.259,
+            "scenario": 45.537,
+            "delta": -2.722
+          }
+        },
+        "Aggregator": {
+          "Regulated Enterprise": {
+            "baseline": 3.49,
+            "scenario": 3.525,
+            "delta": 0.035
+          },
+          "Frontier AI Lab": {
+            "baseline": 5.699,
+            "scenario": 5.206,
+            "delta": -0.493
+          },
+          "AI-Native Startup": {
+            "baseline": 34.443,
+            "scenario": 31.046,
+            "delta": -3.397
+          },
+          "Knowledge-Intensive Firm": {
+            "baseline": 16.436,
+            "scenario": 15.334,
+            "delta": -1.102
+          },
+          "Consumer / Media": {
+            "baseline": 24.561,
+            "scenario": 22.594,
+            "delta": -1.967
+          },
+          "Agentic App Developer": {
+            "baseline": 16.379,
+            "scenario": 15.065,
+            "delta": -1.314
+          }
+        },
+        "Inference-first Specialist": {
+          "Regulated Enterprise": {
+            "baseline": 26.744,
+            "scenario": 25.771,
+            "delta": -0.973
+          },
+          "Frontier AI Lab": {
+            "baseline": 7.761,
+            "scenario": 7.197,
+            "delta": -0.564
+          },
+          "AI-Native Startup": {
+            "baseline": 54.516,
+            "scenario": 51.502,
+            "delta": -3.014
+          },
+          "Knowledge-Intensive Firm": {
+            "baseline": 55.099,
+            "scenario": 51.735,
+            "delta": -3.364
+          },
+          "Consumer / Media": {
+            "baseline": 41.177,
+            "scenario": 39.284,
+            "delta": -1.893
+          },
+          "Agentic App Developer": {
+            "baseline": 51.022,
+            "scenario": 48.083,
+            "delta": -2.939
+          }
+        },
+        "Sovereign / Regulated Cloud": {
+          "Regulated Enterprise": {
+            "baseline": 56.105,
+            "scenario": 53.111,
+            "delta": -2.994
+          },
+          "Frontier AI Lab": {
+            "baseline": 11.396,
+            "scenario": 10.876,
+            "delta": -0.52
+          },
+          "AI-Native Startup": {
+            "baseline": 8.88,
+            "scenario": 8.574,
+            "delta": -0.306
+          },
+          "Knowledge-Intensive Firm": {
+            "baseline": 64.684,
+            "scenario": 61.247,
+            "delta": -3.437
+          },
+          "Consumer / Media": {
+            "baseline": 6.178,
+            "scenario": 5.949,
+            "delta": -0.229
+          },
+          "Agentic App Developer": {
+            "baseline": 28.577,
+            "scenario": 27.187,
+            "delta": -1.39
+          }
+        }
+      },
+      "winner_flips_at_3yr": []
+    },
+    "C_financing_shock": {
+      "description": "Financing shock - capital withdraws from the sector. Residual values discover downward, the two-tier split hardens, and the build-out trends premised on continued cheap capital stall.",
+      "trend_overrides_applied": [
+        {
+          "trend": "T-hw-non-nvidia-frontier",
+          "from": "M",
+          "to": "H"
+        },
+        {
+          "trend": "T-hw-behind-the-meter-generation",
+          "from": "H",
+          "to": "M"
+        },
+        {
+          "trend": "T-sw-hypervisor-tax-elimination",
+          "from": "H",
+          "to": "M"
+        },
+        {
+          "trend": "T-am-fine-tuning-proliferation",
+          "from": "H",
+          "to": "M"
+        }
+      ],
+      "trend_overrides_restated": [],
+      "trend_overrides_absent": [],
+      "effective_override_count": 4,
+      "unconditioned_per_archetype": {
+        "Hyperscaler": {
+          "now": {
+            "baseline": 53.498,
+            "scenario": 52.023,
+            "delta": -1.475
+          },
+          "1yr": {
+            "baseline": 65.389,
+            "scenario": 62.614,
+            "delta": -2.775
+          },
+          "3yr": {
+            "baseline": 74.98,
+            "scenario": 71.23,
+            "delta": -3.75
+          },
+          "5yr": {
+            "baseline": 75.789,
+            "scenario": 72.039,
+            "delta": -3.75
+          }
+        },
+        "Neocloud": {
+          "now": {
+            "baseline": 17.802,
+            "scenario": 13.921,
+            "delta": -3.881
+          },
+          "1yr": {
+            "baseline": 17.643,
+            "scenario": 12.087,
+            "delta": -5.556
+          },
+          "3yr": {
+            "baseline": 17.866,
+            "scenario": 11.054,
+            "delta": -6.812
+          },
+          "5yr": {
+            "baseline": 18.276,
+            "scenario": 11.464,
+            "delta": -6.812
+          }
+        },
+        "Orchestrator": {
+          "now": {
+            "baseline": 53.51,
+            "scenario": 51.479,
+            "delta": -2.031
+          },
+          "1yr": {
+            "baseline": 59.922,
+            "scenario": 57.515,
+            "delta": -2.407
+          },
+          "3yr": {
+            "baseline": 65.197,
+            "scenario": 62.51,
+            "delta": -2.687
+          },
+          "5yr": {
+            "baseline": 65.757,
+            "scenario": 63.07,
+            "delta": -2.687
+          }
+        },
+        "Aggregator": {
+          "now": {
+            "baseline": 31.619,
+            "scenario": 31.134,
+            "delta": -0.485
+          },
+          "1yr": {
+            "baseline": 34.319,
+            "scenario": 33.754,
+            "delta": -0.565
+          },
+          "3yr": {
+            "baseline": 36.412,
+            "scenario": 35.787,
+            "delta": -0.625
+          },
+          "5yr": {
+            "baseline": 36.493,
+            "scenario": 35.868,
+            "delta": -0.625
+          }
+        },
+        "Inference-first Specialist": {
+          "now": {
+            "baseline": 49.995,
+            "scenario": 48.939,
+            "delta": -1.056
+          },
+          "1yr": {
+            "baseline": 57.056,
+            "scenario": 55.425,
+            "delta": -1.631
+          },
+          "3yr": {
+            "baseline": 62.53,
+            "scenario": 60.467,
+            "delta": -2.063
+          },
+          "5yr": {
+            "baseline": 62.743,
+            "scenario": 60.681,
+            "delta": -2.062
+          }
+        },
+        "Sovereign / Regulated Cloud": {
+          "now": {
+            "baseline": 58.852,
+            "scenario": 56.174,
+            "delta": -2.678
+          },
+          "1yr": {
+            "baseline": 68.051,
+            "scenario": 64.303,
+            "delta": -3.748
+          },
+          "3yr": {
+            "baseline": 75.354,
+            "scenario": 70.804,
+            "delta": -4.55
+          },
+          "5yr": {
+            "baseline": 75.839,
+            "scenario": 71.289,
+            "delta": -4.55
+          }
+        }
+      },
+      "icp_conditioned_3yr_per_archetype": {
+        "Hyperscaler": {
+          "Regulated Enterprise": {
+            "baseline": 48.024,
+            "scenario": 45.974,
+            "delta": -2.05
+          },
+          "Frontier AI Lab": {
+            "baseline": 54.782,
+            "scenario": 52.032,
+            "delta": -2.75
+          },
+          "AI-Native Startup": {
+            "baseline": 28.922,
+            "scenario": 28.172,
+            "delta": -0.75
+          },
+          "Knowledge-Intensive Firm": {
+            "baseline": 10.784,
+            "scenario": 10.394,
+            "delta": -0.39
+          },
+          "Consumer / Media": {
+            "baseline": 7.749,
+            "scenario": 7.599,
+            "delta": -0.15
+          },
+          "Agentic App Developer": {
+            "baseline": 27.464,
+            "scenario": 26.714,
+            "delta": -0.75
+          }
+        },
+        "Neocloud": {
+          "Regulated Enterprise": {
+            "baseline": 9.371,
+            "scenario": 7.077,
+            "delta": -2.294
+          },
+          "Frontier AI Lab": {
+            "baseline": 12.573,
+            "scenario": 6.801,
+            "delta": -5.772
+          },
+          "AI-Native Startup": {
+            "baseline": 7.456,
+            "scenario": 6.327,
+            "delta": -1.129
+          },
+          "Knowledge-Intensive Firm": {
+            "baseline": 15.066,
+            "scenario": 12.523,
+            "delta": -2.543
+          },
+          "Consumer / Media": {
+            "baseline": 3.221,
+            "scenario": 2.403,
+            "delta": -0.818
+          },
+          "Agentic App Developer": {
+            "baseline": 10.613,
+            "scenario": 9.484,
+            "delta": -1.129
+          }
+        },
+        "Orchestrator": {
+          "Regulated Enterprise": {
+            "baseline": 26.887,
+            "scenario": 26.477,
+            "delta": -0.41
+          },
+          "Frontier AI Lab": {
+            "baseline": 26.572,
+            "scenario": 25.74,
+            "delta": -0.832
+          },
+          "AI-Native Startup": {
+            "baseline": 50.54,
+            "scenario": 49.353,
+            "delta": -1.187
+          },
+          "Knowledge-Intensive Firm": {
+            "baseline": 56.652,
+            "scenario": 54.344,
+            "delta": -2.308
+          },
+          "Consumer / Media": {
+            "baseline": 7.359,
+            "scenario": 7.251,
+            "delta": -0.108
+          },
+          "Agentic App Developer": {
+            "baseline": 48.259,
+            "scenario": 47.071,
+            "delta": -1.188
+          }
+        },
+        "Aggregator": {
+          "Regulated Enterprise": {
+            "baseline": 3.49,
+            "scenario": 3.445,
+            "delta": -0.045
+          },
+          "Frontier AI Lab": {
+            "baseline": 5.699,
+            "scenario": 5.736,
+            "delta": 0.037
+          },
+          "AI-Native Startup": {
+            "baseline": 34.443,
+            "scenario": 33.913,
+            "delta": -0.53
+          },
+          "Knowledge-Intensive Firm": {
+            "baseline": 16.436,
+            "scenario": 15.761,
+            "delta": -0.675
+          },
+          "Consumer / Media": {
+            "baseline": 24.561,
+            "scenario": 24.436,
+            "delta": -0.125
+          },
+          "Agentic App Developer": {
+            "baseline": 16.379,
+            "scenario": 16.061,
+            "delta": -0.318
+          }
+        },
+        "Inference-first Specialist": {
+          "Regulated Enterprise": {
+            "baseline": 26.744,
+            "scenario": 26.35,
+            "delta": -0.394
+          },
+          "Frontier AI Lab": {
+            "baseline": 7.761,
+            "scenario": 7.728,
+            "delta": -0.033
+          },
+          "AI-Native Startup": {
+            "baseline": 54.516,
+            "scenario": 53.154,
+            "delta": -1.362
+          },
+          "Knowledge-Intensive Firm": {
+            "baseline": 55.099,
+            "scenario": 52.867,
+            "delta": -2.232
+          },
+          "Consumer / Media": {
+            "baseline": 41.177,
+            "scenario": 40.765,
+            "delta": -0.412
+          },
+          "Agentic App Developer": {
+            "baseline": 51.022,
+            "scenario": 49.66,
+            "delta": -1.362
+          }
+        },
+        "Sovereign / Regulated Cloud": {
+          "Regulated Enterprise": {
+            "baseline": 56.105,
+            "scenario": 54.605,
+            "delta": -1.5
+          },
+          "Frontier AI Lab": {
+            "baseline": 11.396,
+            "scenario": 10.866,
+            "delta": -0.53
+          },
+          "AI-Native Startup": {
+            "baseline": 8.88,
+            "scenario": 8.508,
+            "delta": -0.372
+          },
+          "Knowledge-Intensive Firm": {
+            "baseline": 64.684,
+            "scenario": 61.604,
+            "delta": -3.08
+          },
+          "Consumer / Media": {
+            "baseline": 6.178,
+            "scenario": 5.996,
+            "delta": -0.182
+          },
+          "Agentic App Developer": {
+            "baseline": 28.577,
+            "scenario": 27.461,
+            "delta": -1.116
+          }
+        }
+      },
+      "winner_flips_at_3yr": []
+    },
+    "D_efficiency_rebound": {
+      "description": "Efficiency rebound - Jevons dominates and demand absorbs every efficiency gain. Cost pressure eases, so the constraint and distress trends recede.",
+      "trend_overrides_applied": [
+        {
+          "trend": "T-am-embodied-ai",
+          "from": "M",
+          "to": "H"
+        },
+        {
+          "trend": "T-am-enterprise-token-budgeting",
+          "from": "M",
+          "to": "H"
+        },
+        {
+          "trend": "T-hw-financialisation",
+          "from": "H",
+          "to": "M"
+        },
+        {
+          "trend": "T-hw-residual-value-discovery",
+          "from": "H",
+          "to": "M"
+        }
+      ],
+      "trend_overrides_restated": [],
+      "trend_overrides_absent": [],
+      "effective_override_count": 4,
+      "unconditioned_per_archetype": {
+        "Hyperscaler": {
+          "now": {
+            "baseline": 53.498,
+            "scenario": 53.333,
+            "delta": -0.165
+          },
+          "1yr": {
+            "baseline": 65.389,
+            "scenario": 65.469,
+            "delta": 0.08
+          },
+          "3yr": {
+            "baseline": 74.98,
+            "scenario": 75.55,
+            "delta": 0.57
+          },
+          "5yr": {
+            "baseline": 75.789,
+            "scenario": 76.726,
+            "delta": 0.937
+          }
+        },
+        "Neocloud": {
+          "now": {
+            "baseline": 17.802,
+            "scenario": 21.336,
+            "delta": 3.534
+          },
+          "1yr": {
+            "baseline": 17.643,
+            "scenario": 21.302,
+            "delta": 3.659
+          },
+          "3yr": {
+            "baseline": 17.866,
+            "scenario": 21.774,
+            "delta": 3.908
+          },
+          "5yr": {
+            "baseline": 18.276,
+            "scenario": 22.37,
+            "delta": 4.094
+          }
+        },
+        "Orchestrator": {
+          "now": {
+            "baseline": 53.51,
+            "scenario": 52.811,
+            "delta": -0.699
+          },
+          "1yr": {
+            "baseline": 59.922,
+            "scenario": 59.392,
+            "delta": -0.53
+          },
+          "3yr": {
+            "baseline": 65.197,
+            "scenario": 65.007,
+            "delta": -0.19
+          },
+          "5yr": {
+            "baseline": 65.757,
+            "scenario": 65.822,
+            "delta": 0.065
+          }
+        },
+        "Aggregator": {
+          "now": {
+            "baseline": 31.619,
+            "scenario": 29.723,
+            "delta": -1.896
+          },
+          "1yr": {
+            "baseline": 34.319,
+            "scenario": 32.448,
+            "delta": -1.871
+          },
+          "3yr": {
+            "baseline": 36.412,
+            "scenario": 34.59,
+            "delta": -1.822
+          },
+          "5yr": {
+            "baseline": 36.493,
+            "scenario": 34.708,
+            "delta": -1.785
+          }
+        },
+        "Inference-first Specialist": {
+          "now": {
+            "baseline": 49.995,
+            "scenario": 49.462,
+            "delta": -0.533
+          },
+          "1yr": {
+            "baseline": 57.056,
+            "scenario": 56.588,
+            "delta": -0.468
+          },
+          "3yr": {
+            "baseline": 62.53,
+            "scenario": 62.191,
+            "delta": -0.339
+          },
+          "5yr": {
+            "baseline": 62.743,
+            "scenario": 62.502,
+            "delta": -0.241
+          }
+        },
+        "Sovereign / Regulated Cloud": {
+          "now": {
+            "baseline": 58.852,
+            "scenario": 59.765,
+            "delta": 0.913
+          },
+          "1yr": {
+            "baseline": 68.051,
+            "scenario": 69.11,
+            "delta": 1.059
+          },
+          "3yr": {
+            "baseline": 75.354,
+            "scenario": 76.708,
+            "delta": 1.354
+          },
+          "5yr": {
+            "baseline": 75.839,
+            "scenario": 77.414,
+            "delta": 1.575
+          }
+        }
+      },
+      "icp_conditioned_3yr_per_archetype": {
+        "Hyperscaler": {
+          "Regulated Enterprise": {
+            "baseline": 48.024,
+            "scenario": 48.458,
+            "delta": 0.434
+          },
+          "Frontier AI Lab": {
+            "baseline": 54.782,
+            "scenario": 54.589,
+            "delta": -0.193
+          },
+          "AI-Native Startup": {
+            "baseline": 28.922,
+            "scenario": 29.187,
+            "delta": 0.265
+          },
+          "Knowledge-Intensive Firm": {
+            "baseline": 10.784,
+            "scenario": 10.891,
+            "delta": 0.107
+          },
+          "Consumer / Media": {
+            "baseline": 7.749,
+            "scenario": 7.727,
+            "delta": -0.022
+          },
+          "Agentic App Developer": {
+            "baseline": 27.464,
+            "scenario": 27.658,
+            "delta": 0.194
+          }
+        },
+        "Neocloud": {
+          "Regulated Enterprise": {
+            "baseline": 9.371,
+            "scenario": 10.366,
+            "delta": 0.995
+          },
+          "Frontier AI Lab": {
+            "baseline": 12.573,
+            "scenario": 16.279,
+            "delta": 3.706
+          },
+          "AI-Native Startup": {
+            "baseline": 7.456,
+            "scenario": 8.353,
+            "delta": 0.897
+          },
+          "Knowledge-Intensive Firm": {
+            "baseline": 15.066,
+            "scenario": 15.551,
+            "delta": 0.485
+          },
+          "Consumer / Media": {
+            "baseline": 3.221,
+            "scenario": 4.004,
+            "delta": 0.783
+          },
+          "Agentic App Developer": {
+            "baseline": 10.613,
+            "scenario": 11.091,
+            "delta": 0.478
+          }
+        },
+        "Orchestrator": {
+          "Regulated Enterprise": {
+            "baseline": 26.887,
+            "scenario": 27.095,
+            "delta": 0.208
+          },
+          "Frontier AI Lab": {
+            "baseline": 26.572,
+            "scenario": 25.895,
+            "delta": -0.677
+          },
+          "AI-Native Startup": {
+            "baseline": 50.54,
+            "scenario": 50.741,
+            "delta": 0.201
+          },
+          "Knowledge-Intensive Firm": {
+            "baseline": 56.652,
+            "scenario": 57.314,
+            "delta": 0.662
+          },
+          "Consumer / Media": {
+            "baseline": 7.359,
+            "scenario": 7.281,
+            "delta": -0.078
+          },
+          "Agentic App Developer": {
+            "baseline": 48.259,
+            "scenario": 48.571,
+            "delta": 0.312
+          }
+        },
+        "Aggregator": {
+          "Regulated Enterprise": {
+            "baseline": 3.49,
+            "scenario": 3.45,
+            "delta": -0.04
+          },
+          "Frontier AI Lab": {
+            "baseline": 5.699,
+            "scenario": 5.206,
+            "delta": -0.493
+          },
+          "AI-Native Startup": {
+            "baseline": 34.443,
+            "scenario": 33.794,
+            "delta": -0.649
+          },
+          "Knowledge-Intensive Firm": {
+            "baseline": 16.436,
+            "scenario": 16.583,
+            "delta": 0.147
+          },
+          "Consumer / Media": {
+            "baseline": 24.561,
+            "scenario": 23.574,
+            "delta": -0.987
+          },
+          "Agentic App Developer": {
+            "baseline": 16.379,
+            "scenario": 16.344,
+            "delta": -0.035
+          }
+        },
+        "Inference-first Specialist": {
+          "Regulated Enterprise": {
+            "baseline": 26.744,
+            "scenario": 26.965,
+            "delta": 0.221
+          },
+          "Frontier AI Lab": {
+            "baseline": 7.761,
+            "scenario": 7.535,
+            "delta": -0.226
+          },
+          "AI-Native Startup": {
+            "baseline": 54.516,
+            "scenario": 54.578,
+            "delta": 0.062
+          },
+          "Knowledge-Intensive Firm": {
+            "baseline": 55.099,
+            "scenario": 55.732,
+            "delta": 0.633
+          },
+          "Consumer / Media": {
+            "baseline": 41.177,
+            "scenario": 40.798,
+            "delta": -0.379
+          },
+          "Agentic App Developer": {
+            "baseline": 51.022,
+            "scenario": 51.304,
+            "delta": 0.282
+          }
+        },
+        "Sovereign / Regulated Cloud": {
+          "Regulated Enterprise": {
+            "baseline": 56.105,
+            "scenario": 56.745,
+            "delta": 0.64
+          },
+          "Frontier AI Lab": {
+            "baseline": 11.396,
+            "scenario": 11.602,
+            "delta": 0.206
+          },
+          "AI-Native Startup": {
+            "baseline": 8.88,
+            "scenario": 8.993,
+            "delta": 0.113
+          },
+          "Knowledge-Intensive Firm": {
+            "baseline": 64.684,
+            "scenario": 65.074,
+            "delta": 0.39
+          },
+          "Consumer / Media": {
+            "baseline": 6.178,
+            "scenario": 6.237,
+            "delta": 0.059
+          },
+          "Agentic App Developer": {
+            "baseline": 28.577,
+            "scenario": 28.775,
+            "delta": 0.198
+          }
+        }
+      },
+      "winner_flips_at_3yr": []
+    }
+  }
+}

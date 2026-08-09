@@ -1,0 +1,75 @@
+{
+ "horizon": "3yr",
+ "target_icps": [
+  "Regulated Enterprise",
+  "Knowledge-Intensive Firm",
+  "AI-Native Startup"
+ ],
+ "baseline": 11.781,
+ "rows": [
+  {
+   "layer": "L5",
+   "name": "Model-as-a-service",
+   "from": "S",
+   "to": "P",
+   "move": "deepen (secondary to primary)",
+   "gain": 3.439
+  },
+  {
+   "layer": "L4",
+   "name": "Distributed frameworks + aggregation",
+   "from": "\u2014",
+   "to": "S",
+   "move": "acquire (none to secondary)",
+   "gain": 2.539
+  },
+  {
+   "layer": "L6",
+   "name": "Middleware + routing",
+   "from": "\u2014",
+   "to": "S",
+   "move": "acquire (none to secondary)",
+   "gain": 2.533
+  },
+  {
+   "layer": "L1",
+   "name": "Physical data centre",
+   "from": "S",
+   "to": "P",
+   "move": "deepen (secondary to primary)",
+   "gain": 1.594
+  },
+  {
+   "layer": "L-2",
+   "name": "Energy generation",
+   "from": "\u2014",
+   "to": "S",
+   "move": "acquire (none to secondary)",
+   "gain": 1.192
+  },
+  {
+   "layer": "L-1a",
+   "name": "Silicon design",
+   "from": "\u2014",
+   "to": "S",
+   "move": "acquire (none to secondary)",
+   "gain": 0.172
+  },
+  {
+   "layer": "L-1b",
+   "name": "Silicon fabrication",
+   "from": "\u2014",
+   "to": "S",
+   "move": "acquire (none to secondary)",
+   "gain": 0.0
+  },
+  {
+   "layer": "L7",
+   "name": "End applications",
+   "from": "\u2014",
+   "to": "S",
+   "move": "acquire (none to secondary)",
+   "gain": -0.213
+  }
+ ]
+}

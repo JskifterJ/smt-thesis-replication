@@ -27,8 +27,11 @@ primary_sources:
   - bibkey: patel2026datacenter
   - internal: FIRM-INT-2026-06-02-margulies
   - internal: FIRM-INT-2026-06-05-friedman
+  - bibkey: mirpuri_nvidia_2026            # NVIDIA GPU debt backstop, Jul 2026
+  - bibkey: coreweave2025nvidiaorderform   # $6.3B take-or-pay, SEC exhibit
+  - bibkey: semianalysis2026nvidiabackstop # sector-wide terms, ~40% rev-share
 contested_by: []
-last_updated: 2026-07-03
+last_updated: 2026-07-28
 next_review: 2026-08-15
 tags: [financing, debt, systemic-risk, keystone, coreweave]
 ---

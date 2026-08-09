@@ -203,7 +203,18 @@ Notice the pattern: Aggregator captures value at L4 primarily; the `now` horizon
 
 ## Rationale for controversial choices
 
-**Why 0.15 for uncovered layers (not 0)?** A trend hitting a layer the archetype doesn't cover *still* affects the archetype through entry cost and substitution pressure. If `T-hw-non-nvidia-frontier` weakens the silicon layer (`L-1: --`), an Aggregator that doesn't cover L-1 nonetheless benefits because it becomes cheaper for anyone (including future Aggregator entrants or their supply base) to procure alternative silicon. A hard zero would erase this effect. 0.15 is a small residual weight that acknowledges it without dominating.
+**Why 0.15 for uncovered layers (not 0), and why the sign inverts?** A trend hitting a layer the archetype does not cover *still* affects it, through input cost and substitution pressure. A hard zero would erase that.
+
+Crucially the sign **inverts** for an uncovered layer. `stack_effect` measures the effect on value capture *at that layer*. If the archetype holds the layer, rising capture there accrues to it. If it does not hold the layer it is buying from whoever does, so rising capture at that layer means its supplier extracts more, and falling capture means its input commoditises.
+
+Two cases:
+
+- `T-hw-non-nvidia-frontier` has `L-1a: --` (silicon design commoditises). Hyperscaler designs silicon, so its moat erodes: negative. Aggregator buys silicon, so its inputs get cheaper: positive.
+- `T-hw-energy-wall` has `L-2: ++` (generation becomes a moat). Sovereign owns generation: positive. Neocloud buys power: negative.
+
+0.15 is the magnitude, not the direction: a small residual acknowledging the channel without letting it dominate.
+
+**Correction (2026-08-07).** Until this date the implementation attenuated but did *not* invert, so a non-holder was scored as a faint holder. This paragraph already described the inverted behaviour, so the specification and the code disagreed. `tools/score.py` now inverts. The correction changes no ordinal ranking and no ICP winner at any horizon; it lowers narrow-coverage archetypes (Neocloud $+25.12 \to +17.87$ at 3yr, Aggregator $+44.40 \to +36.41$) and leaves Hyperscaler unchanged, since it holds every layer any trend touches.
 
 **Why probability H = 0.80, not 0.90 or 0.95?** A probability H trend is not certain; keeping 0.80 leaves room for framework users to interpret H as "very likely but not guaranteed" rather than "essentially certain." Sensitivity analysis flexes this.
 
@@ -295,7 +306,7 @@ Both views are written to `_scored_results.md` on every scoring pass.
 | Neocloud | +0.54 | +0.20 | −0.34 (financialisation + commoditisation + residual value now register) |
 | Aggregator | +0.47 | +0.73 | +0.26 (distressed-tier inventory + secondary-market gain) |
 
-The v1.5 output ranks Inference-first Specialist and Sovereign / Regulated Cloud at the top, with Orchestrator third — matching the qualitative "specialists win as the stack disaggregates" thesis. Hyperscaler is still strong (broad exposure to positive trends) but no longer dominant. Neocloud registers the structural pressure `T-hw-financialisation`, `T-hw-bare-metal-commoditisation`, and `T-hw-residual-value-discovery` collectively imply.
+The current output ranks Sovereign / Regulated Cloud first, with Hyperscaler within a point of it by the 3yr horizon and Orchestrator third. This ordering is a result, not a calibration target: the aggregation weights were fixed before scoring and were not adjusted to reproduce any prior expectation about which archetypes should win. Neocloud registers the structural pressure `T-hw-financialisation`, `T-hw-bare-metal-commoditisation`, and `T-hw-residual-value-discovery` collectively imply.
 
 ### ICP-conditioned winners @ 3yr horizon (baseline pass)
 

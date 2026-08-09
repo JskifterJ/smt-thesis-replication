@@ -26,8 +26,9 @@ primary_sources:
   - bibkey: coreweave2024s1
   - internal: FIRM-INT-2026-06-05-friedman
   - internal: FIRM-INT-2026-06-02-margulies
+  - bibkey: semianalysis2026nvidiabackstop # backstop broadens financing access beyond hyperscaler-offtake counterparties
 contested_by: []
-last_updated: 2026-07-03
+last_updated: 2026-07-28
 next_review: 2026-09-01
 tags: [consolidation, fragmentation, secondary-market, aggregator-inventory, treadmill, offtake]
 ---

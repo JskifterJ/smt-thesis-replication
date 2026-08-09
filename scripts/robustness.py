@@ -25,8 +25,8 @@ import json
 import sys
 from pathlib import Path
 
-REPO = Path(__file__).resolve().parents[2]
-SCORE_PY = REPO / "05_framework" / "tools" / "score.py"
+# score.py sits beside this file in both layouts.
+SCORE_PY = Path(__file__).resolve().parent / "score.py"
 
 # Load score.py as a module so we can call score_pass() with different globals
 spec = importlib.util.spec_from_file_location("score", SCORE_PY)
@@ -52,11 +52,11 @@ def run_score():
     """Run one scoring pass with current globals; return per-archetype now-horizon
     normalised score dict + per-ICP-@-3yr winner dict."""
     import glob
-    root = REPO
-    trend_files = sorted(glob.glob(str(root / "05_framework" / "trends" / "*.md")))
+    root = score_mod.find_framework_root()
+    trend_files = sorted(glob.glob(str(root / "trends" / "*.md")))
     trends = [t for t in (score_mod.parse_trend_file(p) for p in trend_files) if t]
-    coverage = score_mod.parse_coverage_matrix(root / "05_framework" / "A2_archetypes.md")
-    icp_fit = score_mod.parse_icp_fit_matrix(root / "05_framework" / "A3_icps.md")
+    coverage = score_mod.parse_coverage_matrix(root / "A2_archetypes.md")
+    icp_fit = score_mod.parse_icp_fit_matrix(root / "A3_icps.md")
 
     unc = score_mod.score_unconditioned(trends, coverage)
     icp = score_mod.score_icp_conditioned(trends, coverage, icp_fit)
@@ -202,8 +202,8 @@ def main():
 
     md = report(baseline, mapping_results, alpha_results)
 
-    out_md = REPO / "05_framework" / "_robustness_results.md"
-    out_json = REPO / "05_framework" / "_robustness_results.json"
+    out_md = score_mod.find_output_dir() / "_robustness_results.md"
+    out_json = score_mod.find_output_dir() / "_robustness_results.json"
 
     out_md.write_text(md, encoding="utf-8")
 

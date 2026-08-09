@@ -1,0 +1,1274 @@
+{
+  "verda_coverage": {
+    "L-2": "—",
+    "L-1a": "—",
+    "L-1b": "—",
+    "L1": "S",
+    "L2": "P",
+    "L3": "P",
+    "L4": "—",
+    "L5": "S",
+    "L6": "—",
+    "L7": "—"
+  },
+  "verda_scores": {
+    "now": 17.309,
+    "1yr": 19.407,
+    "3yr": 21.095,
+    "5yr": 21.234
+  },
+  "comparator_scores": {
+    "Neocloud": {
+      "now": 17.802,
+      "1yr": 17.643,
+      "3yr": 17.866,
+      "5yr": 18.276
+    },
+    "Sovereign / Regulated Cloud": {
+      "now": 58.852,
+      "1yr": 68.051,
+      "3yr": 75.354,
+      "5yr": 75.839
+    },
+    "Orchestrator": {
+      "now": 53.51,
+      "1yr": 59.922,
+      "3yr": 65.197,
+      "5yr": 65.757
+    },
+    "Inference-first Specialist": {
+      "now": 49.995,
+      "1yr": 57.056,
+      "3yr": 62.53,
+      "5yr": 62.743
+    },
+    "Hyperscaler": {
+      "now": 53.498,
+      "1yr": 65.389,
+      "3yr": 74.98,
+      "5yr": 75.789
+    },
+    "Aggregator": {
+      "now": 31.619,
+      "1yr": 34.319,
+      "3yr": 36.412,
+      "5yr": 36.493
+    }
+  },
+  "migration_deltas_vs_verda": {
+    "now": {
+      "Neocloud": 0.493,
+      "Sovereign / Regulated Cloud": 41.543,
+      "Orchestrator": 36.201,
+      "Inference-first Specialist": 32.686,
+      "Hyperscaler": 36.189,
+      "Aggregator": 14.31
+    },
+    "1yr": {
+      "Neocloud": -1.764,
+      "Sovereign / Regulated Cloud": 48.644,
+      "Orchestrator": 40.515,
+      "Inference-first Specialist": 37.649,
+      "Hyperscaler": 45.982,
+      "Aggregator": 14.912
+    },
+    "3yr": {
+      "Neocloud": -3.229,
+      "Sovereign / Regulated Cloud": 54.259,
+      "Orchestrator": 44.102,
+      "Inference-first Specialist": 41.435,
+      "Hyperscaler": 53.885,
+      "Aggregator": 15.317
+    },
+    "5yr": {
+      "Neocloud": -2.958,
+      "Sovereign / Regulated Cloud": 54.605,
+      "Orchestrator": 44.523,
+      "Inference-first Specialist": 41.509,
+      "Hyperscaler": 54.555,
+      "Aggregator": 15.259
+    }
+  },
+  "per_horizon": {
+    "now": {
+      "score": 17.309,
+      "top_support": [
+        {
+          "id": "T-sw-hypervisor-tax-elimination",
+          "name": "Bare-metal + optimised orchestration wins the training workload from hyperscalers",
+          "axis": "software",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 3.08
+        },
+        {
+          "id": "T-hw-deployment-heterogeneity-persists",
+          "name": "Deployment heterogeneity persists; commoditisation is uneven and configuration-specific",
+          "axis": "hardware",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 2.92
+        },
+        {
+          "id": "T-am-open-weight-frontier",
+          "name": "Open-weight models close the frontier gap; enterprise self-hosting rises as the substitution response",
+          "axis": "ai-models",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 2.68
+        },
+        {
+          "id": "T-xa-eu-sovereignty-demand",
+          "name": "EU sovereignty regulation creates structural demand for non-US GPU compute",
+          "axis": "cross-axis",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 2.44
+        },
+        {
+          "id": "T-xa-jevons-paradox",
+          "name": "Jevons paradox — efficiency gains drive total compute consumption up",
+          "axis": "cross-axis",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 2.04
+        },
+        {
+          "id": "T-am-agentic-workload-shift",
+          "name": "Workload-mix shift — inference dominance and agentic emergence",
+          "axis": "ai-models",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 1.8
+        },
+        {
+          "id": "T-sw-ai-code-cost-tradeoff",
+          "name": "AI-assisted development collapses the cost of custom stack code, but technical debt and maintenance costs partially offset",
+          "axis": "software",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 1.792
+        },
+        {
+          "id": "T-hw-energy-wall",
+          "name": "Datacenter power supersedes silicon as primary bottleneck",
+          "axis": "hardware",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 1.24
+        }
+      ],
+      "top_contradict": [
+        {
+          "id": "T-hw-financialisation",
+          "name": "Circular financing loops create systemic fragility across neoclouds",
+          "axis": "hardware",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": -2.12
+        },
+        {
+          "id": "T-hw-residual-value-discovery",
+          "name": "GPU residual value discovered via default on the first H100 cohort (2026-27)",
+          "axis": "hardware",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": -0.99
+        },
+        {
+          "id": "T-xa-two-tier-market-structure",
+          "name": "Financed frontier tier consolidates; distressed tier fragments (Friedman two-tier thesis)",
+          "axis": "cross-axis",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": -0.228
+        },
+        {
+          "id": "T-hw-non-nvidia-frontier",
+          "name": "Frontier-capable models trained on non-NVIDIA silicon (Huawei Ascend, TPU, Trainium)",
+          "axis": "hardware",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": -0.198
+        },
+        {
+          "id": "T-hw-hyperscaler-custom-silicon",
+          "name": "Hyperscaler custom silicon (TPU, Trainium, Maia, MTIA) reduces NVIDIA dependence",
+          "axis": "hardware",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": -0.12
+        }
+      ],
+      "all_contribs": [
+        {
+          "id": "T-sw-hypervisor-tax-elimination",
+          "name": "Bare-metal + optimised orchestration wins the training workload from hyperscalers",
+          "axis": "software",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 3.08
+        },
+        {
+          "id": "T-hw-deployment-heterogeneity-persists",
+          "name": "Deployment heterogeneity persists; commoditisation is uneven and configuration-specific",
+          "axis": "hardware",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 2.92
+        },
+        {
+          "id": "T-am-open-weight-frontier",
+          "name": "Open-weight models close the frontier gap; enterprise self-hosting rises as the substitution response",
+          "axis": "ai-models",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 2.68
+        },
+        {
+          "id": "T-xa-eu-sovereignty-demand",
+          "name": "EU sovereignty regulation creates structural demand for non-US GPU compute",
+          "axis": "cross-axis",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 2.44
+        },
+        {
+          "id": "T-hw-financialisation",
+          "name": "Circular financing loops create systemic fragility across neoclouds",
+          "axis": "hardware",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": -2.12
+        },
+        {
+          "id": "T-xa-jevons-paradox",
+          "name": "Jevons paradox — efficiency gains drive total compute consumption up",
+          "axis": "cross-axis",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 2.04
+        },
+        {
+          "id": "T-am-agentic-workload-shift",
+          "name": "Workload-mix shift — inference dominance and agentic emergence",
+          "axis": "ai-models",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 1.8
+        },
+        {
+          "id": "T-sw-ai-code-cost-tradeoff",
+          "name": "AI-assisted development collapses the cost of custom stack code, but technical debt and maintenance costs partially offset",
+          "axis": "software",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 1.792
+        },
+        {
+          "id": "T-hw-energy-wall",
+          "name": "Datacenter power supersedes silicon as primary bottleneck",
+          "axis": "hardware",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 1.24
+        },
+        {
+          "id": "T-hw-residual-value-discovery",
+          "name": "GPU residual value discovered via default on the first H100 cohort (2026-27)",
+          "axis": "hardware",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": -0.99
+        },
+        {
+          "id": "T-sw-inference-efficiency-battleground",
+          "name": "Inference efficiency (tokens/watt) becomes primary revenue battleground; sticky enterprise OpEx",
+          "axis": "software",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 0.8
+        },
+        {
+          "id": "T-am-fine-tuning-proliferation",
+          "name": "Knowledge-intensive firms hire AI researchers and build proprietary fine-tuning pipelines",
+          "axis": "ai-models",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": 0.684
+        },
+        {
+          "id": "T-sw-supply-chain-security",
+          "name": "Software supply-chain security emerges as GPU-cloud defensibility axis",
+          "axis": "software",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": 0.5775
+        },
+        {
+          "id": "T-am-generative-media",
+          "name": "Generative video and image models create a distinct GPU-compute workload class",
+          "axis": "ai-models",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": 0.5628
+        },
+        {
+          "id": "T-xa-two-tier-market-structure",
+          "name": "Financed frontier tier consolidates; distressed tier fragments (Friedman two-tier thesis)",
+          "axis": "cross-axis",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": -0.228
+        },
+        {
+          "id": "T-hw-non-nvidia-frontier",
+          "name": "Frontier-capable models trained on non-NVIDIA silicon (Huawei Ascend, TPU, Trainium)",
+          "axis": "hardware",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": -0.198
+        },
+        {
+          "id": "T-sw-operator-software-divergence",
+          "name": "GPU compute stack splits into operator (L1-L2) and software/routing (L3-L5) — HydraHost/Deschapell TSMC-moment thesis",
+          "axis": "software",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": 0.1776
+        },
+        {
+          "id": "T-hw-hyperscaler-custom-silicon",
+          "name": "Hyperscaler custom silicon (TPU, Trainium, Maia, MTIA) reduces NVIDIA dependence",
+          "axis": "hardware",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": -0.12
+        },
+        {
+          "id": "T-am-enterprise-token-budgeting",
+          "name": "Enterprise procurement develops token-spend governance as a discipline",
+          "axis": "ai-models",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 0.077
+        },
+        {
+          "id": "T-hw-behind-the-meter-generation",
+          "name": "Behind-the-meter generation bypasses grid queues; 50%+ of new US DCs on-site-generated by 2028",
+          "axis": "hardware",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": 0.048
+        },
+        {
+          "id": "T-am-embodied-ai",
+          "name": "Embodied AI and humanoid robotics create a distinct training + edge inference workload class",
+          "axis": "ai-models",
+          "timeline": "3-5yr",
+          "bucket": "anchor",
+          "contribution": 0.0462
+        }
+      ],
+      "bucket_summary": {
+        "anchor": {
+          "support": 0.046,
+          "contradict": 0.0
+        },
+        "current-cycle": {
+          "support": 20.919,
+          "contradict": -3.656
+        },
+        "mid": {
+          "support": 0.0,
+          "contradict": 0.0
+        }
+      }
+    },
+    "1yr": {
+      "score": 19.407,
+      "top_support": [
+        {
+          "id": "T-sw-hypervisor-tax-elimination",
+          "name": "Bare-metal + optimised orchestration wins the training workload from hyperscalers",
+          "axis": "software",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 3.08
+        },
+        {
+          "id": "T-hw-deployment-heterogeneity-persists",
+          "name": "Deployment heterogeneity persists; commoditisation is uneven and configuration-specific",
+          "axis": "hardware",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 2.92
+        },
+        {
+          "id": "T-am-open-weight-frontier",
+          "name": "Open-weight models close the frontier gap; enterprise self-hosting rises as the substitution response",
+          "axis": "ai-models",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 2.68
+        },
+        {
+          "id": "T-xa-eu-sovereignty-demand",
+          "name": "EU sovereignty regulation creates structural demand for non-US GPU compute",
+          "axis": "cross-axis",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 2.44
+        },
+        {
+          "id": "T-xa-jevons-paradox",
+          "name": "Jevons paradox — efficiency gains drive total compute consumption up",
+          "axis": "cross-axis",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 2.04
+        },
+        {
+          "id": "T-am-agentic-workload-shift",
+          "name": "Workload-mix shift — inference dominance and agentic emergence",
+          "axis": "ai-models",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 1.8
+        },
+        {
+          "id": "T-sw-ai-code-cost-tradeoff",
+          "name": "AI-assisted development collapses the cost of custom stack code, but technical debt and maintenance costs partially offset",
+          "axis": "software",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 1.792
+        },
+        {
+          "id": "T-am-fine-tuning-proliferation",
+          "name": "Knowledge-intensive firms hire AI researchers and build proprietary fine-tuning pipelines",
+          "axis": "ai-models",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": 1.596
+        }
+      ],
+      "top_contradict": [
+        {
+          "id": "T-hw-financialisation",
+          "name": "Circular financing loops create systemic fragility across neoclouds",
+          "axis": "hardware",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": -2.12
+        },
+        {
+          "id": "T-hw-residual-value-discovery",
+          "name": "GPU residual value discovered via default on the first H100 cohort (2026-27)",
+          "axis": "hardware",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": -0.99
+        },
+        {
+          "id": "T-xa-two-tier-market-structure",
+          "name": "Financed frontier tier consolidates; distressed tier fragments (Friedman two-tier thesis)",
+          "axis": "cross-axis",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": -0.532
+        },
+        {
+          "id": "T-hw-non-nvidia-frontier",
+          "name": "Frontier-capable models trained on non-NVIDIA silicon (Huawei Ascend, TPU, Trainium)",
+          "axis": "hardware",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": -0.462
+        },
+        {
+          "id": "T-hw-hyperscaler-custom-silicon",
+          "name": "Hyperscaler custom silicon (TPU, Trainium, Maia, MTIA) reduces NVIDIA dependence",
+          "axis": "hardware",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": -0.28
+        }
+      ],
+      "all_contribs": [
+        {
+          "id": "T-sw-hypervisor-tax-elimination",
+          "name": "Bare-metal + optimised orchestration wins the training workload from hyperscalers",
+          "axis": "software",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 3.08
+        },
+        {
+          "id": "T-hw-deployment-heterogeneity-persists",
+          "name": "Deployment heterogeneity persists; commoditisation is uneven and configuration-specific",
+          "axis": "hardware",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 2.92
+        },
+        {
+          "id": "T-am-open-weight-frontier",
+          "name": "Open-weight models close the frontier gap; enterprise self-hosting rises as the substitution response",
+          "axis": "ai-models",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 2.68
+        },
+        {
+          "id": "T-xa-eu-sovereignty-demand",
+          "name": "EU sovereignty regulation creates structural demand for non-US GPU compute",
+          "axis": "cross-axis",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 2.44
+        },
+        {
+          "id": "T-hw-financialisation",
+          "name": "Circular financing loops create systemic fragility across neoclouds",
+          "axis": "hardware",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": -2.12
+        },
+        {
+          "id": "T-xa-jevons-paradox",
+          "name": "Jevons paradox — efficiency gains drive total compute consumption up",
+          "axis": "cross-axis",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 2.04
+        },
+        {
+          "id": "T-am-agentic-workload-shift",
+          "name": "Workload-mix shift — inference dominance and agentic emergence",
+          "axis": "ai-models",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 1.8
+        },
+        {
+          "id": "T-sw-ai-code-cost-tradeoff",
+          "name": "AI-assisted development collapses the cost of custom stack code, but technical debt and maintenance costs partially offset",
+          "axis": "software",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 1.792
+        },
+        {
+          "id": "T-am-fine-tuning-proliferation",
+          "name": "Knowledge-intensive firms hire AI researchers and build proprietary fine-tuning pipelines",
+          "axis": "ai-models",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": 1.596
+        },
+        {
+          "id": "T-sw-supply-chain-security",
+          "name": "Software supply-chain security emerges as GPU-cloud defensibility axis",
+          "axis": "software",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": 1.3475
+        },
+        {
+          "id": "T-am-generative-media",
+          "name": "Generative video and image models create a distinct GPU-compute workload class",
+          "axis": "ai-models",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": 1.3132
+        },
+        {
+          "id": "T-hw-energy-wall",
+          "name": "Datacenter power supersedes silicon as primary bottleneck",
+          "axis": "hardware",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 1.24
+        },
+        {
+          "id": "T-hw-residual-value-discovery",
+          "name": "GPU residual value discovered via default on the first H100 cohort (2026-27)",
+          "axis": "hardware",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": -0.99
+        },
+        {
+          "id": "T-sw-inference-efficiency-battleground",
+          "name": "Inference efficiency (tokens/watt) becomes primary revenue battleground; sticky enterprise OpEx",
+          "axis": "software",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 0.8
+        },
+        {
+          "id": "T-xa-two-tier-market-structure",
+          "name": "Financed frontier tier consolidates; distressed tier fragments (Friedman two-tier thesis)",
+          "axis": "cross-axis",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": -0.532
+        },
+        {
+          "id": "T-hw-non-nvidia-frontier",
+          "name": "Frontier-capable models trained on non-NVIDIA silicon (Huawei Ascend, TPU, Trainium)",
+          "axis": "hardware",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": -0.462
+        },
+        {
+          "id": "T-sw-operator-software-divergence",
+          "name": "GPU compute stack splits into operator (L1-L2) and software/routing (L3-L5) — HydraHost/Deschapell TSMC-moment thesis",
+          "axis": "software",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": 0.4144
+        },
+        {
+          "id": "T-hw-hyperscaler-custom-silicon",
+          "name": "Hyperscaler custom silicon (TPU, Trainium, Maia, MTIA) reduces NVIDIA dependence",
+          "axis": "hardware",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": -0.28
+        },
+        {
+          "id": "T-am-embodied-ai",
+          "name": "Embodied AI and humanoid robotics create a distinct training + edge inference workload class",
+          "axis": "ai-models",
+          "timeline": "3-5yr",
+          "bucket": "anchor",
+          "contribution": 0.1386
+        },
+        {
+          "id": "T-hw-behind-the-meter-generation",
+          "name": "Behind-the-meter generation bypasses grid queues; 50%+ of new US DCs on-site-generated by 2028",
+          "axis": "hardware",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": 0.112
+        },
+        {
+          "id": "T-am-enterprise-token-budgeting",
+          "name": "Enterprise procurement develops token-spend governance as a discipline",
+          "axis": "ai-models",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 0.077
+        }
+      ],
+      "bucket_summary": {
+        "anchor": {
+          "support": 0.139,
+          "contradict": 0.0
+        },
+        "current-cycle": {
+          "support": 23.652,
+          "contradict": -4.384
+        },
+        "mid": {
+          "support": 0.0,
+          "contradict": 0.0
+        }
+      }
+    },
+    "3yr": {
+      "score": 21.095,
+      "top_support": [
+        {
+          "id": "T-sw-hypervisor-tax-elimination",
+          "name": "Bare-metal + optimised orchestration wins the training workload from hyperscalers",
+          "axis": "software",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 3.08
+        },
+        {
+          "id": "T-hw-deployment-heterogeneity-persists",
+          "name": "Deployment heterogeneity persists; commoditisation is uneven and configuration-specific",
+          "axis": "hardware",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 2.92
+        },
+        {
+          "id": "T-am-open-weight-frontier",
+          "name": "Open-weight models close the frontier gap; enterprise self-hosting rises as the substitution response",
+          "axis": "ai-models",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 2.68
+        },
+        {
+          "id": "T-xa-eu-sovereignty-demand",
+          "name": "EU sovereignty regulation creates structural demand for non-US GPU compute",
+          "axis": "cross-axis",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 2.44
+        },
+        {
+          "id": "T-am-fine-tuning-proliferation",
+          "name": "Knowledge-intensive firms hire AI researchers and build proprietary fine-tuning pipelines",
+          "axis": "ai-models",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": 2.28
+        },
+        {
+          "id": "T-xa-jevons-paradox",
+          "name": "Jevons paradox — efficiency gains drive total compute consumption up",
+          "axis": "cross-axis",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 2.04
+        },
+        {
+          "id": "T-sw-supply-chain-security",
+          "name": "Software supply-chain security emerges as GPU-cloud defensibility axis",
+          "axis": "software",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": 1.925
+        },
+        {
+          "id": "T-am-generative-media",
+          "name": "Generative video and image models create a distinct GPU-compute workload class",
+          "axis": "ai-models",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": 1.876
+        }
+      ],
+      "top_contradict": [
+        {
+          "id": "T-hw-financialisation",
+          "name": "Circular financing loops create systemic fragility across neoclouds",
+          "axis": "hardware",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": -2.12
+        },
+        {
+          "id": "T-hw-residual-value-discovery",
+          "name": "GPU residual value discovered via default on the first H100 cohort (2026-27)",
+          "axis": "hardware",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": -0.99
+        },
+        {
+          "id": "T-xa-two-tier-market-structure",
+          "name": "Financed frontier tier consolidates; distressed tier fragments (Friedman two-tier thesis)",
+          "axis": "cross-axis",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": -0.76
+        },
+        {
+          "id": "T-hw-non-nvidia-frontier",
+          "name": "Frontier-capable models trained on non-NVIDIA silicon (Huawei Ascend, TPU, Trainium)",
+          "axis": "hardware",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": -0.66
+        },
+        {
+          "id": "T-hw-hyperscaler-custom-silicon",
+          "name": "Hyperscaler custom silicon (TPU, Trainium, Maia, MTIA) reduces NVIDIA dependence",
+          "axis": "hardware",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": -0.4
+        }
+      ],
+      "all_contribs": [
+        {
+          "id": "T-sw-hypervisor-tax-elimination",
+          "name": "Bare-metal + optimised orchestration wins the training workload from hyperscalers",
+          "axis": "software",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 3.08
+        },
+        {
+          "id": "T-hw-deployment-heterogeneity-persists",
+          "name": "Deployment heterogeneity persists; commoditisation is uneven and configuration-specific",
+          "axis": "hardware",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 2.92
+        },
+        {
+          "id": "T-am-open-weight-frontier",
+          "name": "Open-weight models close the frontier gap; enterprise self-hosting rises as the substitution response",
+          "axis": "ai-models",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 2.68
+        },
+        {
+          "id": "T-xa-eu-sovereignty-demand",
+          "name": "EU sovereignty regulation creates structural demand for non-US GPU compute",
+          "axis": "cross-axis",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 2.44
+        },
+        {
+          "id": "T-am-fine-tuning-proliferation",
+          "name": "Knowledge-intensive firms hire AI researchers and build proprietary fine-tuning pipelines",
+          "axis": "ai-models",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": 2.28
+        },
+        {
+          "id": "T-hw-financialisation",
+          "name": "Circular financing loops create systemic fragility across neoclouds",
+          "axis": "hardware",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": -2.12
+        },
+        {
+          "id": "T-xa-jevons-paradox",
+          "name": "Jevons paradox — efficiency gains drive total compute consumption up",
+          "axis": "cross-axis",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 2.04
+        },
+        {
+          "id": "T-sw-supply-chain-security",
+          "name": "Software supply-chain security emerges as GPU-cloud defensibility axis",
+          "axis": "software",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": 1.925
+        },
+        {
+          "id": "T-am-generative-media",
+          "name": "Generative video and image models create a distinct GPU-compute workload class",
+          "axis": "ai-models",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": 1.876
+        },
+        {
+          "id": "T-am-agentic-workload-shift",
+          "name": "Workload-mix shift — inference dominance and agentic emergence",
+          "axis": "ai-models",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 1.8
+        },
+        {
+          "id": "T-sw-ai-code-cost-tradeoff",
+          "name": "AI-assisted development collapses the cost of custom stack code, but technical debt and maintenance costs partially offset",
+          "axis": "software",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 1.792
+        },
+        {
+          "id": "T-hw-energy-wall",
+          "name": "Datacenter power supersedes silicon as primary bottleneck",
+          "axis": "hardware",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 1.24
+        },
+        {
+          "id": "T-hw-residual-value-discovery",
+          "name": "GPU residual value discovered via default on the first H100 cohort (2026-27)",
+          "axis": "hardware",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": -0.99
+        },
+        {
+          "id": "T-sw-inference-efficiency-battleground",
+          "name": "Inference efficiency (tokens/watt) becomes primary revenue battleground; sticky enterprise OpEx",
+          "axis": "software",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 0.8
+        },
+        {
+          "id": "T-xa-two-tier-market-structure",
+          "name": "Financed frontier tier consolidates; distressed tier fragments (Friedman two-tier thesis)",
+          "axis": "cross-axis",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": -0.76
+        },
+        {
+          "id": "T-hw-non-nvidia-frontier",
+          "name": "Frontier-capable models trained on non-NVIDIA silicon (Huawei Ascend, TPU, Trainium)",
+          "axis": "hardware",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": -0.66
+        },
+        {
+          "id": "T-sw-operator-software-divergence",
+          "name": "GPU compute stack splits into operator (L1-L2) and software/routing (L3-L5) — HydraHost/Deschapell TSMC-moment thesis",
+          "axis": "software",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": 0.5919
+        },
+        {
+          "id": "T-hw-hyperscaler-custom-silicon",
+          "name": "Hyperscaler custom silicon (TPU, Trainium, Maia, MTIA) reduces NVIDIA dependence",
+          "axis": "hardware",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": -0.4
+        },
+        {
+          "id": "T-am-embodied-ai",
+          "name": "Embodied AI and humanoid robotics create a distinct training + edge inference workload class",
+          "axis": "ai-models",
+          "timeline": "3-5yr",
+          "bucket": "anchor",
+          "contribution": 0.3234
+        },
+        {
+          "id": "T-hw-behind-the-meter-generation",
+          "name": "Behind-the-meter generation bypasses grid queues; 50%+ of new US DCs on-site-generated by 2028",
+          "axis": "hardware",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": 0.16
+        },
+        {
+          "id": "T-am-enterprise-token-budgeting",
+          "name": "Enterprise procurement develops token-spend governance as a discipline",
+          "axis": "ai-models",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 0.077
+        }
+      ],
+      "bucket_summary": {
+        "anchor": {
+          "support": 0.323,
+          "contradict": 0.0
+        },
+        "current-cycle": {
+          "support": 25.702,
+          "contradict": -4.93
+        },
+        "mid": {
+          "support": 0.0,
+          "contradict": 0.0
+        }
+      }
+    },
+    "5yr": {
+      "score": 21.234,
+      "top_support": [
+        {
+          "id": "T-sw-hypervisor-tax-elimination",
+          "name": "Bare-metal + optimised orchestration wins the training workload from hyperscalers",
+          "axis": "software",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 3.08
+        },
+        {
+          "id": "T-hw-deployment-heterogeneity-persists",
+          "name": "Deployment heterogeneity persists; commoditisation is uneven and configuration-specific",
+          "axis": "hardware",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 2.92
+        },
+        {
+          "id": "T-am-open-weight-frontier",
+          "name": "Open-weight models close the frontier gap; enterprise self-hosting rises as the substitution response",
+          "axis": "ai-models",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 2.68
+        },
+        {
+          "id": "T-xa-eu-sovereignty-demand",
+          "name": "EU sovereignty regulation creates structural demand for non-US GPU compute",
+          "axis": "cross-axis",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 2.44
+        },
+        {
+          "id": "T-am-fine-tuning-proliferation",
+          "name": "Knowledge-intensive firms hire AI researchers and build proprietary fine-tuning pipelines",
+          "axis": "ai-models",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": 2.28
+        },
+        {
+          "id": "T-xa-jevons-paradox",
+          "name": "Jevons paradox — efficiency gains drive total compute consumption up",
+          "axis": "cross-axis",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 2.04
+        },
+        {
+          "id": "T-sw-supply-chain-security",
+          "name": "Software supply-chain security emerges as GPU-cloud defensibility axis",
+          "axis": "software",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": 1.925
+        },
+        {
+          "id": "T-am-generative-media",
+          "name": "Generative video and image models create a distinct GPU-compute workload class",
+          "axis": "ai-models",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": 1.876
+        }
+      ],
+      "top_contradict": [
+        {
+          "id": "T-hw-financialisation",
+          "name": "Circular financing loops create systemic fragility across neoclouds",
+          "axis": "hardware",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": -2.12
+        },
+        {
+          "id": "T-hw-residual-value-discovery",
+          "name": "GPU residual value discovered via default on the first H100 cohort (2026-27)",
+          "axis": "hardware",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": -0.99
+        },
+        {
+          "id": "T-xa-two-tier-market-structure",
+          "name": "Financed frontier tier consolidates; distressed tier fragments (Friedman two-tier thesis)",
+          "axis": "cross-axis",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": -0.76
+        },
+        {
+          "id": "T-hw-non-nvidia-frontier",
+          "name": "Frontier-capable models trained on non-NVIDIA silicon (Huawei Ascend, TPU, Trainium)",
+          "axis": "hardware",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": -0.66
+        },
+        {
+          "id": "T-hw-hyperscaler-custom-silicon",
+          "name": "Hyperscaler custom silicon (TPU, Trainium, Maia, MTIA) reduces NVIDIA dependence",
+          "axis": "hardware",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": -0.4
+        }
+      ],
+      "all_contribs": [
+        {
+          "id": "T-sw-hypervisor-tax-elimination",
+          "name": "Bare-metal + optimised orchestration wins the training workload from hyperscalers",
+          "axis": "software",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 3.08
+        },
+        {
+          "id": "T-hw-deployment-heterogeneity-persists",
+          "name": "Deployment heterogeneity persists; commoditisation is uneven and configuration-specific",
+          "axis": "hardware",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 2.92
+        },
+        {
+          "id": "T-am-open-weight-frontier",
+          "name": "Open-weight models close the frontier gap; enterprise self-hosting rises as the substitution response",
+          "axis": "ai-models",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 2.68
+        },
+        {
+          "id": "T-xa-eu-sovereignty-demand",
+          "name": "EU sovereignty regulation creates structural demand for non-US GPU compute",
+          "axis": "cross-axis",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 2.44
+        },
+        {
+          "id": "T-am-fine-tuning-proliferation",
+          "name": "Knowledge-intensive firms hire AI researchers and build proprietary fine-tuning pipelines",
+          "axis": "ai-models",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": 2.28
+        },
+        {
+          "id": "T-hw-financialisation",
+          "name": "Circular financing loops create systemic fragility across neoclouds",
+          "axis": "hardware",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": -2.12
+        },
+        {
+          "id": "T-xa-jevons-paradox",
+          "name": "Jevons paradox — efficiency gains drive total compute consumption up",
+          "axis": "cross-axis",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 2.04
+        },
+        {
+          "id": "T-sw-supply-chain-security",
+          "name": "Software supply-chain security emerges as GPU-cloud defensibility axis",
+          "axis": "software",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": 1.925
+        },
+        {
+          "id": "T-am-generative-media",
+          "name": "Generative video and image models create a distinct GPU-compute workload class",
+          "axis": "ai-models",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": 1.876
+        },
+        {
+          "id": "T-am-agentic-workload-shift",
+          "name": "Workload-mix shift — inference dominance and agentic emergence",
+          "axis": "ai-models",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 1.8
+        },
+        {
+          "id": "T-sw-ai-code-cost-tradeoff",
+          "name": "AI-assisted development collapses the cost of custom stack code, but technical debt and maintenance costs partially offset",
+          "axis": "software",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 1.792
+        },
+        {
+          "id": "T-hw-energy-wall",
+          "name": "Datacenter power supersedes silicon as primary bottleneck",
+          "axis": "hardware",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 1.24
+        },
+        {
+          "id": "T-hw-residual-value-discovery",
+          "name": "GPU residual value discovered via default on the first H100 cohort (2026-27)",
+          "axis": "hardware",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": -0.99
+        },
+        {
+          "id": "T-sw-inference-efficiency-battleground",
+          "name": "Inference efficiency (tokens/watt) becomes primary revenue battleground; sticky enterprise OpEx",
+          "axis": "software",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 0.8
+        },
+        {
+          "id": "T-xa-two-tier-market-structure",
+          "name": "Financed frontier tier consolidates; distressed tier fragments (Friedman two-tier thesis)",
+          "axis": "cross-axis",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": -0.76
+        },
+        {
+          "id": "T-hw-non-nvidia-frontier",
+          "name": "Frontier-capable models trained on non-NVIDIA silicon (Huawei Ascend, TPU, Trainium)",
+          "axis": "hardware",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": -0.66
+        },
+        {
+          "id": "T-sw-operator-software-divergence",
+          "name": "GPU compute stack splits into operator (L1-L2) and software/routing (L3-L5) — HydraHost/Deschapell TSMC-moment thesis",
+          "axis": "software",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": 0.5919
+        },
+        {
+          "id": "T-am-embodied-ai",
+          "name": "Embodied AI and humanoid robotics create a distinct training + edge inference workload class",
+          "axis": "ai-models",
+          "timeline": "3-5yr",
+          "bucket": "anchor",
+          "contribution": 0.462
+        },
+        {
+          "id": "T-hw-hyperscaler-custom-silicon",
+          "name": "Hyperscaler custom silicon (TPU, Trainium, Maia, MTIA) reduces NVIDIA dependence",
+          "axis": "hardware",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": -0.4
+        },
+        {
+          "id": "T-hw-behind-the-meter-generation",
+          "name": "Behind-the-meter generation bypasses grid queues; 50%+ of new US DCs on-site-generated by 2028",
+          "axis": "hardware",
+          "timeline": "1-3yr",
+          "bucket": "current-cycle",
+          "contribution": 0.16
+        },
+        {
+          "id": "T-am-enterprise-token-budgeting",
+          "name": "Enterprise procurement develops token-spend governance as a discipline",
+          "axis": "ai-models",
+          "timeline": "<1yr",
+          "bucket": "current-cycle",
+          "contribution": 0.077
+        }
+      ],
+      "bucket_summary": {
+        "anchor": {
+          "support": 0.462,
+          "contradict": 0.0
+        },
+        "current-cycle": {
+          "support": 25.702,
+          "contradict": -4.93
+        },
+        "mid": {
+          "support": 0.0,
+          "contradict": 0.0
+        }
+      }
+    }
+  }
+}

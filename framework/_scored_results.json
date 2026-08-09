@@ -1,0 +1,2728 @@
+{
+  "generated_by": "05_framework/tools/score.py",
+  "spec": "C3_scoring.md (v1.5 with archetype_effect + ICP conditioning)",
+  "trend_count": 21,
+  "icps": [
+    "Regulated Enterprise",
+    "Frontier AI Lab",
+    "AI-Native Startup",
+    "Knowledge-Intensive Firm",
+    "Consumer / Media",
+    "Agentic App Developer"
+  ],
+  "unconditioned": {
+    "Hyperscaler": {
+      "scores": {
+        "now": 53.498,
+        "1yr": 65.389,
+        "3yr": 74.98,
+        "5yr": 75.789,
+        "now_norm": 0.909,
+        "1yr_norm": 0.961,
+        "3yr_norm": 0.995,
+        "5yr_norm": 0.999
+      },
+      "contributions": {
+        "now": [
+          [
+            "T-am-agentic-workload-shift",
+            9.6
+          ],
+          [
+            "T-xa-jevons-paradox",
+            7.6
+          ],
+          [
+            "T-hw-energy-wall",
+            6.4
+          ],
+          [
+            "T-hw-deployment-heterogeneity-persists",
+            4.8
+          ],
+          [
+            "T-sw-inference-efficiency-battleground",
+            4.0
+          ],
+          [
+            "T-xa-eu-sovereignty-demand",
+            3.6
+          ],
+          [
+            "T-sw-ai-code-cost-tradeoff",
+            3.36
+          ],
+          [
+            "T-hw-behind-the-meter-generation",
+            1.92
+          ],
+          [
+            "T-hw-residual-value-discovery",
+            1.8
+          ],
+          [
+            "T-sw-hypervisor-tax-elimination",
+            1.6
+          ],
+          [
+            "T-am-generative-media",
+            1.512
+          ],
+          [
+            "T-xa-two-tier-market-structure",
+            1.44
+          ],
+          [
+            "T-am-fine-tuning-proliferation",
+            1.2
+          ],
+          [
+            "T-hw-hyperscaler-custom-silicon",
+            1.2
+          ],
+          [
+            "T-am-enterprise-token-budgeting",
+            1.155
+          ],
+          [
+            "T-sw-supply-chain-security",
+            1.155
+          ],
+          [
+            "T-hw-financialisation",
+            0.8
+          ],
+          [
+            "T-am-embodied-ai",
+            0.27
+          ],
+          [
+            "T-sw-operator-software-divergence",
+            0.087
+          ],
+          [
+            "T-am-open-weight-frontier",
+            0.0
+          ],
+          [
+            "T-hw-non-nvidia-frontier",
+            0.0
+          ]
+        ],
+        "1yr": [
+          [
+            "T-am-agentic-workload-shift",
+            9.6
+          ],
+          [
+            "T-xa-jevons-paradox",
+            7.6
+          ],
+          [
+            "T-hw-energy-wall",
+            6.4
+          ],
+          [
+            "T-hw-deployment-heterogeneity-persists",
+            4.8
+          ],
+          [
+            "T-hw-behind-the-meter-generation",
+            4.48
+          ],
+          [
+            "T-sw-inference-efficiency-battleground",
+            4.0
+          ],
+          [
+            "T-xa-eu-sovereignty-demand",
+            3.6
+          ],
+          [
+            "T-am-generative-media",
+            3.528
+          ],
+          [
+            "T-sw-ai-code-cost-tradeoff",
+            3.36
+          ],
+          [
+            "T-xa-two-tier-market-structure",
+            3.36
+          ],
+          [
+            "T-am-fine-tuning-proliferation",
+            2.8
+          ],
+          [
+            "T-hw-hyperscaler-custom-silicon",
+            2.8
+          ],
+          [
+            "T-sw-supply-chain-security",
+            2.695
+          ],
+          [
+            "T-hw-residual-value-discovery",
+            1.8
+          ],
+          [
+            "T-sw-hypervisor-tax-elimination",
+            1.6
+          ],
+          [
+            "T-am-enterprise-token-budgeting",
+            1.155
+          ],
+          [
+            "T-am-embodied-ai",
+            0.808
+          ],
+          [
+            "T-hw-financialisation",
+            0.8
+          ],
+          [
+            "T-sw-operator-software-divergence",
+            0.202
+          ],
+          [
+            "T-am-open-weight-frontier",
+            0.0
+          ],
+          [
+            "T-hw-non-nvidia-frontier",
+            0.0
+          ]
+        ],
+        "3yr": [
+          [
+            "T-am-agentic-workload-shift",
+            9.6
+          ],
+          [
+            "T-xa-jevons-paradox",
+            7.6
+          ],
+          [
+            "T-hw-behind-the-meter-generation",
+            6.4
+          ],
+          [
+            "T-hw-energy-wall",
+            6.4
+          ],
+          [
+            "T-am-generative-media",
+            5.04
+          ],
+          [
+            "T-hw-deployment-heterogeneity-persists",
+            4.8
+          ],
+          [
+            "T-xa-two-tier-market-structure",
+            4.8
+          ],
+          [
+            "T-am-fine-tuning-proliferation",
+            4.0
+          ],
+          [
+            "T-hw-hyperscaler-custom-silicon",
+            4.0
+          ],
+          [
+            "T-sw-inference-efficiency-battleground",
+            4.0
+          ],
+          [
+            "T-sw-supply-chain-security",
+            3.85
+          ],
+          [
+            "T-xa-eu-sovereignty-demand",
+            3.6
+          ],
+          [
+            "T-sw-ai-code-cost-tradeoff",
+            3.36
+          ],
+          [
+            "T-am-embodied-ai",
+            1.886
+          ],
+          [
+            "T-hw-residual-value-discovery",
+            1.8
+          ],
+          [
+            "T-sw-hypervisor-tax-elimination",
+            1.6
+          ],
+          [
+            "T-am-enterprise-token-budgeting",
+            1.155
+          ],
+          [
+            "T-hw-financialisation",
+            0.8
+          ],
+          [
+            "T-sw-operator-software-divergence",
+            0.289
+          ],
+          [
+            "T-am-open-weight-frontier",
+            0.0
+          ],
+          [
+            "T-hw-non-nvidia-frontier",
+            0.0
+          ]
+        ],
+        "5yr": [
+          [
+            "T-am-agentic-workload-shift",
+            9.6
+          ],
+          [
+            "T-xa-jevons-paradox",
+            7.6
+          ],
+          [
+            "T-hw-behind-the-meter-generation",
+            6.4
+          ],
+          [
+            "T-hw-energy-wall",
+            6.4
+          ],
+          [
+            "T-am-generative-media",
+            5.04
+          ],
+          [
+            "T-hw-deployment-heterogeneity-persists",
+            4.8
+          ],
+          [
+            "T-xa-two-tier-market-structure",
+            4.8
+          ],
+          [
+            "T-am-fine-tuning-proliferation",
+            4.0
+          ],
+          [
+            "T-hw-hyperscaler-custom-silicon",
+            4.0
+          ],
+          [
+            "T-sw-inference-efficiency-battleground",
+            4.0
+          ],
+          [
+            "T-sw-supply-chain-security",
+            3.85
+          ],
+          [
+            "T-xa-eu-sovereignty-demand",
+            3.6
+          ],
+          [
+            "T-sw-ai-code-cost-tradeoff",
+            3.36
+          ],
+          [
+            "T-am-embodied-ai",
+            2.695
+          ],
+          [
+            "T-hw-residual-value-discovery",
+            1.8
+          ],
+          [
+            "T-sw-hypervisor-tax-elimination",
+            1.6
+          ],
+          [
+            "T-am-enterprise-token-budgeting",
+            1.155
+          ],
+          [
+            "T-hw-financialisation",
+            0.8
+          ],
+          [
+            "T-sw-operator-software-divergence",
+            0.289
+          ],
+          [
+            "T-am-open-weight-frontier",
+            0.0
+          ],
+          [
+            "T-hw-non-nvidia-frontier",
+            0.0
+          ]
+        ]
+      }
+    },
+    "Neocloud": {
+      "scores": {
+        "now": 17.802,
+        "1yr": 17.643,
+        "3yr": 17.866,
+        "5yr": 18.276,
+        "now_norm": 0.302,
+        "1yr_norm": 0.259,
+        "3yr_norm": 0.237,
+        "5yr_norm": 0.241
+      },
+      "contributions": {
+        "now": [
+          [
+            "T-sw-hypervisor-tax-elimination",
+            8.4
+          ],
+          [
+            "T-hw-financialisation",
+            -6.8
+          ],
+          [
+            "T-am-open-weight-frontier",
+            5.48
+          ],
+          [
+            "T-hw-deployment-heterogeneity-persists",
+            5.2
+          ],
+          [
+            "T-xa-eu-sovereignty-demand",
+            5.12
+          ],
+          [
+            "T-xa-jevons-paradox",
+            4.84
+          ],
+          [
+            "T-hw-residual-value-discovery",
+            -4.2
+          ],
+          [
+            "T-sw-ai-code-cost-tradeoff",
+            3.472
+          ],
+          [
+            "T-sw-inference-efficiency-battleground",
+            -2.64
+          ],
+          [
+            "T-xa-two-tier-market-structure",
+            -1.512
+          ],
+          [
+            "T-hw-hyperscaler-custom-silicon",
+            -1.404
+          ],
+          [
+            "T-hw-non-nvidia-frontier",
+            -1.295
+          ],
+          [
+            "T-am-fine-tuning-proliferation",
+            1.248
+          ],
+          [
+            "T-am-agentic-workload-shift",
+            -1.12
+          ],
+          [
+            "T-am-generative-media",
+            0.932
+          ],
+          [
+            "T-hw-behind-the-meter-generation",
+            0.888
+          ],
+          [
+            "T-sw-supply-chain-security",
+            0.858
+          ],
+          [
+            "T-hw-energy-wall",
+            0.16
+          ],
+          [
+            "T-am-embodied-ai",
+            0.137
+          ],
+          [
+            "T-am-enterprise-token-budgeting",
+            0.077
+          ],
+          [
+            "T-sw-operator-software-divergence",
+            -0.039
+          ]
+        ],
+        "1yr": [
+          [
+            "T-sw-hypervisor-tax-elimination",
+            8.4
+          ],
+          [
+            "T-hw-financialisation",
+            -6.8
+          ],
+          [
+            "T-am-open-weight-frontier",
+            5.48
+          ],
+          [
+            "T-hw-deployment-heterogeneity-persists",
+            5.2
+          ],
+          [
+            "T-xa-eu-sovereignty-demand",
+            5.12
+          ],
+          [
+            "T-xa-jevons-paradox",
+            4.84
+          ],
+          [
+            "T-hw-residual-value-discovery",
+            -4.2
+          ],
+          [
+            "T-xa-two-tier-market-structure",
+            -3.528
+          ],
+          [
+            "T-sw-ai-code-cost-tradeoff",
+            3.472
+          ],
+          [
+            "T-hw-hyperscaler-custom-silicon",
+            -3.276
+          ],
+          [
+            "T-hw-non-nvidia-frontier",
+            -3.022
+          ],
+          [
+            "T-am-fine-tuning-proliferation",
+            2.912
+          ],
+          [
+            "T-sw-inference-efficiency-battleground",
+            -2.64
+          ],
+          [
+            "T-am-generative-media",
+            2.176
+          ],
+          [
+            "T-hw-behind-the-meter-generation",
+            2.072
+          ],
+          [
+            "T-sw-supply-chain-security",
+            2.002
+          ],
+          [
+            "T-am-agentic-workload-shift",
+            -1.12
+          ],
+          [
+            "T-am-embodied-ai",
+            0.41
+          ],
+          [
+            "T-hw-energy-wall",
+            0.16
+          ],
+          [
+            "T-sw-operator-software-divergence",
+            -0.091
+          ],
+          [
+            "T-am-enterprise-token-budgeting",
+            0.077
+          ]
+        ],
+        "3yr": [
+          [
+            "T-sw-hypervisor-tax-elimination",
+            8.4
+          ],
+          [
+            "T-hw-financialisation",
+            -6.8
+          ],
+          [
+            "T-am-open-weight-frontier",
+            5.48
+          ],
+          [
+            "T-hw-deployment-heterogeneity-persists",
+            5.2
+          ],
+          [
+            "T-xa-eu-sovereignty-demand",
+            5.12
+          ],
+          [
+            "T-xa-two-tier-market-structure",
+            -5.04
+          ],
+          [
+            "T-xa-jevons-paradox",
+            4.84
+          ],
+          [
+            "T-hw-hyperscaler-custom-silicon",
+            -4.68
+          ],
+          [
+            "T-hw-non-nvidia-frontier",
+            -4.317
+          ],
+          [
+            "T-hw-residual-value-discovery",
+            -4.2
+          ],
+          [
+            "T-am-fine-tuning-proliferation",
+            4.16
+          ],
+          [
+            "T-sw-ai-code-cost-tradeoff",
+            3.472
+          ],
+          [
+            "T-am-generative-media",
+            3.108
+          ],
+          [
+            "T-hw-behind-the-meter-generation",
+            2.96
+          ],
+          [
+            "T-sw-supply-chain-security",
+            2.86
+          ],
+          [
+            "T-sw-inference-efficiency-battleground",
+            -2.64
+          ],
+          [
+            "T-am-agentic-workload-shift",
+            -1.12
+          ],
+          [
+            "T-am-embodied-ai",
+            0.957
+          ],
+          [
+            "T-hw-energy-wall",
+            0.16
+          ],
+          [
+            "T-sw-operator-software-divergence",
+            -0.13
+          ],
+          [
+            "T-am-enterprise-token-budgeting",
+            0.077
+          ]
+        ],
+        "5yr": [
+          [
+            "T-sw-hypervisor-tax-elimination",
+            8.4
+          ],
+          [
+            "T-hw-financialisation",
+            -6.8
+          ],
+          [
+            "T-am-open-weight-frontier",
+            5.48
+          ],
+          [
+            "T-hw-deployment-heterogeneity-persists",
+            5.2
+          ],
+          [
+            "T-xa-eu-sovereignty-demand",
+            5.12
+          ],
+          [
+            "T-xa-two-tier-market-structure",
+            -5.04
+          ],
+          [
+            "T-xa-jevons-paradox",
+            4.84
+          ],
+          [
+            "T-hw-hyperscaler-custom-silicon",
+            -4.68
+          ],
+          [
+            "T-hw-non-nvidia-frontier",
+            -4.317
+          ],
+          [
+            "T-hw-residual-value-discovery",
+            -4.2
+          ],
+          [
+            "T-am-fine-tuning-proliferation",
+            4.16
+          ],
+          [
+            "T-sw-ai-code-cost-tradeoff",
+            3.472
+          ],
+          [
+            "T-am-generative-media",
+            3.108
+          ],
+          [
+            "T-hw-behind-the-meter-generation",
+            2.96
+          ],
+          [
+            "T-sw-supply-chain-security",
+            2.86
+          ],
+          [
+            "T-sw-inference-efficiency-battleground",
+            -2.64
+          ],
+          [
+            "T-am-embodied-ai",
+            1.367
+          ],
+          [
+            "T-am-agentic-workload-shift",
+            -1.12
+          ],
+          [
+            "T-hw-energy-wall",
+            0.16
+          ],
+          [
+            "T-sw-operator-software-divergence",
+            -0.13
+          ],
+          [
+            "T-am-enterprise-token-budgeting",
+            0.077
+          ]
+        ]
+      }
+    },
+    "Orchestrator": {
+      "scores": {
+        "now": 53.51,
+        "1yr": 59.922,
+        "3yr": 65.197,
+        "5yr": 65.757,
+        "now_norm": 0.909,
+        "1yr_norm": 0.881,
+        "3yr_norm": 0.865,
+        "5yr_norm": 0.867
+      },
+      "contributions": {
+        "now": [
+          [
+            "T-am-agentic-workload-shift",
+            8.56
+          ],
+          [
+            "T-xa-jevons-paradox",
+            7.36
+          ],
+          [
+            "T-am-open-weight-frontier",
+            6.52
+          ],
+          [
+            "T-sw-hypervisor-tax-elimination",
+            5.6
+          ],
+          [
+            "T-sw-ai-code-cost-tradeoff",
+            4.2
+          ],
+          [
+            "T-sw-inference-efficiency-battleground",
+            4.12
+          ],
+          [
+            "T-hw-deployment-heterogeneity-persists",
+            3.48
+          ],
+          [
+            "T-hw-residual-value-discovery",
+            2.79
+          ],
+          [
+            "T-hw-financialisation",
+            2.52
+          ],
+          [
+            "T-am-enterprise-token-budgeting",
+            1.925
+          ],
+          [
+            "T-am-fine-tuning-proliferation",
+            1.56
+          ],
+          [
+            "T-xa-two-tier-market-structure",
+            1.32
+          ],
+          [
+            "T-xa-eu-sovereignty-demand",
+            1.0
+          ],
+          [
+            "T-sw-operator-software-divergence",
+            0.94
+          ],
+          [
+            "T-sw-supply-chain-security",
+            0.908
+          ],
+          [
+            "T-hw-hyperscaler-custom-silicon",
+            -0.84
+          ],
+          [
+            "T-hw-energy-wall",
+            0.72
+          ],
+          [
+            "T-hw-non-nvidia-frontier",
+            0.38
+          ],
+          [
+            "T-am-generative-media",
+            0.37
+          ],
+          [
+            "T-am-embodied-ai",
+            0.187
+          ],
+          [
+            "T-hw-behind-the-meter-generation",
+            -0.108
+          ]
+        ],
+        "1yr": [
+          [
+            "T-am-agentic-workload-shift",
+            8.56
+          ],
+          [
+            "T-xa-jevons-paradox",
+            7.36
+          ],
+          [
+            "T-am-open-weight-frontier",
+            6.52
+          ],
+          [
+            "T-sw-hypervisor-tax-elimination",
+            5.6
+          ],
+          [
+            "T-sw-ai-code-cost-tradeoff",
+            4.2
+          ],
+          [
+            "T-sw-inference-efficiency-battleground",
+            4.12
+          ],
+          [
+            "T-am-fine-tuning-proliferation",
+            3.64
+          ],
+          [
+            "T-hw-deployment-heterogeneity-persists",
+            3.48
+          ],
+          [
+            "T-xa-two-tier-market-structure",
+            3.08
+          ],
+          [
+            "T-hw-residual-value-discovery",
+            2.79
+          ],
+          [
+            "T-hw-financialisation",
+            2.52
+          ],
+          [
+            "T-sw-operator-software-divergence",
+            2.193
+          ],
+          [
+            "T-sw-supply-chain-security",
+            2.118
+          ],
+          [
+            "T-hw-hyperscaler-custom-silicon",
+            -1.96
+          ],
+          [
+            "T-am-enterprise-token-budgeting",
+            1.925
+          ],
+          [
+            "T-xa-eu-sovereignty-demand",
+            1.0
+          ],
+          [
+            "T-hw-non-nvidia-frontier",
+            0.885
+          ],
+          [
+            "T-am-generative-media",
+            0.862
+          ],
+          [
+            "T-hw-energy-wall",
+            0.72
+          ],
+          [
+            "T-am-embodied-ai",
+            0.56
+          ],
+          [
+            "T-hw-behind-the-meter-generation",
+            -0.252
+          ]
+        ],
+        "3yr": [
+          [
+            "T-am-agentic-workload-shift",
+            8.56
+          ],
+          [
+            "T-xa-jevons-paradox",
+            7.36
+          ],
+          [
+            "T-am-open-weight-frontier",
+            6.52
+          ],
+          [
+            "T-sw-hypervisor-tax-elimination",
+            5.6
+          ],
+          [
+            "T-am-fine-tuning-proliferation",
+            5.2
+          ],
+          [
+            "T-xa-two-tier-market-structure",
+            4.4
+          ],
+          [
+            "T-sw-ai-code-cost-tradeoff",
+            4.2
+          ],
+          [
+            "T-sw-inference-efficiency-battleground",
+            4.12
+          ],
+          [
+            "T-hw-deployment-heterogeneity-persists",
+            3.48
+          ],
+          [
+            "T-sw-operator-software-divergence",
+            3.133
+          ],
+          [
+            "T-sw-supply-chain-security",
+            3.025
+          ],
+          [
+            "T-hw-hyperscaler-custom-silicon",
+            -2.8
+          ],
+          [
+            "T-hw-residual-value-discovery",
+            2.79
+          ],
+          [
+            "T-hw-financialisation",
+            2.52
+          ],
+          [
+            "T-am-enterprise-token-budgeting",
+            1.925
+          ],
+          [
+            "T-am-embodied-ai",
+            1.307
+          ],
+          [
+            "T-hw-non-nvidia-frontier",
+            1.265
+          ],
+          [
+            "T-am-generative-media",
+            1.232
+          ],
+          [
+            "T-xa-eu-sovereignty-demand",
+            1.0
+          ],
+          [
+            "T-hw-energy-wall",
+            0.72
+          ],
+          [
+            "T-hw-behind-the-meter-generation",
+            -0.36
+          ]
+        ],
+        "5yr": [
+          [
+            "T-am-agentic-workload-shift",
+            8.56
+          ],
+          [
+            "T-xa-jevons-paradox",
+            7.36
+          ],
+          [
+            "T-am-open-weight-frontier",
+            6.52
+          ],
+          [
+            "T-sw-hypervisor-tax-elimination",
+            5.6
+          ],
+          [
+            "T-am-fine-tuning-proliferation",
+            5.2
+          ],
+          [
+            "T-xa-two-tier-market-structure",
+            4.4
+          ],
+          [
+            "T-sw-ai-code-cost-tradeoff",
+            4.2
+          ],
+          [
+            "T-sw-inference-efficiency-battleground",
+            4.12
+          ],
+          [
+            "T-hw-deployment-heterogeneity-persists",
+            3.48
+          ],
+          [
+            "T-sw-operator-software-divergence",
+            3.133
+          ],
+          [
+            "T-sw-supply-chain-security",
+            3.025
+          ],
+          [
+            "T-hw-hyperscaler-custom-silicon",
+            -2.8
+          ],
+          [
+            "T-hw-residual-value-discovery",
+            2.79
+          ],
+          [
+            "T-hw-financialisation",
+            2.52
+          ],
+          [
+            "T-am-enterprise-token-budgeting",
+            1.925
+          ],
+          [
+            "T-am-embodied-ai",
+            1.867
+          ],
+          [
+            "T-hw-non-nvidia-frontier",
+            1.265
+          ],
+          [
+            "T-am-generative-media",
+            1.232
+          ],
+          [
+            "T-xa-eu-sovereignty-demand",
+            1.0
+          ],
+          [
+            "T-hw-energy-wall",
+            0.72
+          ],
+          [
+            "T-hw-behind-the-meter-generation",
+            -0.36
+          ]
+        ]
+      }
+    },
+    "Aggregator": {
+      "scores": {
+        "now": 31.619,
+        "1yr": 34.319,
+        "3yr": 36.412,
+        "5yr": 36.493,
+        "now_norm": 0.537,
+        "1yr_norm": 0.504,
+        "3yr_norm": 0.483,
+        "5yr_norm": 0.481
+      },
+      "contributions": {
+        "now": [
+          [
+            "T-am-open-weight-frontier",
+            6.96
+          ],
+          [
+            "T-xa-jevons-paradox",
+            5.92
+          ],
+          [
+            "T-hw-residual-value-discovery",
+            4.98
+          ],
+          [
+            "T-am-agentic-workload-shift",
+            4.32
+          ],
+          [
+            "T-hw-financialisation",
+            3.56
+          ],
+          [
+            "T-sw-ai-code-cost-tradeoff",
+            2.912
+          ],
+          [
+            "T-xa-eu-sovereignty-demand",
+            -2.84
+          ],
+          [
+            "T-hw-deployment-heterogeneity-persists",
+            -2.64
+          ],
+          [
+            "T-hw-energy-wall",
+            2.6
+          ],
+          [
+            "T-xa-two-tier-market-structure",
+            2.04
+          ],
+          [
+            "T-am-enterprise-token-budgeting",
+            1.675
+          ],
+          [
+            "T-sw-hypervisor-tax-elimination",
+            1.36
+          ],
+          [
+            "T-am-fine-tuning-proliferation",
+            0.972
+          ],
+          [
+            "T-sw-supply-chain-security",
+            -0.957
+          ],
+          [
+            "T-hw-behind-the-meter-generation",
+            -0.828
+          ],
+          [
+            "T-sw-inference-efficiency-battleground",
+            0.8
+          ],
+          [
+            "T-sw-operator-software-divergence",
+            0.797
+          ],
+          [
+            "T-am-generative-media",
+            -0.042
+          ],
+          [
+            "T-hw-hyperscaler-custom-silicon",
+            0.036
+          ],
+          [
+            "T-hw-non-nvidia-frontier",
+            -0.033
+          ],
+          [
+            "T-am-embodied-ai",
+            0.027
+          ]
+        ],
+        "1yr": [
+          [
+            "T-am-open-weight-frontier",
+            6.96
+          ],
+          [
+            "T-xa-jevons-paradox",
+            5.92
+          ],
+          [
+            "T-hw-residual-value-discovery",
+            4.98
+          ],
+          [
+            "T-xa-two-tier-market-structure",
+            4.76
+          ],
+          [
+            "T-am-agentic-workload-shift",
+            4.32
+          ],
+          [
+            "T-hw-financialisation",
+            3.56
+          ],
+          [
+            "T-sw-ai-code-cost-tradeoff",
+            2.912
+          ],
+          [
+            "T-xa-eu-sovereignty-demand",
+            -2.84
+          ],
+          [
+            "T-hw-deployment-heterogeneity-persists",
+            -2.64
+          ],
+          [
+            "T-hw-energy-wall",
+            2.6
+          ],
+          [
+            "T-am-fine-tuning-proliferation",
+            2.268
+          ],
+          [
+            "T-sw-supply-chain-security",
+            -2.233
+          ],
+          [
+            "T-hw-behind-the-meter-generation",
+            -1.932
+          ],
+          [
+            "T-sw-operator-software-divergence",
+            1.86
+          ],
+          [
+            "T-am-enterprise-token-budgeting",
+            1.675
+          ],
+          [
+            "T-sw-hypervisor-tax-elimination",
+            1.36
+          ],
+          [
+            "T-sw-inference-efficiency-battleground",
+            0.8
+          ],
+          [
+            "T-am-generative-media",
+            -0.098
+          ],
+          [
+            "T-hw-hyperscaler-custom-silicon",
+            0.084
+          ],
+          [
+            "T-am-embodied-ai",
+            0.081
+          ],
+          [
+            "T-hw-non-nvidia-frontier",
+            -0.077
+          ]
+        ],
+        "3yr": [
+          [
+            "T-am-open-weight-frontier",
+            6.96
+          ],
+          [
+            "T-xa-two-tier-market-structure",
+            6.8
+          ],
+          [
+            "T-xa-jevons-paradox",
+            5.92
+          ],
+          [
+            "T-hw-residual-value-discovery",
+            4.98
+          ],
+          [
+            "T-am-agentic-workload-shift",
+            4.32
+          ],
+          [
+            "T-hw-financialisation",
+            3.56
+          ],
+          [
+            "T-am-fine-tuning-proliferation",
+            3.24
+          ],
+          [
+            "T-sw-supply-chain-security",
+            -3.19
+          ],
+          [
+            "T-sw-ai-code-cost-tradeoff",
+            2.912
+          ],
+          [
+            "T-xa-eu-sovereignty-demand",
+            -2.84
+          ],
+          [
+            "T-hw-behind-the-meter-generation",
+            -2.76
+          ],
+          [
+            "T-sw-operator-software-divergence",
+            2.656
+          ],
+          [
+            "T-hw-deployment-heterogeneity-persists",
+            -2.64
+          ],
+          [
+            "T-hw-energy-wall",
+            2.6
+          ],
+          [
+            "T-am-enterprise-token-budgeting",
+            1.675
+          ],
+          [
+            "T-sw-hypervisor-tax-elimination",
+            1.36
+          ],
+          [
+            "T-sw-inference-efficiency-battleground",
+            0.8
+          ],
+          [
+            "T-am-embodied-ai",
+            0.189
+          ],
+          [
+            "T-am-generative-media",
+            -0.14
+          ],
+          [
+            "T-hw-hyperscaler-custom-silicon",
+            0.12
+          ],
+          [
+            "T-hw-non-nvidia-frontier",
+            -0.11
+          ]
+        ],
+        "5yr": [
+          [
+            "T-am-open-weight-frontier",
+            6.96
+          ],
+          [
+            "T-xa-two-tier-market-structure",
+            6.8
+          ],
+          [
+            "T-xa-jevons-paradox",
+            5.92
+          ],
+          [
+            "T-hw-residual-value-discovery",
+            4.98
+          ],
+          [
+            "T-am-agentic-workload-shift",
+            4.32
+          ],
+          [
+            "T-hw-financialisation",
+            3.56
+          ],
+          [
+            "T-am-fine-tuning-proliferation",
+            3.24
+          ],
+          [
+            "T-sw-supply-chain-security",
+            -3.19
+          ],
+          [
+            "T-sw-ai-code-cost-tradeoff",
+            2.912
+          ],
+          [
+            "T-xa-eu-sovereignty-demand",
+            -2.84
+          ],
+          [
+            "T-hw-behind-the-meter-generation",
+            -2.76
+          ],
+          [
+            "T-sw-operator-software-divergence",
+            2.656
+          ],
+          [
+            "T-hw-deployment-heterogeneity-persists",
+            -2.64
+          ],
+          [
+            "T-hw-energy-wall",
+            2.6
+          ],
+          [
+            "T-am-enterprise-token-budgeting",
+            1.675
+          ],
+          [
+            "T-sw-hypervisor-tax-elimination",
+            1.36
+          ],
+          [
+            "T-sw-inference-efficiency-battleground",
+            0.8
+          ],
+          [
+            "T-am-embodied-ai",
+            0.269
+          ],
+          [
+            "T-am-generative-media",
+            -0.14
+          ],
+          [
+            "T-hw-hyperscaler-custom-silicon",
+            0.12
+          ],
+          [
+            "T-hw-non-nvidia-frontier",
+            -0.11
+          ]
+        ]
+      }
+    },
+    "Inference-first Specialist": {
+      "scores": {
+        "now": 49.995,
+        "1yr": 57.056,
+        "3yr": 62.53,
+        "5yr": 62.743,
+        "now_norm": 0.85,
+        "1yr_norm": 0.838,
+        "3yr_norm": 0.83,
+        "5yr_norm": 0.827
+      },
+      "contributions": {
+        "now": [
+          [
+            "T-am-open-weight-frontier",
+            8.52
+          ],
+          [
+            "T-am-agentic-workload-shift",
+            8.16
+          ],
+          [
+            "T-xa-jevons-paradox",
+            6.96
+          ],
+          [
+            "T-sw-inference-efficiency-battleground",
+            6.92
+          ],
+          [
+            "T-sw-ai-code-cost-tradeoff",
+            3.64
+          ],
+          [
+            "T-xa-eu-sovereignty-demand",
+            3.4
+          ],
+          [
+            "T-hw-residual-value-discovery",
+            2.49
+          ],
+          [
+            "T-am-fine-tuning-proliferation",
+            2.28
+          ],
+          [
+            "T-hw-financialisation",
+            2.12
+          ],
+          [
+            "T-hw-energy-wall",
+            -2.08
+          ],
+          [
+            "T-sw-hypervisor-tax-elimination",
+            2.0
+          ],
+          [
+            "T-am-enterprise-token-budgeting",
+            1.925
+          ],
+          [
+            "T-am-generative-media",
+            1.462
+          ],
+          [
+            "T-xa-two-tier-market-structure",
+            1.2
+          ],
+          [
+            "T-hw-hyperscaler-custom-silicon",
+            -0.96
+          ],
+          [
+            "T-sw-operator-software-divergence",
+            0.853
+          ],
+          [
+            "T-hw-deployment-heterogeneity-persists",
+            0.68
+          ],
+          [
+            "T-hw-non-nvidia-frontier",
+            0.544
+          ],
+          [
+            "T-hw-behind-the-meter-generation",
+            -0.108
+          ],
+          [
+            "T-sw-supply-chain-security",
+            -0.083
+          ],
+          [
+            "T-am-embodied-ai",
+            0.071
+          ]
+        ],
+        "1yr": [
+          [
+            "T-am-open-weight-frontier",
+            8.52
+          ],
+          [
+            "T-am-agentic-workload-shift",
+            8.16
+          ],
+          [
+            "T-xa-jevons-paradox",
+            6.96
+          ],
+          [
+            "T-sw-inference-efficiency-battleground",
+            6.92
+          ],
+          [
+            "T-am-fine-tuning-proliferation",
+            5.32
+          ],
+          [
+            "T-sw-ai-code-cost-tradeoff",
+            3.64
+          ],
+          [
+            "T-am-generative-media",
+            3.41
+          ],
+          [
+            "T-xa-eu-sovereignty-demand",
+            3.4
+          ],
+          [
+            "T-xa-two-tier-market-structure",
+            2.8
+          ],
+          [
+            "T-hw-residual-value-discovery",
+            2.49
+          ],
+          [
+            "T-hw-hyperscaler-custom-silicon",
+            -2.24
+          ],
+          [
+            "T-hw-financialisation",
+            2.12
+          ],
+          [
+            "T-hw-energy-wall",
+            -2.08
+          ],
+          [
+            "T-sw-hypervisor-tax-elimination",
+            2.0
+          ],
+          [
+            "T-sw-operator-software-divergence",
+            1.991
+          ],
+          [
+            "T-am-enterprise-token-budgeting",
+            1.925
+          ],
+          [
+            "T-hw-non-nvidia-frontier",
+            1.27
+          ],
+          [
+            "T-hw-deployment-heterogeneity-persists",
+            0.68
+          ],
+          [
+            "T-hw-behind-the-meter-generation",
+            -0.252
+          ],
+          [
+            "T-am-embodied-ai",
+            0.214
+          ],
+          [
+            "T-sw-supply-chain-security",
+            -0.193
+          ]
+        ],
+        "3yr": [
+          [
+            "T-am-open-weight-frontier",
+            8.52
+          ],
+          [
+            "T-am-agentic-workload-shift",
+            8.16
+          ],
+          [
+            "T-am-fine-tuning-proliferation",
+            7.6
+          ],
+          [
+            "T-xa-jevons-paradox",
+            6.96
+          ],
+          [
+            "T-sw-inference-efficiency-battleground",
+            6.92
+          ],
+          [
+            "T-am-generative-media",
+            4.872
+          ],
+          [
+            "T-xa-two-tier-market-structure",
+            4.0
+          ],
+          [
+            "T-sw-ai-code-cost-tradeoff",
+            3.64
+          ],
+          [
+            "T-xa-eu-sovereignty-demand",
+            3.4
+          ],
+          [
+            "T-hw-hyperscaler-custom-silicon",
+            -3.2
+          ],
+          [
+            "T-sw-operator-software-divergence",
+            2.844
+          ],
+          [
+            "T-hw-residual-value-discovery",
+            2.49
+          ],
+          [
+            "T-hw-financialisation",
+            2.12
+          ],
+          [
+            "T-hw-energy-wall",
+            -2.08
+          ],
+          [
+            "T-sw-hypervisor-tax-elimination",
+            2.0
+          ],
+          [
+            "T-am-enterprise-token-budgeting",
+            1.925
+          ],
+          [
+            "T-hw-non-nvidia-frontier",
+            1.815
+          ],
+          [
+            "T-hw-deployment-heterogeneity-persists",
+            0.68
+          ],
+          [
+            "T-am-embodied-ai",
+            0.499
+          ],
+          [
+            "T-hw-behind-the-meter-generation",
+            -0.36
+          ],
+          [
+            "T-sw-supply-chain-security",
+            -0.275
+          ]
+        ],
+        "5yr": [
+          [
+            "T-am-open-weight-frontier",
+            8.52
+          ],
+          [
+            "T-am-agentic-workload-shift",
+            8.16
+          ],
+          [
+            "T-am-fine-tuning-proliferation",
+            7.6
+          ],
+          [
+            "T-xa-jevons-paradox",
+            6.96
+          ],
+          [
+            "T-sw-inference-efficiency-battleground",
+            6.92
+          ],
+          [
+            "T-am-generative-media",
+            4.872
+          ],
+          [
+            "T-xa-two-tier-market-structure",
+            4.0
+          ],
+          [
+            "T-sw-ai-code-cost-tradeoff",
+            3.64
+          ],
+          [
+            "T-xa-eu-sovereignty-demand",
+            3.4
+          ],
+          [
+            "T-hw-hyperscaler-custom-silicon",
+            -3.2
+          ],
+          [
+            "T-sw-operator-software-divergence",
+            2.844
+          ],
+          [
+            "T-hw-residual-value-discovery",
+            2.49
+          ],
+          [
+            "T-hw-financialisation",
+            2.12
+          ],
+          [
+            "T-hw-energy-wall",
+            -2.08
+          ],
+          [
+            "T-sw-hypervisor-tax-elimination",
+            2.0
+          ],
+          [
+            "T-am-enterprise-token-budgeting",
+            1.925
+          ],
+          [
+            "T-hw-non-nvidia-frontier",
+            1.815
+          ],
+          [
+            "T-am-embodied-ai",
+            0.712
+          ],
+          [
+            "T-hw-deployment-heterogeneity-persists",
+            0.68
+          ],
+          [
+            "T-hw-behind-the-meter-generation",
+            -0.36
+          ],
+          [
+            "T-sw-supply-chain-security",
+            -0.275
+          ]
+        ]
+      }
+    },
+    "Sovereign / Regulated Cloud": {
+      "scores": {
+        "now": 58.852,
+        "1yr": 68.051,
+        "3yr": 75.354,
+        "5yr": 75.839,
+        "now_norm": 1.0,
+        "1yr_norm": 1.0,
+        "3yr_norm": 1.0,
+        "5yr_norm": 1.0
+      },
+      "contributions": {
+        "now": [
+          [
+            "T-hw-energy-wall",
+            9.2
+          ],
+          [
+            "T-xa-eu-sovereignty-demand",
+            8.96
+          ],
+          [
+            "T-am-open-weight-frontier",
+            8.92
+          ],
+          [
+            "T-xa-jevons-paradox",
+            6.28
+          ],
+          [
+            "T-sw-hypervisor-tax-elimination",
+            6.0
+          ],
+          [
+            "T-hw-deployment-heterogeneity-persists",
+            5.2
+          ],
+          [
+            "T-am-agentic-workload-shift",
+            4.72
+          ],
+          [
+            "T-sw-ai-code-cost-tradeoff",
+            3.836
+          ],
+          [
+            "T-am-fine-tuning-proliferation",
+            2.28
+          ],
+          [
+            "T-hw-financialisation",
+            -2.0
+          ],
+          [
+            "T-sw-supply-chain-security",
+            1.46
+          ],
+          [
+            "T-hw-behind-the-meter-generation",
+            1.44
+          ],
+          [
+            "T-hw-hyperscaler-custom-silicon",
+            -0.84
+          ],
+          [
+            "T-xa-two-tier-market-structure",
+            0.804
+          ],
+          [
+            "T-sw-inference-efficiency-battleground",
+            0.8
+          ],
+          [
+            "T-hw-non-nvidia-frontier",
+            0.792
+          ],
+          [
+            "T-am-generative-media",
+            0.647
+          ],
+          [
+            "T-am-enterprise-token-budgeting",
+            0.327
+          ],
+          [
+            "T-hw-residual-value-discovery",
+            -0.21
+          ],
+          [
+            "T-am-embodied-ai",
+            0.162
+          ],
+          [
+            "T-sw-operator-software-divergence",
+            0.074
+          ]
+        ],
+        "1yr": [
+          [
+            "T-hw-energy-wall",
+            9.2
+          ],
+          [
+            "T-xa-eu-sovereignty-demand",
+            8.96
+          ],
+          [
+            "T-am-open-weight-frontier",
+            8.92
+          ],
+          [
+            "T-xa-jevons-paradox",
+            6.28
+          ],
+          [
+            "T-sw-hypervisor-tax-elimination",
+            6.0
+          ],
+          [
+            "T-am-fine-tuning-proliferation",
+            5.32
+          ],
+          [
+            "T-hw-deployment-heterogeneity-persists",
+            5.2
+          ],
+          [
+            "T-am-agentic-workload-shift",
+            4.72
+          ],
+          [
+            "T-sw-ai-code-cost-tradeoff",
+            3.836
+          ],
+          [
+            "T-sw-supply-chain-security",
+            3.407
+          ],
+          [
+            "T-hw-behind-the-meter-generation",
+            3.36
+          ],
+          [
+            "T-hw-financialisation",
+            -2.0
+          ],
+          [
+            "T-hw-hyperscaler-custom-silicon",
+            -1.96
+          ],
+          [
+            "T-xa-two-tier-market-structure",
+            1.876
+          ],
+          [
+            "T-hw-non-nvidia-frontier",
+            1.848
+          ],
+          [
+            "T-am-generative-media",
+            1.509
+          ],
+          [
+            "T-sw-inference-efficiency-battleground",
+            0.8
+          ],
+          [
+            "T-am-embodied-ai",
+            0.485
+          ],
+          [
+            "T-am-enterprise-token-budgeting",
+            0.327
+          ],
+          [
+            "T-hw-residual-value-discovery",
+            -0.21
+          ],
+          [
+            "T-sw-operator-software-divergence",
+            0.172
+          ]
+        ],
+        "3yr": [
+          [
+            "T-hw-energy-wall",
+            9.2
+          ],
+          [
+            "T-xa-eu-sovereignty-demand",
+            8.96
+          ],
+          [
+            "T-am-open-weight-frontier",
+            8.92
+          ],
+          [
+            "T-am-fine-tuning-proliferation",
+            7.6
+          ],
+          [
+            "T-xa-jevons-paradox",
+            6.28
+          ],
+          [
+            "T-sw-hypervisor-tax-elimination",
+            6.0
+          ],
+          [
+            "T-hw-deployment-heterogeneity-persists",
+            5.2
+          ],
+          [
+            "T-sw-supply-chain-security",
+            4.868
+          ],
+          [
+            "T-hw-behind-the-meter-generation",
+            4.8
+          ],
+          [
+            "T-am-agentic-workload-shift",
+            4.72
+          ],
+          [
+            "T-sw-ai-code-cost-tradeoff",
+            3.836
+          ],
+          [
+            "T-hw-hyperscaler-custom-silicon",
+            -2.8
+          ],
+          [
+            "T-xa-two-tier-market-structure",
+            2.68
+          ],
+          [
+            "T-hw-non-nvidia-frontier",
+            2.64
+          ],
+          [
+            "T-am-generative-media",
+            2.156
+          ],
+          [
+            "T-hw-financialisation",
+            -2.0
+          ],
+          [
+            "T-am-embodied-ai",
+            1.132
+          ],
+          [
+            "T-sw-inference-efficiency-battleground",
+            0.8
+          ],
+          [
+            "T-am-enterprise-token-budgeting",
+            0.327
+          ],
+          [
+            "T-sw-operator-software-divergence",
+            0.245
+          ],
+          [
+            "T-hw-residual-value-discovery",
+            -0.21
+          ]
+        ],
+        "5yr": [
+          [
+            "T-hw-energy-wall",
+            9.2
+          ],
+          [
+            "T-xa-eu-sovereignty-demand",
+            8.96
+          ],
+          [
+            "T-am-open-weight-frontier",
+            8.92
+          ],
+          [
+            "T-am-fine-tuning-proliferation",
+            7.6
+          ],
+          [
+            "T-xa-jevons-paradox",
+            6.28
+          ],
+          [
+            "T-sw-hypervisor-tax-elimination",
+            6.0
+          ],
+          [
+            "T-hw-deployment-heterogeneity-persists",
+            5.2
+          ],
+          [
+            "T-sw-supply-chain-security",
+            4.868
+          ],
+          [
+            "T-hw-behind-the-meter-generation",
+            4.8
+          ],
+          [
+            "T-am-agentic-workload-shift",
+            4.72
+          ],
+          [
+            "T-sw-ai-code-cost-tradeoff",
+            3.836
+          ],
+          [
+            "T-hw-hyperscaler-custom-silicon",
+            -2.8
+          ],
+          [
+            "T-xa-two-tier-market-structure",
+            2.68
+          ],
+          [
+            "T-hw-non-nvidia-frontier",
+            2.64
+          ],
+          [
+            "T-am-generative-media",
+            2.156
+          ],
+          [
+            "T-hw-financialisation",
+            -2.0
+          ],
+          [
+            "T-am-embodied-ai",
+            1.617
+          ],
+          [
+            "T-sw-inference-efficiency-battleground",
+            0.8
+          ],
+          [
+            "T-am-enterprise-token-budgeting",
+            0.327
+          ],
+          [
+            "T-sw-operator-software-divergence",
+            0.245
+          ],
+          [
+            "T-hw-residual-value-discovery",
+            -0.21
+          ]
+        ]
+      }
+    }
+  },
+  "icp_conditioned": {
+    "Hyperscaler": {
+      "Regulated Enterprise": {
+        "now": 38.66,
+        "1yr": 43.934,
+        "3yr": 48.024,
+        "5yr": 48.186,
+        "now_norm": 0.857,
+        "1yr_norm": 0.855,
+        "3yr_norm": 0.856,
+        "5yr_norm": 0.857
+      },
+      "Frontier AI Lab": {
+        "now": 37.346,
+        "1yr": 47.078,
+        "3yr": 54.782,
+        "5yr": 55.267,
+        "now_norm": 1.0,
+        "1yr_norm": 1.0,
+        "3yr_norm": 1.0,
+        "5yr_norm": 1.0
+      },
+      "AI-Native Startup": {
+        "now": 21.881,
+        "1yr": 25.766,
+        "3yr": 28.922,
+        "5yr": 29.213,
+        "now_norm": 0.507,
+        "1yr_norm": 0.52,
+        "3yr_norm": 0.531,
+        "5yr_norm": 0.535
+      },
+      "Knowledge-Intensive Firm": {
+        "now": 8.744,
+        "1yr": 9.894,
+        "3yr": 10.784,
+        "5yr": 10.816,
+        "now_norm": 0.166,
+        "1yr_norm": 0.166,
+        "3yr_norm": 0.167,
+        "5yr_norm": 0.167
+      },
+      "Consumer / Media": {
+        "now": 6.04,
+        "1yr": 7.001,
+        "3yr": 7.749,
+        "5yr": 7.781,
+        "now_norm": 0.178,
+        "1yr_norm": 0.184,
+        "3yr_norm": 0.188,
+        "5yr_norm": 0.189
+      },
+      "Agentic App Developer": {
+        "now": 21.817,
+        "1yr": 24.998,
+        "3yr": 27.464,
+        "5yr": 27.561,
+        "now_norm": 0.515,
+        "1yr_norm": 0.528,
+        "3yr_norm": 0.538,
+        "5yr_norm": 0.54
+      }
+    },
+    "Neocloud": {
+      "Regulated Enterprise": {
+        "now": 8.656,
+        "1yr": 9.041,
+        "3yr": 9.371,
+        "5yr": 9.42,
+        "now_norm": 0.192,
+        "1yr_norm": 0.176,
+        "3yr_norm": 0.167,
+        "5yr_norm": 0.168
+      },
+      "Frontier AI Lab": {
+        "now": 15.931,
+        "1yr": 13.895,
+        "3yr": 12.573,
+        "5yr": 12.819,
+        "now_norm": 0.427,
+        "1yr_norm": 0.295,
+        "3yr_norm": 0.23,
+        "5yr_norm": 0.232
+      },
+      "AI-Native Startup": {
+        "now": 7.245,
+        "1yr": 7.296,
+        "3yr": 7.456,
+        "5yr": 7.604,
+        "now_norm": 0.168,
+        "1yr_norm": 0.147,
+        "3yr_norm": 0.137,
+        "5yr_norm": 0.139
+      },
+      "Knowledge-Intensive Firm": {
+        "now": 14.315,
+        "1yr": 14.721,
+        "3yr": 15.066,
+        "5yr": 15.115,
+        "now_norm": 0.271,
+        "1yr_norm": 0.247,
+        "3yr_norm": 0.233,
+        "5yr_norm": 0.233
+      },
+      "Consumer / Media": {
+        "now": 3.037,
+        "1yr": 3.119,
+        "3yr": 3.221,
+        "5yr": 3.27,
+        "now_norm": 0.089,
+        "1yr_norm": 0.082,
+        "3yr_norm": 0.078,
+        "5yr_norm": 0.079
+      },
+      "Agentic App Developer": {
+        "now": 9.794,
+        "1yr": 10.239,
+        "3yr": 10.613,
+        "5yr": 10.663,
+        "now_norm": 0.231,
+        "1yr_norm": 0.216,
+        "3yr_norm": 0.208,
+        "5yr_norm": 0.209
+      }
+    },
+    "Orchestrator": {
+      "Regulated Enterprise": {
+        "now": 23.23,
+        "1yr": 25.288,
+        "3yr": 26.887,
+        "5yr": 26.954,
+        "now_norm": 0.515,
+        "1yr_norm": 0.492,
+        "3yr_norm": 0.479,
+        "5yr_norm": 0.48
+      },
+      "Frontier AI Lab": {
+        "now": 22.611,
+        "1yr": 24.778,
+        "3yr": 26.572,
+        "5yr": 26.774,
+        "now_norm": 0.605,
+        "1yr_norm": 0.526,
+        "3yr_norm": 0.485,
+        "5yr_norm": 0.484
+      },
+      "AI-Native Startup": {
+        "now": 41.39,
+        "1yr": 46.459,
+        "3yr": 50.54,
+        "5yr": 50.876,
+        "now_norm": 0.959,
+        "1yr_norm": 0.937,
+        "3yr_norm": 0.927,
+        "5yr_norm": 0.931
+      },
+      "Knowledge-Intensive Firm": {
+        "now": 46.368,
+        "1yr": 52.191,
+        "3yr": 56.652,
+        "5yr": 56.764,
+        "now_norm": 0.879,
+        "1yr_norm": 0.877,
+        "3yr_norm": 0.876,
+        "5yr_norm": 0.876
+      },
+      "Consumer / Media": {
+        "now": 6.332,
+        "1yr": 6.908,
+        "3yr": 7.359,
+        "5yr": 7.381,
+        "now_norm": 0.186,
+        "1yr_norm": 0.181,
+        "3yr_norm": 0.179,
+        "5yr_norm": 0.179
+      },
+      "Agentic App Developer": {
+        "now": 40.287,
+        "1yr": 44.789,
+        "3yr": 48.259,
+        "5yr": 48.371,
+        "now_norm": 0.95,
+        "1yr_norm": 0.947,
+        "3yr_norm": 0.946,
+        "5yr_norm": 0.947
+      }
+    },
+    "Aggregator": {
+      "Regulated Enterprise": {
+        "now": 3.641,
+        "1yr": 3.553,
+        "3yr": 3.49,
+        "5yr": 3.493,
+        "now_norm": 0.081,
+        "1yr_norm": 0.069,
+        "3yr_norm": 0.062,
+        "5yr_norm": 0.062
+      },
+      "Frontier AI Lab": {
+        "now": 5.086,
+        "1yr": 5.431,
+        "3yr": 5.699,
+        "5yr": 5.708,
+        "now_norm": 0.136,
+        "1yr_norm": 0.115,
+        "3yr_norm": 0.104,
+        "5yr_norm": 0.103
+      },
+      "AI-Native Startup": {
+        "now": 27.295,
+        "1yr": 31.356,
+        "3yr": 34.443,
+        "5yr": 34.491,
+        "now_norm": 0.633,
+        "1yr_norm": 0.632,
+        "3yr_norm": 0.632,
+        "5yr_norm": 0.631
+      },
+      "Knowledge-Intensive Firm": {
+        "now": 13.827,
+        "1yr": 15.313,
+        "3yr": 16.436,
+        "5yr": 16.445,
+        "now_norm": 0.262,
+        "1yr_norm": 0.257,
+        "3yr_norm": 0.254,
+        "5yr_norm": 0.254
+      },
+      "Consumer / Media": {
+        "now": 21.033,
+        "1yr": 23.041,
+        "3yr": 24.561,
+        "5yr": 24.577,
+        "now_norm": 0.618,
+        "1yr_norm": 0.605,
+        "3yr_norm": 0.596,
+        "5yr_norm": 0.596
+      },
+      "Agentic App Developer": {
+        "now": 13.784,
+        "1yr": 15.263,
+        "3yr": 16.379,
+        "5yr": 16.389,
+        "now_norm": 0.325,
+        "1yr_norm": 0.323,
+        "3yr_norm": 0.321,
+        "5yr_norm": 0.321
+      }
+    },
+    "Inference-first Specialist": {
+      "Regulated Enterprise": {
+        "now": 23.506,
+        "1yr": 25.344,
+        "3yr": 26.744,
+        "5yr": 26.77,
+        "now_norm": 0.521,
+        "1yr_norm": 0.494,
+        "3yr_norm": 0.477,
+        "5yr_norm": 0.476
+      },
+      "Frontier AI Lab": {
+        "now": 6.283,
+        "1yr": 7.115,
+        "3yr": 7.761,
+        "5yr": 7.786,
+        "now_norm": 0.168,
+        "1yr_norm": 0.151,
+        "3yr_norm": 0.142,
+        "5yr_norm": 0.141
+      },
+      "AI-Native Startup": {
+        "now": 43.149,
+        "1yr": 49.584,
+        "3yr": 54.516,
+        "5yr": 54.645,
+        "now_norm": 1.0,
+        "1yr_norm": 1.0,
+        "3yr_norm": 1.0,
+        "5yr_norm": 1.0
+      },
+      "Knowledge-Intensive Firm": {
+        "now": 45.269,
+        "1yr": 50.866,
+        "3yr": 55.099,
+        "5yr": 55.142,
+        "now_norm": 0.858,
+        "1yr_norm": 0.854,
+        "3yr_norm": 0.852,
+        "5yr_norm": 0.851
+      },
+      "Consumer / Media": {
+        "now": 34.026,
+        "1yr": 38.092,
+        "3yr": 41.177,
+        "5yr": 41.22,
+        "now_norm": 1.0,
+        "1yr_norm": 1.0,
+        "3yr_norm": 1.0,
+        "5yr_norm": 1.0
+      },
+      "Agentic App Developer": {
+        "now": 42.387,
+        "1yr": 47.301,
+        "3yr": 51.022,
+        "5yr": 51.065,
+        "now_norm": 1.0,
+        "1yr_norm": 1.0,
+        "3yr_norm": 1.0,
+        "5yr_norm": 1.0
+      }
+    },
+    "Sovereign / Regulated Cloud": {
+      "Regulated Enterprise": {
+        "now": 45.128,
+        "1yr": 51.355,
+        "3yr": 56.105,
+        "5yr": 56.202,
+        "now_norm": 1.0,
+        "1yr_norm": 1.0,
+        "3yr_norm": 1.0,
+        "5yr_norm": 1.0
+      },
+      "Frontier AI Lab": {
+        "now": 9.311,
+        "1yr": 10.475,
+        "3yr": 11.396,
+        "5yr": 11.454,
+        "now_norm": 0.249,
+        "1yr_norm": 0.223,
+        "3yr_norm": 0.208,
+        "5yr_norm": 0.207
+      },
+      "AI-Native Startup": {
+        "now": 7.148,
+        "1yr": 8.11,
+        "3yr": 8.88,
+        "5yr": 8.938,
+        "now_norm": 0.166,
+        "1yr_norm": 0.164,
+        "3yr_norm": 0.163,
+        "5yr_norm": 0.164
+      },
+      "Knowledge-Intensive Firm": {
+        "now": 52.774,
+        "1yr": 59.534,
+        "3yr": 64.684,
+        "5yr": 64.781,
+        "now_norm": 1.0,
+        "1yr_norm": 1.0,
+        "3yr_norm": 1.0,
+        "5yr_norm": 1.0
+      },
+      "Consumer / Media": {
+        "now": 5.113,
+        "1yr": 5.712,
+        "3yr": 6.178,
+        "5yr": 6.197,
+        "now_norm": 0.15,
+        "1yr_norm": 0.15,
+        "3yr_norm": 0.15,
+        "5yr_norm": 0.15
+      },
+      "Agentic App Developer": {
+        "now": 23.607,
+        "1yr": 26.419,
+        "3yr": 28.577,
+        "5yr": 28.635,
+        "now_norm": 0.557,
+        "1yr_norm": 0.559,
+        "3yr_norm": 0.56,
+        "5yr_norm": 0.561
+      }
+    }
+  },
+  "trend_meta": [
+    {
+      "id": "T-am-agentic-workload-shift",
+      "axis": "ai-models",
+      "timeline": "<1yr",
+      "probability": "H",
+      "confidence": "H",
+      "contested": false,
+      "has_archetype_effect": true
+    },
+    {
+      "id": "T-am-embodied-ai",
+      "axis": "ai-models",
+      "timeline": "3-5yr",
+      "probability": "M",
+      "confidence": "M",
+      "contested": false,
+      "has_archetype_effect": true
+    },
+    {
+      "id": "T-am-enterprise-token-budgeting",
+      "axis": "ai-models",
+      "timeline": "<1yr",
+      "probability": "M",
+      "confidence": "M",
+      "contested": false,
+      "has_archetype_effect": true
+    },
+    {
+      "id": "T-am-fine-tuning-proliferation",
+      "axis": "ai-models",
+      "timeline": "1-3yr",
+      "probability": "H",
+      "confidence": "H",
+      "contested": false,
+      "has_archetype_effect": true
+    },
+    {
+      "id": "T-am-generative-media",
+      "axis": "ai-models",
+      "timeline": "1-3yr",
+      "probability": "H",
+      "confidence": "M",
+      "contested": false,
+      "has_archetype_effect": true
+    },
+    {
+      "id": "T-am-open-weight-frontier",
+      "axis": "ai-models",
+      "timeline": "<1yr",
+      "probability": "H",
+      "confidence": "H",
+      "contested": false,
+      "has_archetype_effect": true
+    },
+    {
+      "id": "T-hw-behind-the-meter-generation",
+      "axis": "hardware",
+      "timeline": "1-3yr",
+      "probability": "H",
+      "confidence": "H",
+      "contested": false,
+      "has_archetype_effect": true
+    },
+    {
+      "id": "T-hw-deployment-heterogeneity-persists",
+      "axis": "hardware",
+      "timeline": "<1yr",
+      "probability": "H",
+      "confidence": "H",
+      "contested": false,
+      "has_archetype_effect": true
+    },
+    {
+      "id": "T-hw-energy-wall",
+      "axis": "hardware",
+      "timeline": "<1yr",
+      "probability": "H",
+      "confidence": "H",
+      "contested": false,
+      "has_archetype_effect": true
+    },
+    {
+      "id": "T-hw-financialisation",
+      "axis": "hardware",
+      "timeline": "<1yr",
+      "probability": "H",
+      "confidence": "H",
+      "contested": false,
+      "has_archetype_effect": true
+    },
+    {
+      "id": "T-hw-hyperscaler-custom-silicon",
+      "axis": "hardware",
+      "timeline": "1-3yr",
+      "probability": "H",
+      "confidence": "H",
+      "contested": false,
+      "has_archetype_effect": true
+    },
+    {
+      "id": "T-hw-non-nvidia-frontier",
+      "axis": "hardware",
+      "timeline": "1-3yr",
+      "probability": "M",
+      "confidence": "H",
+      "contested": false,
+      "has_archetype_effect": true
+    },
+    {
+      "id": "T-hw-residual-value-discovery",
+      "axis": "hardware",
+      "timeline": "<1yr",
+      "probability": "H",
+      "confidence": "H",
+      "contested": true,
+      "has_archetype_effect": true
+    },
+    {
+      "id": "T-sw-ai-code-cost-tradeoff",
+      "axis": "software",
+      "timeline": "<1yr",
+      "probability": "H",
+      "confidence": "M",
+      "contested": false,
+      "has_archetype_effect": true
+    },
+    {
+      "id": "T-sw-hypervisor-tax-elimination",
+      "axis": "software",
+      "timeline": "<1yr",
+      "probability": "H",
+      "confidence": "H",
+      "contested": false,
+      "has_archetype_effect": true
+    },
+    {
+      "id": "T-sw-inference-efficiency-battleground",
+      "axis": "software",
+      "timeline": "<1yr",
+      "probability": "H",
+      "confidence": "H",
+      "contested": false,
+      "has_archetype_effect": true
+    },
+    {
+      "id": "T-sw-operator-software-divergence",
+      "axis": "software",
+      "timeline": "1-3yr",
+      "probability": "M",
+      "confidence": "M",
+      "contested": true,
+      "has_archetype_effect": true
+    },
+    {
+      "id": "T-sw-supply-chain-security",
+      "axis": "software",
+      "timeline": "1-3yr",
+      "probability": "M",
+      "confidence": "H",
+      "contested": false,
+      "has_archetype_effect": true
+    },
+    {
+      "id": "T-xa-eu-sovereignty-demand",
+      "axis": "cross-axis",
+      "timeline": "<1yr",
+      "probability": "H",
+      "confidence": "H",
+      "contested": false,
+      "has_archetype_effect": true
+    },
+    {
+      "id": "T-xa-jevons-paradox",
+      "axis": "cross-axis",
+      "timeline": "<1yr",
+      "probability": "H",
+      "confidence": "H",
+      "contested": false,
+      "has_archetype_effect": true
+    },
+    {
+      "id": "T-xa-two-tier-market-structure",
+      "axis": "cross-axis",
+      "timeline": "1-3yr",
+      "probability": "H",
+      "confidence": "H",
+      "contested": false,
+      "has_archetype_effect": true
+    }
+  ]
+}

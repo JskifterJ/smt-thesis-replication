@@ -19,12 +19,14 @@ Legend for coverage: **P** = primary (must own/control), **S** = secondary (touc
 | Orchestrator | — | — | — | — | S | P | P | S | S | — |
 | Aggregator | — | — | — | — | — | S | P | — | S | — |
 | Inference-first Specialist | — | — | — | — | S | S | S | P | S | — |
-| Sovereign / Regulated Cloud | P | S | — | P | P | P | P | S | — | — |
+| Sovereign / Regulated Cloud | P | — | — | P | P | P | S | S | — | — |
 
 **Rationale for upstream-layer assignments:**
 - **L-2 Energy:** Hyperscalers increasingly acquire generation directly (Google Intersect Power \$4.75B, Meta / MSFT direct energy deals, AWS Talen nuclear PPA) — rated S rather than P since it is not yet universal. Sovereign clouds anchor on national grid programmes (French EDF nuclear, Nordic hydro, UAE Stargate) — rated P as this is a definitional feature of the archetype.
-- **L-1a Silicon design (fabless):** Hyperscalers all run custom-silicon programmes (Google TPU, AWS Trainium, Microsoft Maia, Meta MTIA) — rated P. Sovereign programmes (Huawei Ascend in China, various European Arm-based sovereign chip initiatives) — rated S.
+- **L-1a Silicon design (fabless):** Hyperscalers all run custom-silicon programmes (Google TPU, AWS Trainium, Microsoft Maia, Meta MTIA) — rated P. **Sovereign is rated — (2026-08-08).** It was previously S on the strength of national chip initiatives, but a sovereign *cloud operator* does not design silicon; state-level chip programmes are a different actor in the same jurisdiction. Rating the operator for its government's chip policy conflated the two, and it was doing real work in the scores.
 - **L-1b Silicon fabrication (foundry):** No archetype covers L-1b directly. Foundries (TSMC, Samsung, Intel Foundry, SMIC) are their own industry; all archetypes buy from them. Uncovered residual weight (0.15) captures the substitution and geopolitical pressure trends still exert.
+
+**L4 note (2026-08-08).** Sovereign was rated P at L4 and is now S, matching Neocloud. L4 bundles distributed frameworks with aggregation: an operator running tenant training exposes the former, but a sovereign cloud does not run a marketplace. P implied a marketplace position it does not hold.
 
 Every archetype is scored against every trend regardless of whether the trend hits a layer the archetype covers — this is deliberate. Trends that hit uncovered layers change the *cost of entry* to that layer or the *value of not covering* it, both of which alter defensibility.
 

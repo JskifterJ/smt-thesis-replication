@@ -25,9 +25,11 @@ primary_sources:
   - internal: FIRM-INT-2026-06-02-margulies
   - bibkey: solanki_ai_2026
   - bibkey: golden_gpu_2026
+  - bibkey: coreweave2025nvidiaorderform   # take-or-pay floor through April 2032
 contested_by:
   - bibkey: harrison2026computeetfs   # compute-futures ETFs suggest forward-curve pricing may arrive faster than default-driven discovery
-last_updated: 2026-07-03
+  - bibkey: semianalysis2026nvidiabackstop  # backstop-floor thesis: NVIDIA take-or-pay establishes a vendor pricing floor, so discovery may occur against that floor rather than via default. Probability HELD at H on human review 2026-07-28: a floor changes the mechanism of discovery, not whether it occurs, and is contingent on NVIDIA continuing to absorb it. Downgrade requires realised clearing-price evidence.
+last_updated: 2026-07-28
 next_review: 2026-08-15
 tags: [residual-value, secondary-market, insurance, futures, forward-curve]
 ---

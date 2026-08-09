@@ -23,8 +23,12 @@ import copy
 from pathlib import Path
 import sys
 
-REPO_ROOT = Path(__file__).resolve().parent.parent.parent
-sys.path.insert(0, str(REPO_ROOT / "05_framework" / "tools"))
+# Resolve through score.py so this runs in the thesis repo and in the
+# standalone replication package alike.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import score as _score
+FRAMEWORK = _score.find_framework_root()
+OUT = _score.find_output_dir()
 from score import (
     parse_trend_file,
     parse_coverage_matrix,
@@ -50,7 +54,6 @@ SCENARIOS = {
         "trend_probability_overrides": {
             "T-sw-operator-software-divergence": "H",
             "T-am-open-weight-frontier": "H",
-            "T-am-glm-52-self-hosted": "H",
             "T-hw-non-nvidia-frontier": "H",
         },
     },
@@ -63,21 +66,26 @@ SCENARIOS = {
             "T-sw-operator-software-divergence": "L",
         },
     },
+    # C and D are bidirectional. An earlier pair raised trends that were
+    # already at H, which produced zero effective overrides and reproduced the
+    # baseline exactly. A coordinated shock has to be able to push trends down
+    # as well as up, or it cannot test anything the sensitivity pass does not.
     "C_financing_shock": {
-        "description": "Financing shock — circular loops crack, one major neocloud default, residual value discovery fast.",
+        "description": "Financing shock - capital withdraws from the sector. Residual values discover downward, the two-tier split hardens, and the build-out trends premised on continued cheap capital stall.",
         "trend_probability_overrides": {
-            "T-hw-financialisation": "H",
-            "T-hw-residual-value-discovery": "H",
-            "T-xa-two-tier-market-structure": "H",
+            "T-hw-non-nvidia-frontier": "H",          # M -> H, distress accelerates substitution
+            "T-hw-behind-the-meter-generation": "M",  # H -> M, build-out stalls
+            "T-sw-hypervisor-tax-elimination": "M",   # H -> M, efficiency projects deferred
+            "T-am-fine-tuning-proliferation": "M",    # H -> M, discretionary spend cut
         },
     },
     "D_efficiency_rebound": {
-        "description": "Efficiency drives rebound — Jevons dominates; agentic + fine-tuning explode; inference volume ×3.",
+        "description": "Efficiency rebound - Jevons dominates and demand absorbs every efficiency gain. Cost pressure eases, so the constraint and distress trends recede.",
         "trend_probability_overrides": {
-            "T-xa-jevons-paradox": "H",
-            "T-am-agentic-workload-shift": "H",
-            "T-am-inference-exceeds-training": "H",
-            "T-am-fine-tuning-proliferation": "H",
+            "T-am-embodied-ai": "H",                  # M -> H, new demand class lands early
+            "T-am-enterprise-token-budgeting": "H",   # M -> H, budgeting becomes a discipline
+            "T-hw-financialisation": "M",             # H -> M, growth services the debt
+            "T-hw-residual-value-discovery": "M",     # H -> M, demand supports resale prices
         },
     },
 }
@@ -163,14 +171,26 @@ def scenario_analysis(trends, coverage, icp_fit):
     result = {}
     for name, spec in SCENARIOS.items():
         modified = deep_copy_trends(trends)
-        applied = []
+        applied, restated, absent = [], [], []
         for tid, new_prob in spec["trend_probability_overrides"].items():
             tgt = next((t for t in modified if t["id"] == tid), None)
             if not tgt:
+                # Target is not in the inventory (e.g. retired to trends/_retired/).
+                # Previously skipped silently, which let a vacuous scenario read
+                # as a passed stress test.
+                absent.append(tid)
                 continue
             old_prob = tgt["probability"]
             tgt["probability"] = new_prob
-            applied.append({"trend": tid, "from": old_prob, "to": new_prob})
+            if old_prob == new_prob:
+                restated.append(tid)          # no-op: already at the target value
+            else:
+                applied.append({"trend": tid, "from": old_prob, "to": new_prob})
+
+        if not applied:
+            print("  WARNING: %s has NO effective overrides "
+                  "(%d already at target, %d absent) — it reproduces the baseline "
+                  "and is not evidence of robustness." % (name, len(restated), len(absent)))
 
         new_scores = score_with_variation(modified, coverage, icp_fit)
         new_icp = score_icp_conditioned(modified, coverage, icp_fit)
@@ -214,6 +234,9 @@ def scenario_analysis(trends, coverage, icp_fit):
         result[name] = {
             "description": spec["description"],
             "trend_overrides_applied": applied,
+            "trend_overrides_restated": restated,
+            "trend_overrides_absent": absent,
+            "effective_override_count": len(applied),
             "unconditioned_per_archetype": per_archetype,
             "icp_conditioned_3yr_per_archetype": per_icp_at_3yr,
             "winner_flips_at_3yr": winner_flips,
@@ -265,7 +288,20 @@ def write_markdown(top_sens, scenarios, trends, out_path):
         lines.append("")
         lines.append(f"**Description:** {s['description']}")
         lines.append("")
-        lines.append(f"**Trend probability overrides:**")
+        eff = s.get("effective_override_count", len(s["trend_overrides_applied"]))
+        if eff == 0:
+            lines.append("> **This scenario has no effective overrides.** Every target was "
+                         "already at the requested probability, or is no longer in the "
+                         "inventory. It reproduces the baseline exactly and is therefore "
+                         "**not evidence of robustness**.")
+            lines.append("")
+        if s.get("trend_overrides_restated"):
+            lines.append(f"*Already at target (no-op):* {', '.join('`%s`' % t for t in s['trend_overrides_restated'])}")
+            lines.append("")
+        if s.get("trend_overrides_absent"):
+            lines.append(f"*Not in inventory (ignored):* {', '.join('`%s`' % t for t in s['trend_overrides_absent'])}")
+            lines.append("")
+        lines.append(f"**Trend probability overrides:** {eff} effective")
         for a in s["trend_overrides_applied"]:
             lines.append(f"  - `{a['trend']}`: {a['from']} → {a['to']}")
         lines.append("")
@@ -317,10 +353,10 @@ def write_json(top_sens, scenarios, trends, out_path):
 
 
 def main():
-    trend_files = sorted(glob.glob(str(REPO_ROOT / "05_framework" / "trends" / "*.md")))
+    trend_files = sorted(glob.glob(str(FRAMEWORK / "trends" / "*.md")))
     trends = [t for t in (parse_trend_file(p) for p in trend_files) if t]
-    coverage = parse_coverage_matrix(REPO_ROOT / "05_framework" / "A2_archetypes.md")
-    icp_fit = parse_icp_fit_matrix(REPO_ROOT / "05_framework" / "A3_icps.md")
+    coverage = parse_coverage_matrix(FRAMEWORK / "A2_archetypes.md")
+    icp_fit = parse_icp_fit_matrix(FRAMEWORK / "A3_icps.md")
 
     print(f"Running sensitivity on {len(trends)} trends × 6 archetypes × 3 horizons...")
     top_sens = sensitivity_top_trends(trends, coverage, icp_fit)
@@ -328,13 +364,13 @@ def main():
     print(f"Running {len(SCENARIOS)} named scenarios...")
     scenarios = scenario_analysis(trends, coverage, icp_fit)
 
-    out_md = REPO_ROOT / "05_framework" / "_sensitivity_results.md"
-    out_json = REPO_ROOT / "05_framework" / "_sensitivity_results.json"
+    out_md = OUT / "_sensitivity_results.md"
+    out_json = OUT / "_sensitivity_results.json"
     write_markdown(top_sens, scenarios, trends, out_md)
     write_json(top_sens, scenarios, trends, out_json)
 
-    print(f"Wrote: {out_md.relative_to(REPO_ROOT)}")
-    print(f"Wrote: {out_json.relative_to(REPO_ROOT)}")
+    print(f"Wrote: {out_md.name}")
+    print(f"Wrote: {out_json.name}")
     print()
     print("Flex span per archetype (@ 3yr) — smaller = more robust:")
     spans = sorted(

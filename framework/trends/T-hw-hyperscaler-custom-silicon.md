@@ -12,7 +12,7 @@ archetype_effect:
   Orchestrator: -
   Aggregator: 0
   Inference-first Specialist: -
-  Sovereign / Regulated Cloud: 0
+  Sovereign / Regulated Cloud: -
 icp_relevance:
   Regulated Enterprise: L
   Frontier AI Lab: H
@@ -51,7 +51,7 @@ Google (TPU v7p), AWS (Trainium 2, Inferentia 3), Microsoft (Maia), Meta (MTIA),
 - Orchestrator ↓ — cross-silicon complexity increases (must support TPU + Trainium + NVIDIA at minimum)
 - Aggregator 0 — hyperscaler custom silicon doesn't reach aggregator supply
 - Inference-first ↓ — TPU / Trainium-hosted inference eats into third-party inference-platform market
-- Sovereign 0 — sovereign clouds rely on merchant silicon; hyperscaler programmes don't reduce their supply constraint
+- Sovereign − — sovereign clouds buy merchant silicon exactly as neoclouds do, so hyperscaler custom programmes erode their relative cost position too. Rated − rather than −− because their buyers select on jurisdiction rather than price, which blunts a competitor's cost advantage. (Was 0 until 2026-08-08; that rating described a merchant-silicon dependency both archetypes share and then scored only one of them for it.)
 
 ## 6. Evidence base
 - Korinek 2025 §Vertical integration: hyperscaler moves into upstream silicon

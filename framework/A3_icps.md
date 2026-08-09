@@ -78,7 +78,7 @@ Firms building long-context agentic products: coding agents (Cursor, Cognition),
 
 Independent of trend scoring — this is the base-rate "how well does this archetype's product profile match this ICP's needs?" assessment. Multiplies the per-trend score in the ICP-conditioned aggregation.
 
-| Archetype | Regulated Enterprise | Frontier AI Lab | AI-Native Startup | Knowledge Firm | Consumer/Media | Agentic Dev |
+| Archetype | Regulated Enterprise | Frontier AI Lab | AI-Native Startup | Knowledge-Intensive Firm | Consumer / Media | Agentic App Developer |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|
 | Hyperscaler | H | H | M | L | L | M |
 | Neocloud | M | H | M | M | M | M |

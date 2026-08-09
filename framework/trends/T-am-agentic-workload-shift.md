@@ -27,6 +27,7 @@ primary_sources:
   - bibkey: nvidia2026gtc
   - bibkey: epochai2025capacitydoubling
   - bibkey: kim_cost_2026
+  - bibkey: mirpuri_nvidia_2026            # backstopped capacity access for inference-first providers
   - bibkey: zhang_heddle_2026
   - bibkey: hassabis2026agibottlenecks
   - bibkey: patel2026datacenter
@@ -34,7 +35,7 @@ primary_sources:
   - bibkey: latentspace2026codextokens
   - internal: gpu_industry_trends_notes
 contested_by: []
-last_updated: 2026-07-06
+last_updated: 2026-07-28
 next_review: 2026-09-01
 tags: [inference-dominance, agentic, tool-use, kv-cache, workload-mix, gartner, trajectory-aware-scheduling]
 ---

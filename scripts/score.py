@@ -203,8 +203,45 @@ def parse_coverage_matrix(path):
     return coverage
 
 
+# Historic short column headings used in A3_icps.md before 2026-08-06. The
+# canonical names are ICPS above. These are accepted so older copies of the
+# framework still parse, but they are normalised on read rather than being
+# allowed to become distinct keys.
+#
+# NOTE: a mismatch between these headings and ICPS silently voided three of the
+# six fit-matrix columns from the moment ICP conditioning was introduced
+# (commit 8bae9c8) until 2026-08-06. The lookup used a .get(..., 0.6) default,
+# so the failure produced plausible numbers instead of an error. Hence the
+# strict validation at the end of this function: an unmatched column is now a
+# hard failure, not a silent substitution.
+ICP_HEADER_ALIASES = {
+    "Knowledge Firm": "Knowledge-Intensive Firm",
+    "Consumer/Media": "Consumer / Media",
+    "Agentic Dev": "Agentic App Developer",
+}
+
+
+def canonical_icp(name):
+    """Map a fit-matrix column heading onto the canonical ICP name."""
+    n = name.strip()
+    if n in ICPS:
+        return n
+    if n in ICP_HEADER_ALIASES:
+        return ICP_HEADER_ALIASES[n]
+    squash = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())
+    for canon in ICPS:
+        if squash(canon) == squash(n):
+            return canon
+    return None
+
+
 def parse_icp_fit_matrix(path):
-    """Parse the archetype × ICP fit matrix from A3_icps.md."""
+    """Parse the archetype × ICP fit matrix from A3_icps.md.
+
+    Raises if any column heading cannot be resolved to a canonical ICP, or if
+    any canonical ICP is missing from the table. Silence here corrupts every
+    ICP-conditioned result downstream.
+    """
     with open(path, "r", encoding="utf-8") as f:
         s = f.read()
     # Locate the header row: "| Archetype | Regulated Enterprise | ..."
@@ -217,7 +254,27 @@ def parse_icp_fit_matrix(path):
     block = tail[:end] if end != -1 else tail
     lines = [ln for ln in block.splitlines() if ln.strip().startswith("|")]
     header_cells = [c.strip() for c in lines[0].strip("|").split("|")]
-    icps_ordered = header_cells[1:]
+    raw_headings = header_cells[1:]
+
+    icps_ordered, unresolved = [], []
+    for h in raw_headings:
+        c = canonical_icp(h)
+        if c is None:
+            unresolved.append(h)
+        icps_ordered.append(c or h)
+    if unresolved:
+        raise RuntimeError(
+            "ICP fit matrix in %s has column heading(s) that do not match any "
+            "canonical ICP: %s.\nExpected one of: %s"
+            % (path, ", ".join(repr(u) for u in unresolved), ", ".join(ICPS))
+        )
+    missing = [i for i in ICPS if i not in icps_ordered]
+    if missing:
+        raise RuntimeError(
+            "ICP fit matrix in %s is missing column(s) for: %s"
+            % (path, ", ".join(missing))
+        )
+
     fit = {}
     for line in lines[2:]:
         cells = [c.strip() for c in line.strip("|").split("|")]
@@ -254,6 +311,28 @@ def apply_probability_overrides(trends, overrides):
     """
     if not overrides:
         return trends
+
+    # A scenario that targets a trend ID no longer in the inventory (e.g. one
+    # retired to trends/_retired/) used to be a silent no-op, which made a
+    # vacuous scenario look like a passed stress test. Surface it instead.
+    known = {t["id"] for t in trends}
+    unknown = sorted(set(overrides) - known)
+    if unknown:
+        print("  WARNING: override targets not in the trend inventory (ignored): %s"
+              % ", ".join(unknown))
+
+    # Likewise, an override that restates a trend's existing value changes
+    # nothing. Report the count so a no-op scenario is visible in the log.
+    restated = sorted(t["id"] for t in trends
+                      if t["id"] in overrides and t["probability"] == overrides[t["id"]])
+    effective = [tid for tid in overrides if tid in known and tid not in restated]
+    if not effective:
+        print("  WARNING: scenario has NO effective overrides — it reproduces the "
+              "baseline exactly and is not evidence of robustness.")
+    elif restated:
+        print("  note: %d of %d targets already at the requested value (%s)"
+              % (len(restated), len(overrides), ", ".join(restated)))
+
     result = []
     valid = {"H", "M", "L"}
     for t in trends:
@@ -280,7 +359,35 @@ def contribution(trend, archetype, horizon, coverage):
     d = DECAY.get(trend["timeline"], {}).get(horizon, 0.5)
     penalty = CONTESTED_PENALTY if trend["contested"] else 1.0
     cov = coverage.get(archetype, {})
-    layer_sum = sum(trend["stack_effect"].get(L, 0) * cov.get(L, 0.15) for L in LAYERS)
+
+    # Layers the archetype HOLDS and layers it BUYS FROM are different economic
+    # positions, and stack_effect points the opposite way for each.
+    #
+    # stack_effect measures the trend's effect on value capture AT that layer.
+    # If you hold the layer, rising capture there is yours. If you do not hold
+    # it, you are buying from whoever does: rising capture at that layer means
+    # your supplier extracts more from you, and falling capture means your
+    # input commoditises. So for an uncovered layer the sign inverts.
+    #
+    # Two worked cases:
+    #   T-hw-non-nvidia-frontier  L-1a: --  silicon design commoditises.
+    #     Hyperscaler designs silicon -> its moat erodes -> negative.
+    #     Aggregator buys silicon     -> cheaper inputs   -> positive.
+    #   T-hw-energy-wall          L-2: ++  generation becomes a moat.
+    #     Sovereign owns generation -> positive.
+    #     Neocloud buys power       -> pays more -> negative.
+    #
+    # Before 2026-08-07 this term was attenuated but NOT inverted, so a
+    # non-holder was scored as a faint holder. C3_scoring.md's own rationale
+    # described the inverted behaviour while the code did the opposite.
+    # Corrected here; magnitude (the 0.15 residual weight) is unchanged.
+    uncovered_w = COVERAGE_PROXY["—"]
+    layer_sum = 0.0
+    for L in LAYERS:
+        effect = trend["stack_effect"].get(L, 0)
+        w = cov.get(L, uncovered_w)
+        holds = abs(w - uncovered_w) > 1e-9
+        layer_sum += (effect * w) if holds else (-effect * w)
     ae = trend["archetype_effect"].get(archetype, 0) * ARCHETYPE_EFFECT_WEIGHT
     combined = layer_sum + ae
     return p * c * d * penalty * combined

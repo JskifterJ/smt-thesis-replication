@@ -1,0 +1,342 @@
+{
+  "baseline": {
+    "now_norm": {
+      "Hyperscaler": 0.909,
+      "Neocloud": 0.302,
+      "Orchestrator": 0.909,
+      "Aggregator": 0.537,
+      "Inference-first Specialist": 0.85,
+      "Sovereign / Regulated Cloud": 1.0
+    },
+    "3yr_norm": {
+      "Hyperscaler": 0.995,
+      "Neocloud": 0.237,
+      "Orchestrator": 0.865,
+      "Aggregator": 0.483,
+      "Inference-first Specialist": 0.83,
+      "Sovereign / Regulated Cloud": 1.0
+    },
+    "ranking_at_now": [
+      "Sovereign / Regulated Cloud",
+      "Hyperscaler",
+      "Orchestrator",
+      "Inference-first Specialist",
+      "Aggregator",
+      "Neocloud"
+    ],
+    "ranking_at_3yr": [
+      "Sovereign / Regulated Cloud",
+      "Hyperscaler",
+      "Orchestrator",
+      "Inference-first Specialist",
+      "Aggregator",
+      "Neocloud"
+    ],
+    "icp_winners_3yr": {
+      "Regulated Enterprise": "Sovereign / Regulated Cloud",
+      "Frontier AI Lab": "Hyperscaler",
+      "AI-Native Startup": "Inference-first Specialist",
+      "Knowledge-Intensive Firm": "Sovereign / Regulated Cloud",
+      "Consumer / Media": "Inference-first Specialist",
+      "Agentic App Developer": "Inference-first Specialist"
+    }
+  },
+  "mappings": {
+    "baseline (H=0.80 / M=0.55 / L=0.25)": {
+      "now_norm": {
+        "Hyperscaler": 0.908,
+        "Neocloud": 0.302,
+        "Orchestrator": 0.908,
+        "Aggregator": 0.536,
+        "Inference-first Specialist": 0.848,
+        "Sovereign / Regulated Cloud": 1.0
+      },
+      "3yr_norm": {
+        "Hyperscaler": 0.994,
+        "Neocloud": 0.236,
+        "Orchestrator": 0.864,
+        "Aggregator": 0.482,
+        "Inference-first Specialist": 0.828,
+        "Sovereign / Regulated Cloud": 1.0
+      },
+      "ranking_at_now": [
+        "Sovereign / Regulated Cloud",
+        "Hyperscaler",
+        "Orchestrator",
+        "Inference-first Specialist",
+        "Aggregator",
+        "Neocloud"
+      ],
+      "ranking_at_3yr": [
+        "Sovereign / Regulated Cloud",
+        "Hyperscaler",
+        "Orchestrator",
+        "Inference-first Specialist",
+        "Aggregator",
+        "Neocloud"
+      ],
+      "icp_winners_3yr": {
+        "Regulated Enterprise": "Sovereign / Regulated Cloud",
+        "Frontier AI Lab": "Hyperscaler",
+        "AI-Native Startup": "Inference-first Specialist",
+        "Knowledge-Intensive Firm": "Sovereign / Regulated Cloud",
+        "Consumer / Media": "Inference-first Specialist",
+        "Agentic App Developer": "Inference-first Specialist"
+      }
+    },
+    "compressed (H=0.90 / M=0.50 / L=0.10)": {
+      "now_norm": {
+        "Hyperscaler": 0.903,
+        "Neocloud": 0.295,
+        "Orchestrator": 0.894,
+        "Aggregator": 0.529,
+        "Inference-first Specialist": 0.835,
+        "Sovereign / Regulated Cloud": 1.0
+      },
+      "3yr_norm": {
+        "Hyperscaler": 0.99,
+        "Neocloud": 0.228,
+        "Orchestrator": 0.846,
+        "Aggregator": 0.484,
+        "Inference-first Specialist": 0.813,
+        "Sovereign / Regulated Cloud": 1.0
+      },
+      "ranking_at_now": [
+        "Sovereign / Regulated Cloud",
+        "Hyperscaler",
+        "Orchestrator",
+        "Inference-first Specialist",
+        "Aggregator",
+        "Neocloud"
+      ],
+      "ranking_at_3yr": [
+        "Sovereign / Regulated Cloud",
+        "Hyperscaler",
+        "Orchestrator",
+        "Inference-first Specialist",
+        "Aggregator",
+        "Neocloud"
+      ],
+      "icp_winners_3yr": {
+        "Regulated Enterprise": "Sovereign / Regulated Cloud",
+        "Frontier AI Lab": "Hyperscaler",
+        "AI-Native Startup": "Inference-first Specialist",
+        "Knowledge-Intensive Firm": "Sovereign / Regulated Cloud",
+        "Consumer / Media": "Inference-first Specialist",
+        "Agentic App Developer": "Inference-first Specialist"
+      }
+    },
+    "tight (H=0.70 / M=0.50 / L=0.30)": {
+      "now_norm": {
+        "Hyperscaler": 0.91,
+        "Neocloud": 0.303,
+        "Orchestrator": 0.911,
+        "Aggregator": 0.538,
+        "Inference-first Specialist": 0.851,
+        "Sovereign / Regulated Cloud": 1.0
+      },
+      "3yr_norm": {
+        "Hyperscaler": 0.995,
+        "Neocloud": 0.237,
+        "Orchestrator": 0.868,
+        "Aggregator": 0.483,
+        "Inference-first Specialist": 0.831,
+        "Sovereign / Regulated Cloud": 1.0
+      },
+      "ranking_at_now": [
+        "Sovereign / Regulated Cloud",
+        "Orchestrator",
+        "Hyperscaler",
+        "Inference-first Specialist",
+        "Aggregator",
+        "Neocloud"
+      ],
+      "ranking_at_3yr": [
+        "Sovereign / Regulated Cloud",
+        "Hyperscaler",
+        "Orchestrator",
+        "Inference-first Specialist",
+        "Aggregator",
+        "Neocloud"
+      ],
+      "icp_winners_3yr": {
+        "Regulated Enterprise": "Sovereign / Regulated Cloud",
+        "Frontier AI Lab": "Hyperscaler",
+        "AI-Native Startup": "Inference-first Specialist",
+        "Knowledge-Intensive Firm": "Sovereign / Regulated Cloud",
+        "Consumer / Media": "Inference-first Specialist",
+        "Agentic App Developer": "Inference-first Specialist"
+      }
+    }
+  },
+  "alphas": {
+    "alpha = 1.0": {
+      "now_norm": {
+        "Hyperscaler": 1.0,
+        "Neocloud": 0.403,
+        "Orchestrator": 0.75,
+        "Aggregator": 0.406,
+        "Inference-first Specialist": 0.664,
+        "Sovereign / Regulated Cloud": 0.85
+      },
+      "3yr_norm": {
+        "Hyperscaler": 1.0,
+        "Neocloud": 0.347,
+        "Orchestrator": 0.705,
+        "Aggregator": 0.367,
+        "Inference-first Specialist": 0.642,
+        "Sovereign / Regulated Cloud": 0.82
+      },
+      "ranking_at_now": [
+        "Hyperscaler",
+        "Sovereign / Regulated Cloud",
+        "Orchestrator",
+        "Inference-first Specialist",
+        "Aggregator",
+        "Neocloud"
+      ],
+      "ranking_at_3yr": [
+        "Hyperscaler",
+        "Sovereign / Regulated Cloud",
+        "Orchestrator",
+        "Inference-first Specialist",
+        "Aggregator",
+        "Neocloud"
+      ],
+      "icp_winners_3yr": {
+        "Regulated Enterprise": "Hyperscaler",
+        "Frontier AI Lab": "Hyperscaler",
+        "AI-Native Startup": "Orchestrator",
+        "Knowledge-Intensive Firm": "Sovereign / Regulated Cloud",
+        "Consumer / Media": "Inference-first Specialist",
+        "Agentic App Developer": "Orchestrator"
+      }
+    },
+    "alpha = 2.0": {
+      "now_norm": {
+        "Hyperscaler": 1.0,
+        "Neocloud": 0.365,
+        "Orchestrator": 0.884,
+        "Aggregator": 0.506,
+        "Inference-first Specialist": 0.81,
+        "Sovereign / Regulated Cloud": 0.984
+      },
+      "3yr_norm": {
+        "Hyperscaler": 1.0,
+        "Neocloud": 0.286,
+        "Orchestrator": 0.796,
+        "Aggregator": 0.433,
+        "Inference-first Specialist": 0.749,
+        "Sovereign / Regulated Cloud": 0.923
+      },
+      "ranking_at_now": [
+        "Hyperscaler",
+        "Sovereign / Regulated Cloud",
+        "Orchestrator",
+        "Inference-first Specialist",
+        "Aggregator",
+        "Neocloud"
+      ],
+      "ranking_at_3yr": [
+        "Hyperscaler",
+        "Sovereign / Regulated Cloud",
+        "Orchestrator",
+        "Inference-first Specialist",
+        "Aggregator",
+        "Neocloud"
+      ],
+      "icp_winners_3yr": {
+        "Regulated Enterprise": "Sovereign / Regulated Cloud",
+        "Frontier AI Lab": "Hyperscaler",
+        "AI-Native Startup": "Inference-first Specialist",
+        "Knowledge-Intensive Firm": "Sovereign / Regulated Cloud",
+        "Consumer / Media": "Inference-first Specialist",
+        "Agentic App Developer": "Inference-first Specialist"
+      }
+    },
+    "alpha = 3.0": {
+      "now_norm": {
+        "Hyperscaler": 0.909,
+        "Neocloud": 0.302,
+        "Orchestrator": 0.909,
+        "Aggregator": 0.537,
+        "Inference-first Specialist": 0.85,
+        "Sovereign / Regulated Cloud": 1.0
+      },
+      "3yr_norm": {
+        "Hyperscaler": 0.995,
+        "Neocloud": 0.237,
+        "Orchestrator": 0.865,
+        "Aggregator": 0.483,
+        "Inference-first Specialist": 0.83,
+        "Sovereign / Regulated Cloud": 1.0
+      },
+      "ranking_at_now": [
+        "Sovereign / Regulated Cloud",
+        "Hyperscaler",
+        "Orchestrator",
+        "Inference-first Specialist",
+        "Aggregator",
+        "Neocloud"
+      ],
+      "ranking_at_3yr": [
+        "Sovereign / Regulated Cloud",
+        "Hyperscaler",
+        "Orchestrator",
+        "Inference-first Specialist",
+        "Aggregator",
+        "Neocloud"
+      ],
+      "icp_winners_3yr": {
+        "Regulated Enterprise": "Sovereign / Regulated Cloud",
+        "Frontier AI Lab": "Hyperscaler",
+        "AI-Native Startup": "Inference-first Specialist",
+        "Knowledge-Intensive Firm": "Sovereign / Regulated Cloud",
+        "Consumer / Media": "Inference-first Specialist",
+        "Agentic App Developer": "Inference-first Specialist"
+      }
+    },
+    "alpha = 5.0": {
+      "now_norm": {
+        "Hyperscaler": 0.776,
+        "Neocloud": 0.217,
+        "Orchestrator": 0.923,
+        "Aggregator": 0.567,
+        "Inference-first Specialist": 0.883,
+        "Sovereign / Regulated Cloud": 1.0
+      },
+      "3yr_norm": {
+        "Hyperscaler": 0.886,
+        "Neocloud": 0.147,
+        "Orchestrator": 0.868,
+        "Aggregator": 0.5,
+        "Inference-first Specialist": 0.852,
+        "Sovereign / Regulated Cloud": 1.0
+      },
+      "ranking_at_now": [
+        "Sovereign / Regulated Cloud",
+        "Orchestrator",
+        "Inference-first Specialist",
+        "Hyperscaler",
+        "Aggregator",
+        "Neocloud"
+      ],
+      "ranking_at_3yr": [
+        "Sovereign / Regulated Cloud",
+        "Hyperscaler",
+        "Orchestrator",
+        "Inference-first Specialist",
+        "Aggregator",
+        "Neocloud"
+      ],
+      "icp_winners_3yr": {
+        "Regulated Enterprise": "Sovereign / Regulated Cloud",
+        "Frontier AI Lab": "Hyperscaler",
+        "AI-Native Startup": "Inference-first Specialist",
+        "Knowledge-Intensive Firm": "Sovereign / Regulated Cloud",
+        "Consumer / Media": "Inference-first Specialist",
+        "Agentic App Developer": "Inference-first Specialist"
+      }
+    }
+  }
+}

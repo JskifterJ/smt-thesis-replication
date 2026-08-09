@@ -1,5 +1,12 @@
 # Living Positioning Framework — Replication Package
 
+> **Version 2026-08-09.** This package was refreshed on 9 August 2026 to match the
+> submitted thesis. The previous version (13 July) predated five corrections made
+> after hand-in and reproduced **Sovereign / Regulated Cloud at 81.86** rather than
+> the correct **75.35**. If you cloned before 9 August, re-pull. The corrections are
+> listed under [Corrections](#corrections) below; none of them changed which
+> archetype wins which customer segment.
+
 Companion to the EPFL SMT master's thesis *A living positioning framework for GPU compute business models* (Skifter, 2026). This package makes the framework's artefacts and the code that operates on them available for external reproduction, extension, and re-scoring under alternative parameterisations.
 
 ## How it works (data flow)
@@ -81,6 +88,8 @@ replication_package/
 │   ├── score.py                      scoring aggregation (thesis equation 1)
 │   ├── sensitivity.py                ±1 ordinal-step flex → min–max bands
 │   ├── robustness.py                 alternative proxies and α weight
+│   ├── case_verda.py                 the worked case from thesis §6
+│   ├── layer_priority.py             marginal value of acquiring each layer
 │   ├── plot_results.py               matplotlib figures
 │   └── export_excel.py               produces the interactive Excel workbook
 ├── outputs/                          runtime scratch (gitignored)
@@ -97,14 +106,27 @@ replication_package/
 python scripts/score.py           # scoring pass
 python scripts/sensitivity.py     # per-archetype flex-bands
 python scripts/robustness.py      # ordinal-proxy and α-weight robustness
+python scripts/case_verda.py      # the worked case from thesis §6
+python scripts/layer_priority.py  # which layer is worth acquiring next
 python scripts/plot_results.py    # regenerate the figures under figures/
 python scripts/export_excel.py    # regenerate _framework.xlsx
 ```
+
+The first five are pure-Python and need no dependencies beyond the standard
+library; `plot_results.py` and `export_excel.py` need the packages in
+`requirements.txt`.
+
+**What you should get.** `framework/_scored_results.md` must show Sovereign /
+Regulated Cloud at `+58.85 / +68.05 / +75.35 / +75.84` across the four horizons,
+and Hyperscaler at `+53.50 / +65.39 / +74.98 / +75.79`. Anything else means you
+are running a stale clone.
 
 Outputs land alongside the source markdown under `framework/`:
 - `_scored_results.md` and `_scored_results.json` — headline scores and per-archetype top-driver breakdown.
 - `_sensitivity_results.md` and `_sensitivity_results.json` — the flex-band per archetype × horizon.
 - `_robustness_results.md` and `_robustness_results.json` — how the ordering shifts under alternative proxy tables and α values.
+- `_case_verda_results.md` / `.json` — the worked case: coverage vector, scores, migration deltas.
+- `_layer_priority.md` / `.json` — marginal score gain from acquiring each stack layer.
 - `_framework.xlsx` — an analyst-facing workbook with README, Parameters, Trends, Archetypes, ICPs, Scores Unconditioned, Scores ICP Conditioned, What-if — Divergence, What-if — Parameters, Charts, and Top Drivers sheets.
 
 ## Re-scoring under alternative parameterisations
@@ -145,6 +167,21 @@ The thesis specifies an LLM-in-the-loop update protocol (`framework/D1_update_pl
 6. **Human review gate (mandatory).** The author reviews, accepts, refines, or rejects each proposal before any change is applied to the trend records.
 
 Step 6 is non-negotiable. The LLM's output is a structured proposal, not a decision.
+
+## Corrections
+
+Five defects were found and fixed after the thesis was submitted on 1 August 2026.
+**None changed which archetype wins which customer segment.** They are recorded here
+because this package is the artefact a reader would use to check the thesis.
+
+| Found | Fault | Effect |
+|---|---|---|
+| 6 Aug | ICP fit-matrix keys did not match the archetype names, so three of six columns silently fell back to a 0.6 default | Segment tally corrected to Inference-first 3, Sovereign 2, Hyperscaler 1 |
+| 7 Aug | Layers an archetype *buys from* were scored as faint holdings rather than sign-inverted | Ordering unchanged; narrow-coverage archetypes fall slightly |
+| 8 Aug | Sovereign / Regulated Cloud was credited with silicon design (`L-1a`) and full aggregation (`L4`) | Sovereign 81.86 → **75.35**, level with Hyperscaler |
+| 8 Aug | Two of the four scenarios restated probabilities trends already held, so they reproduced the baseline | All four now perturb the inventory |
+| 9 Aug | `sensitivity.py`, `robustness.py` and `layer_priority.py` resolved paths against the thesis repo layout only | They now run in this package; previously they could not |
+
 
 ## Citation
 
