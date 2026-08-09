@@ -9,6 +9,9 @@ Two comparisons:
 
   section 5 "Effect on archetypes"  vs  archetype_effect
   section 4 "Stack effect reasoning" vs  stack_effect
+  every non-zero stack effect        has a rationale at all
+  A2 secondary coverage ratings      have a written basis
+  A3 fit-matrix extremes             are named in the ICP catalog
 
 Arrow notation in the prose maps to the ordinal scale: ↑↑ = ++, ↑ = +, 0 = 0,
 ↓ = -, ↓↓ = --. A transition like "0 → ↑" is read as its right-hand side, which
@@ -104,6 +107,45 @@ def prose_layers(text):
     return out
 
 
+def audit_matrices(root, problems):
+    """A2 secondary ratings and A3 fit extremes both encode judgements that
+    should be written down somewhere. P and uncovered are largely definitional;
+    S is not. An H or L in the fit matrix should correspond to the ICP catalog
+    naming that archetype a natural fit or a poor one."""
+    import io as _io
+    INV = {1.00: "P", 0.50: "S", 0.15: "—"}
+    a2 = _io.open(root / "A2_archetypes.md", encoding="utf-8").read()
+    cov = score.parse_coverage_matrix(root / "A2_archetypes.md")
+    for a in cov:
+        for L in score.LAYERS:
+            if INV.get(cov[a].get(L, 0.15)) != "S":
+                continue
+            short = a.split(" /")[0].replace(" Specialist", "")
+            # the rationale bullets write the label either as "**X L2 S**" or
+            # "**X L2 S:**", depending on whether the colon fell inside the bold
+            if not re.search(r"\*\*%s %s S:?\*\*" % (re.escape(short), re.escape(L)), a2):
+                problems.append(("A2_archetypes.md", "coverage", "%s %s" % (short, L),
+                                 "rated S with no written basis"))
+
+    a3 = _io.open(root / "A3_icps.md", encoding="utf-8").read()
+    fit = score.parse_icp_fit_matrix(root / "A3_icps.md")
+    NUM = {1.0: "H", 0.6: "M", 0.2: "L"}
+    blocks = dict(re.findall(r"### ICP-[A-F] · ([^\n]+)\n(.*?)(?=### ICP-|\n## )", a3, re.S))
+    for icp in score.ICPS:
+        body = next((v for k, v in blocks.items()
+                     if k.split(" (")[0].lower()[:12] in icp.lower()), "")
+        for a in fit:
+            want = NUM.get(fit[a][icp])
+            if want == "M" or not body:
+                continue
+            short = a.split(" /")[0].replace(" Specialist", "")
+            line = re.search(r"\*\*(?:Natural archetypes|Poor fits):\*\*[^\n]*%s"
+                             % re.escape(short), body)
+            if not line:
+                problems.append(("A3_icps.md", "fit", "%s x %s" % (icp[:18], short),
+                                 "rated %s but named in neither list" % want))
+
+
 def main():
     root = score.find_framework_root()
     paths = sorted((root / "trends").glob("*.md"))
@@ -122,13 +164,20 @@ def main():
                 problems.append((p.name, "archetype", a,
                                  "frontmatter %s, section 5 says %s" % (ORD[fm], ORD[prose])))
 
+        for L, v in t["stack_effect"].items():
+            if v and L not in prose_layers(text):
+                problems.append((p.name, "unexplained", L,
+                                 "rated %s with no rationale in section 4" % ORD[v]))
+
         for L, prose in prose_layers(text).items():
             fm = t["stack_effect"].get(L, 0)
             if fm != prose:
                 problems.append((p.name, "stack", L,
                                  "frontmatter %s, section 4 says %s" % (ORD[fm], ORD[prose])))
 
-    print("checked %d records" % len(paths))
+    audit_matrices(root, problems)
+
+    print("checked %d records, plus the coverage and fit matrices" % len(paths))
     if not problems:
         print("no disagreements between frontmatter and prose")
         return 0

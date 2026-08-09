@@ -26,6 +26,19 @@ Legend for coverage: **P** = primary (must own/control), **S** = secondary (touc
 - **L-1a Silicon design (fabless):** Hyperscalers all run custom-silicon programmes (Google TPU, AWS Trainium, Microsoft Maia, Meta MTIA) — rated P. **Sovereign is rated — (2026-08-08).** It was previously S on the strength of national chip initiatives, but a sovereign *cloud operator* does not design silicon; state-level chip programmes are a different actor in the same jurisdiction. Rating the operator for its government's chip policy conflated the two, and it was doing real work in the scores.
 - **L-1b Silicon fabrication (foundry):** No archetype covers L-1b directly. Foundries (TSMC, Samsung, Intel Foundry, SMIC) are their own industry; all archetypes buy from them. Uncovered residual weight (0.15) captures the substitution and geopolitical pressure trends still exert.
 
+**Rationale for secondary (S) assignments.** `P` and `—` are largely definitional — a neocloud holds L1–L3 because that is what a neocloud is. `S` is always a judgement that the archetype touches a layer without owning it, so each is stated here.
+
+- **Hyperscaler L-2 S:** direct generation deals exist (Google Intersect Power, AWS Talen) but are not yet universal across the archetype — see the upstream note above.
+- **Neocloud L4 S** and **Sovereign L4 S:** both run distributed frameworks over their own fleet without brokering third-party supply — see the L4 note below.
+- **Orchestrator L2 S:** schedules against compute it does not own; it needs a compute abstraction, not a fleet.
+- **Orchestrator L5 S:** serves models as a consequence of scheduling them, without owning the serving stack as a product.
+- **Orchestrator L6 S**, **Aggregator L6 S**, **Inference-first L6 S:** all three route across providers, but routing is a feature of their primary product rather than the product itself.
+- **Aggregator L3 S:** brokers capacity that is already orchestrated; it does not run the scheduler.
+- **Inference-first L2 S:** rents or reserves bare metal to serve on, without operating it.
+- **Inference-first L3 S:** schedules its own serving fleet only, not general workloads.
+- **Inference-first L4 S:** uses distributed serving frameworks internally rather than offering them.
+- **Sovereign L5 S:** offers managed model endpoints as a compliance wrapper, not as a serving product in its own right.
+
 **L4 note (2026-08-08).** Sovereign was rated P at L4 and is now S, matching Neocloud. L4 bundles distributed frameworks with aggregation: an operator running tenant training exposes the former, but a sovereign cloud does not run a marketplace. P implied a marketplace position it does not hold.
 
 Every archetype is scored against every trend regardless of whether the trend hits a layer the archetype covers — this is deliberate. Trends that hit uncovered layers change the *cost of entry* to that layer or the *value of not covering* it, both of which alter defensibility.

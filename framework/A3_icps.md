@@ -39,7 +39,7 @@ Coding copilots, vertical AI applications, open-weight fine-tuning shops, agenti
 - **Procurement profile:** self-serve, docs-first, credit-card / month-to-month, no procurement committee
 - **Decision drivers:** zero egress, transparent pricing, one-click deploy, dev tooling (vLLM / Axolotl / ComfyUI), community
 - **Typical workloads:** fine-tuning (LoRA/QLoRA), inference for iteration + production, occasional multi-GPU experimentation
-- **Natural archetypes:** Inference-first Specialist, Orchestrator (dev-experience-led), Neocloud (Lambda-style DX)
+- **Natural archetypes:** Inference-first Specialist, Orchestrator (dev-experience-led), Neocloud (Lambda-style DX), Aggregator (price-led supply arbitrage suits a burn-rate-sensitive buyer with no compliance perimeter to defend)
 - **Poor fits:** Hyperscaler (egress + friction), Sovereign (over-compliance for scrappy iteration)
 
 ### ICP-D · Knowledge-Intensive Firm (fine-tuning SME)
@@ -49,7 +49,7 @@ Professional services, legal, biotech, consulting, enterprise software vendors. 
 - **Procurement profile:** ML-engineer-led with IT sign-off, medium-length cycles (3-6 months), data-residency + IP-in-house non-negotiable, sensitivity to storage costs at PB scale
 - **Decision drivers:** proprietary data protection, competitive TCO vs. hyperscaler, managed fine-tuning ergonomics, high-throughput storage adjacent to compute
 - **Typical workloads:** QLoRA / LoRA fine-tuning on 8-64 GPU clusters, hosted inference of fine-tuned models, batch processing
-- **Natural archetypes:** Sovereign / Regulated Cloud (data-residency-first), Inference-first Specialist (fine-tune-and-serve flywheel), Neocloud (mid-cluster sweet spot)
+- **Natural archetypes:** Sovereign / Regulated Cloud (data-residency-first), Inference-first Specialist (fine-tune-and-serve flywheel), Neocloud (mid-cluster sweet spot), Orchestrator (managing many small fine-tuned variants is a scheduling problem before it is a capacity problem)
 - **Poor fits:** Hyperscaler (data-egress + hyperscaler-API concern for proprietary training), Aggregator (compliance + reproducibility gaps)
 
 ### ICP-E · Consumer / Media Application
@@ -60,7 +60,7 @@ Film studios, marketing agencies, generative-video, image-generation, simulation
 - **Decision drivers:** high-VRAM GPUs (H200 / B200 / B300), fast provisioning, per-generation pricing, storage for footage / model weights
 - **Typical workloads:** diffusion video generation (HunyuanVideo, Wan), image gen at scale (SDXL, FLUX), rendering, batch inference
 - **Natural archetypes:** Aggregator (bursty batch fits spot / distributed supply), Inference-first Specialist (video-specific serving), Neocloud (high-VRAM specialists)
-- **Poor fits:** Sovereign (over-compliance for consumer-tolerable workloads), Hyperscaler (unit economics unfavourable)
+- **Poor fits:** Sovereign (over-compliance for consumer-tolerable workloads), Hyperscaler (unit economics unfavourable), Orchestrator (a single high-volume serving path needs throughput, not cross-cluster scheduling)
 
 ### ICP-F · Agentic Application Developer
 
